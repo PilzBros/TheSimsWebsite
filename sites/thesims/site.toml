@@ -18,7 +18,7 @@ origin = "http://thesims.ea.com"      # for Wayback links
 # The time when the site was official. Captures outside these dates are not
 # used as page versions (for example parked or spam pages after the domain lapsed).
 start = "2000-02-01"
-end = "2005-12-31"
+end = "2008-12-31"                    # the /us/ pages stayed the site of The Sims until 2008
 
 [paths]
 versions = "versions.json"
@@ -33,27 +33,27 @@ wayback = "https://web.archive.org/web/2003/http://thesims.ea.com/"
 
 [theme]
 # Colours, font and width of the banner and the PAGE HISTORY bar.
-# Take them from the old site.
-header_bg = "#333333"
+# Taken from the /us/ pages: olive headers, cream panels, blue links.
+header_bg = "#999933"
 header_fg = "#FFFFFF"
-body_bg = "#FFFFF0"
+body_bg = "#EEEEDD"
 body_fg = "#000000"
-link = "#003399"
-accent = "#AA0000"                    # older-version state and year titles
+link = "#113399"
+accent = "#993300"                    # older-version state and year titles
 old_bg = "#FFF1C9"                    # background of the bar on an older version
 font = "Arial,Helvetica,sans-serif"
 font_size = "8pt"
-width = "764px"
+width = "588px"
 
 [banner]
 label = ""                            # default: UNOFFICIAL ARCHIVE — NOT AN <first company> WEBSITE
-era = "2000 to 2005"
+era = "2000 to 2008"
 text = ""                             # full text in HTML; empty = the kit text
 
 [seo]
 site_name = ""                        # default: [site] name
 title_suffix = " | The Sims Archive"
-image = ""                            # share image, for example "/images/share.png"
+image = "/social-preview.png"         # share image (1280 x 640), from the art of the site
 home_description = ""
 default_description = ""
 noindex = ["404.html"]
@@ -61,13 +61,29 @@ noindex = ["404.html"]
 [seo.game]
 name = "The Sims"
 platform = "PC"
-date_published = ""
-developer = ""
-publisher = ""
+date_published = "2000-02-04"
+developer = "Maxis"
+publisher = "Electronic Arts"
 
-# [[seo.descriptions]]                # first match gives the description
-# prefix = "news/"
-# text = "News page from the The Sims website, from the Internet Archive."
+[[seo.descriptions]]                  # first match gives the description
+prefix = "us/about/comicsarchives/"
+text = "A comic strip from The Sims website, from the Internet Archive."
+
+[[seo.descriptions]]
+prefix = "us/about/"
+text = "Information about The Sims and its expansion packs, from The Sims website in the Internet Archive."
+
+[[seo.descriptions]]
+prefix = "us/news/"
+text = "News from The Sims website, from the Internet Archive."
+
+[[seo.descriptions]]
+prefix = "us/getcool/"
+text = "Get Cool Stuff: objects, skins and tools for The Sims, from The Sims website in the Internet Archive."
+
+[[seo.descriptions]]
+prefix = "us/support/"
+text = "Help and support for The Sims, from The Sims website in the Internet Archive."
 
 # [[seo.languages]]                   # hreflang between language folders
 # prefix = ""
@@ -77,7 +93,7 @@ publisher = ""
 [versions]
 max_versions = 50
 volatile = []                         # regex of text that changes on each visit (session codes)
-not_real_titles = []                  # title text of captures that are not real pages
+not_real_titles = ["Maxis User System", "Official Site - Find your Sims community"]   # login wall; the later EA portal at /
 not_real_text = []                    # page text of captures that are not real pages
 min_text_chars = 200
 redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
@@ -118,7 +134,8 @@ scope = ["thesims.ea.com", "thesims.com/us/"]
 match_type = "domain"
 # Phase 1 is the editorial site. These rules remove the Exchange (families,
 # lots, Teleport), the user albums and pages, the BBS, the account pages, the
-# sites in other languages and the later EA portal (from 2011). The rules also
+# sites in other languages, the Life Stories demo (a different game) and
+# the later EA portal (from 2011). The rules also
 # remove addresses that crawlers made from relative links in the frame set
 # ("getcool/getcool/getcool/"). The raw store keeps the CDX rows of all of them.
 exclude = [
@@ -126,6 +143,7 @@ exclude = [
   '(?i)^https?://[^/]+/+us/+(exchange[a-z_]*|userdata|teleport|register|login|dynnavbars/exchange)',
   '(?i)^https?://[^/]+/(tw|th|es|kr|cn|nl|fr|se|it|de|jp|uk|en_[a-z]+|[a-z][a-z]_[a-z][a-z])(/|$)',
   '(?i)^https?://[^/]+/(resources|images/[a-z][a-z]_[a-z][a-z])/',
+  '(?i)^https?://[^/]+/(hplifestories|lifestoriesdemo)(/|$)',
   '(?i)[?&](content|frame_src_content|subject)=[^&]*(exchange|register|registration|login)',
   '(?i)[?&](action=view|owner=|family_id=|lot_id=|album_id=)',
   '(?i)([a-z_]+/)\1',
