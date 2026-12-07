@@ -11,7 +11,7 @@ original_hosts = ["thesims.ea.com", "thesims.com"]   # one site: thesims.com/us/
 language = "en"
 hugo = true                           # false: copy static/ only, no Hugo
 case_insensitive = false              # true: the old server ignored the case of paths (IIS); use lowercase paths
-ignore_query = []                     # query parameters that do not change the page, for example ["sid"]
+ignore_query = ["PHPSESSID"]          # PHP session codes; they do not change the page
 origin = "http://thesims.ea.com"      # for Wayback links
 
 [official]
@@ -123,9 +123,10 @@ match_type = "domain"
 # ("getcool/getcool/getcool/"). The raw store keeps the CDX rows of all of them.
 exclude = [
   '(?i)^https?://[^/]+/(family_exchange|teleport|mysimpage|[a-z]+_exchange|bbs|webmasterbbs|registration|register|login|edit_avatar|shopping|eacom)(/|$|\?)',
-  '(?i)^https?://[^/]+/us/(exchange[a-z_]*|userdata|teleport|register|login)(/|$|\?|\.)',
+  '(?i)^https?://[^/]+/+us/+(exchange[a-z_]*|userdata|teleport|register|login|dynnavbars/exchange)',
   '(?i)^https?://[^/]+/(tw|th|es|kr|cn|nl|fr|se|it|de|jp|uk|en_[a-z]+|[a-z][a-z]_[a-z][a-z])(/|$)',
   '(?i)^https?://[^/]+/(resources|images/[a-z][a-z]_[a-z][a-z])/',
-  '(?i)[?&](content|frame_src_content|subject)=[^&]*(exchange|register|login)',
+  '(?i)[?&](content|frame_src_content|subject)=[^&]*(exchange|register|registration|login)',
+  '(?i)[?&](action=view|owner=|family_id=|lot_id=|album_id=)',
   '(?i)([a-z_]+/)\1',
 ]
