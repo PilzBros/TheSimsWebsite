@@ -1,0 +1,5 @@
+# Hugo settings. The kit build sets baseURL from site.toml.
+baseURL = "https://thesims.pilzbros.com/"
+languageCode = "en-us"
+title = "The Sims Archive"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]

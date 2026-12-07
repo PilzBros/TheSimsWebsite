@@ -4,6 +4,7 @@ This repo has unofficial recreations of the Maxis websites for The Sims and The 
 
 | Site | Host | Original site | Official dates |
 | --- | --- | --- | --- |
+| `thesims` | [thesims.pilzbros.com](https://thesims.pilzbros.com) | `thesims.com/us/`, then `thesims.ea.com` (phase 1: the editorial pages) | February 2000 to 2005 |
 | `thesims2` | [thesims2.pilzbros.com](https://thesims2.pilzbros.com) | `thesims2.ea.com` (phase 1: the editorial pages) | November 2003 to 2009 |
 
 Maxis developed The Sims and The Sims 2. Electronic Arts published them. Electronic Arts and Maxis do not host or endorse this archive.

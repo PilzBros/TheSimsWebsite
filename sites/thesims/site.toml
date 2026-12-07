@@ -1,0 +1,131 @@
+# Settings of the site "thesims" for the WaybackSiteKit build.
+# The kit README tells what each value does. Text that we write here
+# (banner, descriptions) must obey ASD-STE100 (see the kit STE-CHECKLIST.md).
+
+[site]
+id = "thesims"
+name = "The Sims Archive"                 # site name for search engines
+game = "The Sims"                       # game name in the banner and the JSON-LD
+host = "thesims.pilzbros.com"                       # our host
+original_hosts = ["thesims.ea.com", "thesims.com"]   # one site: thesims.com/us/ (2000 to 2002), then thesims.ea.com
+language = "en"
+hugo = true                           # false: copy static/ only, no Hugo
+case_insensitive = false              # true: the old server ignored the case of paths (IIS); use lowercase paths
+ignore_query = []                     # query parameters that do not change the page, for example ["sid"]
+origin = "http://thesims.ea.com"      # for Wayback links
+
+[official]
+# The time when the site was official. Captures outside these dates are not
+# used as page versions (for example parked or spam pages after the domain lapsed).
+start = "2000-02-01"
+end = "2005-12-31"
+
+[paths]
+versions = "versions.json"
+captures = "captures"
+known_missing = "known_missing.txt"
+public = "public"
+
+[rights]
+holder = "Electronic Arts Inc."
+companies = ["Electronic Arts", "Maxis"]
+wayback = "https://web.archive.org/web/2003/http://thesims.ea.com/"
+
+[theme]
+# Colours, font and width of the banner and the PAGE HISTORY bar.
+# Take them from the old site.
+header_bg = "#333333"
+header_fg = "#FFFFFF"
+body_bg = "#FFFFF0"
+body_fg = "#000000"
+link = "#003399"
+accent = "#AA0000"                    # older-version state and year titles
+old_bg = "#FFF1C9"                    # background of the bar on an older version
+font = "Arial,Helvetica,sans-serif"
+font_size = "8pt"
+width = "764px"
+
+[banner]
+label = ""                            # default: UNOFFICIAL ARCHIVE — NOT AN <first company> WEBSITE
+era = "2000 to 2005"
+text = ""                             # full text in HTML; empty = the kit text
+
+[seo]
+site_name = ""                        # default: [site] name
+title_suffix = " | The Sims Archive"
+image = ""                            # share image, for example "/images/share.png"
+home_description = ""
+default_description = ""
+noindex = ["404.html"]
+
+[seo.game]
+name = "The Sims"
+platform = "PC"
+date_published = ""
+developer = ""
+publisher = ""
+
+# [[seo.descriptions]]                # first match gives the description
+# prefix = "news/"
+# text = "News page from the The Sims website, from the Internet Archive."
+
+# [[seo.languages]]                   # hreflang between language folders
+# prefix = ""
+# lang = "en"
+# default = true
+
+[versions]
+max_versions = 50
+volatile = []                         # regex of text that changes on each visit (session codes)
+not_real_titles = []                  # title text of captures that are not real pages
+not_real_text = []                    # page text of captures that are not real pages
+min_text_chars = 200
+redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
+exclude = []                          # path prefixes with no history (forums)
+index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
+
+[placeholders]
+enabled = false                       # true: a box with the alt text for each image that was not archived
+fill = ""                             # default: [theme] body_bg
+border = ""                           # default: [theme] accent
+text = ""                             # default: [theme] body_fg
+
+[flash]
+ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
+
+[localize]
+wayback_hosts = []                    # links to files on these hosts go to their capture (see the requisites tool, --external)
+
+[crosslinks]
+enabled = true
+
+[contents]
+enabled = false                       # true: make a page with a link to each recovered page
+path = "/contents/"
+banner_link = true                    # buttons HOME and ALL PAGES in the archive notice
+sections = []                         # headings for folders, for example [["/gallery/", "Galleries"]]
+labels = {}                           # names for pages with an unclear old title
+
+[checks]
+max_files = 19000
+issue_ref_patterns = []
+
+[gaps]
+dynamic = ["/cgi-bin/", "/servlet/", "/servlets/"]   # path parts of server programs (forms, chat, search)
+
+[download]
+scope = ["thesims.ea.com", "thesims.com/us/"]
+match_type = "domain"
+# Phase 1 is the editorial site. These rules remove the Exchange (families,
+# lots, Teleport), the user albums and pages, the BBS, the account pages, the
+# sites in other languages and the later EA portal (from 2011). The rules also
+# remove addresses that crawlers made from relative links in the frame set
+# ("getcool/getcool/getcool/"). The raw store keeps the CDX rows of all of them.
+exclude = [
+  '(?i)^https?://[^/]+/(family_exchange|teleport|mysimpage|[a-z]+_exchange|bbs|webmasterbbs|registration|register|login|edit_avatar|shopping|eacom)(/|$|\?)',
+  '(?i)^https?://[^/]+/us/(exchange[a-z_]*|userdata|teleport|register|login)(/|$|\?|\.)',
+  '(?i)^https?://[^/]+/(tw|th|es|kr|cn|nl|fr|se|it|de|jp|uk|en_[a-z]+|[a-z][a-z]_[a-z][a-z])(/|$)',
+  '(?i)^https?://[^/]+/(resources|images/[a-z][a-z]_[a-z][a-z])/',
+  '(?i)[?&](content|frame_src_content|subject)=[^&]*(exchange|register|login)',
+  '(?i)([a-z_]+/)\1',
+]
