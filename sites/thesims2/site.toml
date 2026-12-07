@@ -18,7 +18,7 @@ origin = ""                           # for Wayback links, for example "http://w
 # The time when the site was official. Captures outside these dates are not
 # used as page versions (for example parked or spam pages after the domain lapsed).
 start = "2003-11-01"
-end = "2099-12-31"
+end = "2013-01-31"                    # last real home page capture; redirects from February 2013
 
 [paths]
 versions = "versions.json"
@@ -47,7 +47,7 @@ width = "764px"
 
 [banner]
 label = ""                            # default: UNOFFICIAL ARCHIVE — NOT AN <first company> WEBSITE
-era = "2003 to 2009"
+era = "2003 to 2013"
 text = ""                             # full text in HTML; empty = the kit text
 
 [seo]
