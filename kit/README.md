@@ -114,6 +114,15 @@ You can run downloads for many sites at the same time. All downloads use the sam
 
 You can stop a download and start it again. The tool does not download a capture again when the fetch log has it.
 
+A large site can need many days of downloads. To build the site early, first get the latest capture of each page. Then get the older versions:
+
+```bash
+bash kit/wsk.sh download <site> --to 2011 --newest 1
+bash kit/wsk.sh download <site> --to 2011
+```
+
+`--newest N` downloads only the newest N distinct captures of each address.
+
 The tool compares each body with the CDX digest. For many captures from 1996 to 2001, the Wayback Machine sends the correct capture, but the old digest does not agree with the body. When the response has the same address and time as the request, the tool keeps it and does not try again. The fetch log marks it with `"same_capture": true`.
 
 ## Raw store
@@ -185,7 +194,7 @@ To look at the build before it goes to Cloudflare Pages, do this command:
 bash kit/wsk.sh preview <site> --port 8820
 ```
 
-The preview obeys the `/*.<ext>` Content-Type rules in `_headers`, the `_redirects` lines with a fixed path, the 404 page, and the `/x` to `/x.html` rule of Cloudflare Pages. It does not do the `*` rules of `_redirects`.
+The preview obeys the `/*.<ext>` Content-Type rules in `_headers`, the `_redirects` lines (also a `*` at the end of the source, with `:splat` in the target), the 404 page, and the `/x` to `/x.html` rule of Cloudflare Pages. It does not do the `:name` placeholders of `_redirects`.
 
 ### Cloudflare Pages
 
@@ -203,6 +212,7 @@ The free plan allows 20,000 files for each site and 25 MiB for each file. Put fi
 - Each page shows its latest *real* capture from the official dates of the site.
 - Maintenance, redirect, login, error, parked and spam captures are not real. `[versions]` in `site.toml` tells the kit how to find them.
 - A frame set and an archived redirect page (`<meta http-equiv="refresh">`) are real pages, also with little text. When all captures of a page are short (a menu in a frame), the short captures are real.
+- A text/html capture at the address of a file (for example `.gif`, `.jpg`, `.swf` or `.js`) is not a page. It is an error page or a redirect page of the server.
 - Set `[versions] redirects_are_pages = false` when a redirect must not be a version. Then a page that only sends the browser on at once (refresh of 0 seconds, almost no text) is not real.
 - An archived redirect page of 0 or 1 seconds is not indexed and is not in the sitemap. The build changes its address to our page, as it does for links.
 - The official dates include the full last day: `end = "2000-08-14"` includes a capture at 23:00 on that day.
@@ -228,6 +238,43 @@ Settings for old servers, in `[site]` and `[versions]`:
 - `origin`: the start of the Wayback links, for example `"http://www.microsoft.com"`.
 - `index_to_dir = "always"`: `dir/default.asp`, `dir/index.html` and the like are the page `dir/`, also when `dir/` has no capture. The other addresses get redirect pages.
 - `[download] scope` and `exclude` also set which pages belong to the site. On a shared host, put only the folder of the site in `scope`.
+
+### More than one original site on one host
+
+One of our sites can have more than one original site. The first host in `original_hosts` goes at the root. Each other host goes in a folder:
+
+```toml
+[site]
+original_hosts = ["legend.example.com"]
+host_prefix = { "dev.example.com" = "/dev", "korea.example.co.kr" = "/korea" }
+host_origin = { "korea.example.co.kr" = "http://korea.example.co.kr" }   # default: http://www.<host>
+
+[[banner.sections]]
+prefix = "/korea/"
+host = "korea.example.co.kr"
+era = "2002 to 2004"
+wayback = "https://web.archive.org/web/2003/http://korea.example.co.kr/"
+```
+
+- A page of `korea.example.co.kr/img/a.htm` is at `/korea/img/a.htm`.
+- The build resolves the links of a page on its own original host. Thus `/img/a.gif` on a page in `/korea/` goes to `/korea/img/a.gif`.
+- The SEO original address and the links to the Wayback Machine use the original host of the page.
+- `[[banner.sections]]` gives the pages in a folder their own original host, era and Wayback link in the archive notice.
+- In `linkmap.toml`, `to_prefix` sends the links of another site to the folder, for example `to_prefix = "/korea"`.
+
+A second host can also stay at the root, when its pages were in a folder that the first site does not use. Do not put the host in `host_prefix`. Put its folder in `[download] scope`. The kit then knows that the pages in that folder are from the second host:
+
+```toml
+[site]
+original_hosts = ["game.example.com", "big.example.com"]
+
+[download]
+scope = ["game.example.com", "big.example.com/games/game2"]
+```
+
+- A page of `big.example.com/games/game2/a.asp` is at `/games/game2/a.asp`.
+- The links, the SEO original address and the Wayback links of the pages in `/games/game2/` use `big.example.com`. The other pages use `game.example.com`.
+- If the first host also has pages in that folder, the two sites collide. Find this before you build.
 
 ## Missing content
 
@@ -257,6 +304,33 @@ The tool finds the reason for each address in the capture index and the fetch lo
 
 `[gaps] dynamic` in `site.toml` lists the path parts of server programs, for example `/cgi-bin/`. These addresses get the reason "server program".
 
+### Files from a sister site
+
+Some sites had a sister site from the same agency, with the same paths, for example a European site with the same layout. When the Internet Archive lost a file of our site but has the sister site's file at the same path, the sister file can fill the gap:
+
+1. Put the sister host in `site.toml`:
+
+   ```toml
+   [substitute]
+   hosts = ["sister.example.com"]
+   note = ""        # text of the MISSING.md block; empty = the kit text
+   ```
+
+2. Get the index and the captures of the sister site. The `cdx` tool also indexes the `[substitute]` hosts. `download --substitute` gets all captures of these hosts into the raw store:
+
+   ```bash
+   bash kit/wsk.sh cdx <site>
+   bash kit/wsk.sh download <site> --substitute
+   ```
+
+3. Do `bash kit/wsk.sh place <site>` again.
+
+- The tool uses a sister file only when a page of our site uses the path and our hosts have no file there. A file of our hosts always wins. An HTML error page at the address of an image is not a file.
+- The tool finds the paths in the page versions that the PAGE HISTORY bar shows, in the query pages, and in the scripts and style sheets.
+- Sister pages are not used. Our site shows only the pages of our hosts.
+- In `manifest.json`, each sister file has `"substitute": true`, its real address (`original`) and the address that the page used (`substitute_for`).
+- The tool writes the list of sister files in a block of `MISSING.md`. Thus, nobody thinks that they are captures of our hosts.
+
 ### Downloads on another host
 
 Old download pages often link to files on a different host, for example `download.microsoft.com`. To keep these files and to link them to their captures:
@@ -280,7 +354,10 @@ Old download pages often link to files on a different host, for example `downloa
 `linkmap.toml` maps each original host to our host. The `crosslinks` step changes only the build output. The archived files do not change.
 
 - Only entries with `live = true` are used. Set `live = true` only after the site is deployed and answers correctly.
+- A site can link to one of our hosts before it is live. Put the host in `[crosslinks] live` in `site.toml`, for example `live = ["zootycoon2.pilzbros.com"]`. Use this only for a sister site that is on its way.
+- When a live entry is a folder of this site's own original host (for example `microsoft.com/games/zootycoon/zoo2/` in the Zoo Tycoon site), the build also writes `_redirects` rules for that folder. Then a link that the build cannot change, for example a link in a Flash movie, also goes to the other site.
 - A link goes to the same path on our host. When we do not have that page, the link goes to the home page of our host.
+- `to_prefix` puts the path in a folder of our host, for an original site that is in a folder (see [More than one original site on one host](#more-than-one-original-site-on-one-host)).
 - To tell the kit which pages another site has, put its path list in `linkmap.d/<host>.paths`. Make the list with `bash kit/wsk.sh crosslinks <site> --export-paths`.
 
 ## Settings
@@ -302,6 +379,7 @@ Each site has its settings in `sites/<site>/site.toml`. The template from `new_s
 | `[checks]` | File limit and extra issue-name patterns. |
 | `[gaps]` | Path parts of server programs, for the `gaps` tool. |
 | `[download]` | Hosts and paths to download, and patterns to skip. |
+| `[substitute]` | Sister hosts with the same paths, whose files can fill gaps. |
 
 ## Keep the kit copy up to date
 
@@ -344,4 +422,4 @@ Text that we write must obey ASD-STE100. This includes READMEs, `MISSING.md`, th
 bash tests/run_tests.sh
 ```
 
-The tests do not use the network. They test the version rule, the store paths, the site paths, the cross-links, the issue-reference check, the commit hook, the build of an empty site, the versions build from captures, and the `place` and `localize` steps on a site in a folder of a shared IIS host.
+The tests do not use the network. They test the version rule, the store paths, the site paths, the cross-links, the issue-reference check, the commit hook, the build of an empty site, the versions build from captures, the `place` and `localize` steps on a site in a folder of a shared IIS host, and the files from a sister site.
