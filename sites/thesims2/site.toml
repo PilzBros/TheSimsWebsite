@@ -27,8 +27,8 @@ known_missing = "known_missing.txt"
 public = "public"
 
 [rights]
-holder = ""                           # for example "Electronic Arts Inc."
-companies = []                        # companies that do not host or endorse the site
+holder = "Electronic Arts Inc."
+companies = ["Electronic Arts", "Maxis"]
 wayback = ""                          # Wayback link in the banner (default: the main original host)
 
 [theme]
@@ -47,7 +47,7 @@ width = "764px"
 
 [banner]
 label = ""                            # default: UNOFFICIAL ARCHIVE — NOT AN <first company> WEBSITE
-era = ""                              # for example "1999 to 2003"
+era = "2003 to 2009"
 text = ""                             # full text in HTML; empty = the kit text
 
 [seo]
@@ -60,10 +60,10 @@ noindex = ["404.html"]
 
 [seo.game]
 name = "The Sims 2"
-platform = "PC"
-date_published = ""
-developer = ""
-publisher = ""
+platform = "PC, Mac"
+date_published = "2004-09-14"
+developer = "Maxis"
+publisher = "Electronic Arts"
 
 # [[seo.descriptions]]                # first match gives the description
 # prefix = "news/"
@@ -116,4 +116,18 @@ dynamic = ["/cgi-bin/", "/servlet/", "/servlets/"]   # path parts of server prog
 [download]
 scope = ["thesims2.ea.com", "thesims2.com"]
 match_type = "host"                   # bbs.thesims2.ea.com is phase 2
-exclude = []                          # regex of original URLs to skip
+exclude = [
+  # Phase 2 (not in this site): the BBS, the Exchange, MySimPage and the
+  # player showcase. These are tens of thousands of player pages.
+  '^https?://bbs\.',
+  '(?i)^https?://[^/]+/(exchange|mysimpage|sims2_exchange|sims2_userdata)(/|$)',
+  '(?i)^https?://[^/]+/(showcase|sim_detail|sim_delete|stream|myuploads)\.php',
+  # Forms for each player item: e-mail, report, rate and petition.
+  '(?i)^https?://[^/]+/(common/)?(email|report|rate|petition)\.php',
+  # Login walls and account pages.
+  '(?i)[?&](amp;)?loginform=true',
+  '(?i)[?&](amp;)?loginrequiremsg=true',
+  '(?i)^https?://[^/]+/(login|forgot_password|forgot_name)\.php',
+  # Addresses that crawlers made from relative links after a ".php/".
+  '(?i)\.php/',
+]                                     # regex of original URLs to skip
