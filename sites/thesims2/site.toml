@@ -11,7 +11,11 @@ original_hosts = ["thesims2.ea.com", "thesims2.com"]                   # for exa
 language = "en"
 hugo = true                           # false: copy static/ only, no Hugo
 case_insensitive = false              # true: the old server ignored the case of paths (IIS); use lowercase paths
-ignore_query = []                     # query parameters that do not change the page, for example ["sid"]
+ignore_query = [                      # tracking codes: they do not change the page
+  "sssdmh", "sourceid",
+  # newsletter link codes ("nl_" and the send date)
+  "nl_011607", "nl_011708", "nl_012809", "nl_013006", "nl_013107", "nl_013108", "nl_021408", "nl_022707", "nl_022808", "nl_030807", "nl_032207", "nl_032708", "nl_032806", "nl_040507", "nl_041008", "nl_042506", "nl_042607", "nl_050107", "nl_052208", "nl_060707", "nl_061306", "nl_062107", "nl_062608", "nl_062906", "nl_071306", "nl_072408", "nl_072706", "nl_080907", "nl_082208", "nl_082608", "nl_083106", "nl_091406", "nl_092007", "nl_093008", "nl_101107", "nl_101706", "nl_102507", "nl_103008", "nl_110906", "nl_112608", "nl_112907", "nl_113006", "nl_120706", "nl_121307", "nl_122106", "nl_122707",
+]
 origin = ""                           # for Wayback links, for example "http://www.microsoft.com" (default: http://www.<first original host>)
 
 [official]
@@ -128,6 +132,9 @@ exclude = [
   '(?i)[?&](amp;)?loginform=true',
   '(?i)[?&](amp;)?loginrequiremsg=true',
   '(?i)^https?://[^/]+/(login|forgot_password|forgot_name)\.php',
+  '(?i)[?&](amp;)?forgot(screenname|password)form=true',
+  # Error pages of the server ("page not found", "not entitled").
+  '(?i)^https?://[^/]+/error\.php',
   # Addresses that crawlers made from relative links after a ".php/".
   '(?i)\.php/',
 ]                                     # regex of original URLs to skip
