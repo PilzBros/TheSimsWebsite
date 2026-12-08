@@ -137,7 +137,9 @@ match_type = "domain"
 # sites in other languages, the Life Stories demo (a different game) and
 # the later EA portal (from 2011). The rules also
 # remove addresses that crawlers made from relative links in the frame set
-# ("getcool/getcool/getcool/"). The raw store keeps the CDX rows of all of them.
+# ("getcool/getcool/getcool/"), and addresses that a page-statistics script
+# made ("&s=1024x768&c=32&j=1.3...&[AQE]"). The Wayback Machine does not send
+# these. The raw store keeps the CDX rows of all of them.
 exclude = [
   '(?i)^https?://[^/]+/(family_exchange|teleport|mysimpage|[a-z]+_exchange|bbs|webmasterbbs|registration|register|login|edit_avatar|shopping|eacom)(/|$|\?)',
   '(?i)^https?://[^/]+/+us/+(exchange[a-z_]*|userdata|teleport|register|login|dynnavbars/exchange)',
@@ -147,4 +149,5 @@ exclude = [
   '(?i)[?&](content|frame_src_content|subject)=[^&]*(exchange|register|registration|login)',
   '(?i)[?&](action=view|owner=|family_id=|lot_id=|album_id=)',
   '(?i)([a-z_]+/)\1',
+  '(?i)(\[AQE\]|%5BAQE%5D|[?&]s=[0-9]+x[0-9]+&c=[0-9]+&j=)',
 ]
