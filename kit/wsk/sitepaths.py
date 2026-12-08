@@ -6,7 +6,10 @@ give the same path to the same original address.
 Rules:
   - An address belongs to the site when its host is one of [site]
     original_hosts (or a key of [site] host_prefix), when it is in
-    [download] scope, and when no [download] exclude pattern matches it.
+    [download] scope, and when no [download] exclude or store_only pattern
+    matches it. The download tool skips only the exclude patterns, so the
+    raw store still gets the store_only addresses (for example a second
+    address form of the same pages).
     When [download] scope is empty, all paths of the original hosts belong
     to the site.
   - The path is the URL path, unquoted. [site] host_prefix puts the pages of
@@ -18,6 +21,14 @@ Rules:
     the root. Its [download] scope path tells which pages are from that
     host: with scope "microsoft.com/games/zoo2", the page "/games/zoo2/a.asp"
     is from microsoft.com and the other pages are from the first host.
+  - [site] moved_hosts lists hosts that served the same site at other times
+    (the site moved from host to host). Their pages have the same paths as
+    the pages of the first host, so a moved host does not own its [download]
+    scope folder (the rule above does not apply to it).
+  - [site] path_alias puts the pages of a copy of a folder on the pages of
+    the main folder: [["dev.example.com/copy/", "/main/"]] gives
+    "/copy/a.html" the path "/main/a.html". Thus the captures of the copy
+    are versions of the main page. The "from" part ignores case.
   - When [site] case_insensitive is true, the path is in lowercase. Use this
     for sites from servers that did not look at the case of a path (IIS).
     The old pages link to "/Games/x/" and "/games/X/" for the same file.
@@ -52,6 +63,10 @@ class SitePaths:
         self.host_origin = {h: "http://www." + h for h in self.host_prefix}
         self.host_origin.update({norm_host(k): v.rstrip("/")
                                  for k, v in s.get("host_origin", {}).items()})
+        self.alias = []
+        for frm, to in s.get("path_alias", []):
+            h, _, p = frm.partition("/")
+            self.alias.append((norm_host(h), "/" + p.strip("/"), "/" + to.strip("/")))
         self.ci = bool(s.get("case_insensitive", False))
         self.ignore = {x.lower() for x in s.get("ignore_query", [])}
         d = site["download"]
@@ -59,11 +74,13 @@ class SitePaths:
         for sc in d["scope"]:
             h, _, p = sc.partition("/")
             self.scopes.append((norm_host(h), ("/" + p) if p else ""))
-        self.exclude = [re.compile(x) for x in d["exclude"]]
+        self.exclude = [re.compile(x) for x in d["exclude"] + d.get("store_only", [])]
+        self.moved = {norm_host(h) for h in s.get("moved_hosts", [])}
         # (lowercase scope path, host) of the other hosts at the root.
         self.path_hosts = sorted(
             {(sp.lower(), sh) for sh, sp in self.scopes
-             if sp and sh != main and sh in self.hosts and sh not in self.host_prefix},
+             if sp and sh != main and sh in self.hosts and sh not in self.host_prefix
+             and sh not in self.moved},
             key=lambda x: -len(x[0]))
         for _sp, sh in self.path_hosts:
             self.host_origin.setdefault(sh, "http://www." + sh)
@@ -100,6 +117,11 @@ class SitePaths:
         if not path.startswith("/"):
             path = "/" + path
         host = norm_host(host)
+        for ah, frm, to in self.alias:
+            low = path.lower()
+            if host == ah and (low == frm.lower() or low.startswith(frm.lower() + "/")):
+                path = to + path[len(frm):]
+                break
         if host in self.host_prefix:
             path = self.host_prefix[host] + path
         if self.ci:

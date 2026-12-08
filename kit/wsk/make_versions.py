@@ -29,9 +29,14 @@ Pages:
   - "dir/index.php", "dir/index.html", "dir/default.asp" and the like are the
     same page as "dir/" when "dir/" is a page. With [versions] index_to_dir =
     "always", they are the same page as "dir/" also when "dir/" has no capture;
+  - "dir" with no slash is the same page as "dir/" (or as "dir/index.html")
+    when the folder "dir/" has pages;
   - [versions] aliases maps other paths to a page ({"/index.php" = "/"});
   - [versions] exclude lists path prefixes that get no history (forums);
-  - addresses with a query string get no history.
+  - addresses with a query string get no history. When all the parameters of
+    the query are in [versions] query_pages (for example ["languageCode"]),
+    the address is a page with history. Its path is the query file of the
+    place tool ("about.php__languageCode-2.html").
 
 Usage:
     bash kit/wsk make_versions <site> [--store DIR] [--prune]
@@ -143,11 +148,22 @@ def main():
     sp = sitepaths.SitePaths(site)
     index_always = cfg.get("index_to_dir", "if-page") == "always"
 
+    qpages = {q.lower() for q in cfg.get("query_pages", [])}
+
     def page_path(original):
         res = sp.site_path(original)
-        if res is None or res[1]:
-            return None          # not this site, or a query string (no history)
-        path = res[0]
+        if res is None:
+            return None          # not this site
+        path, query = res
+        if query:
+            # A query string gets no history, except when all its parameters
+            # are in [versions] query_pages (for example a language code).
+            # Then the page is the query file that the place tool writes.
+            names = {urllib.parse.unquote_plus(kv.split("=", 1)[0]).lower()
+                     for kv in query.split("&") if kv}
+            if not qpages or not names or not names <= qpages:
+                return None
+            path = sitepaths.query_file(path, query)
         if any(path.startswith(x) for x in exclude):
             return None
         if path.lower().endswith(FILE_EXT):
@@ -172,12 +188,32 @@ def main():
         caps.setdefault(path, {})[rec["stored"]] = rec
 
     pages = set(caps)
+    # Folders that have pages in them, and the index page of each folder.
+    folders, index_page = set(), {}
+    for p in pages:
+        parts = p.split("/")[1:-1]
+        for i in range(len(parts)):
+            folders.add("/" + "/".join(parts[:i + 1]) + "/")
+        m = INDEX_RE.match(p)
+        if m:
+            index_page.setdefault(m.group(1), p)
+
     def group(path):
         if path in aliases:
             return aliases[path]
         m = INDEX_RE.match(path)
         if m and (index_always or m.group(1) in pages):
             return m.group(1)
+        if not path.endswith("/") and (path + "/" in pages or path + "/" in folders):
+            # "dir" with no slash is the page "dir/" (or its index page). The
+            # server sent the same page, and a file "dir" cannot be next to
+            # the folder "dir/".
+            folder = path + "/"
+            if folder in pages:
+                return folder
+            if folder in index_page:
+                return group(index_page[folder])
+            return folder
         return path
 
     # Count all captures in the index (also the identical ones) for each page.
@@ -205,7 +241,7 @@ def main():
                 data = fh.read()
             ok, text = is_real(site, data, ts, vol)
             if not ok:
-                why[(ts, path)] = text
+                why[rec["stored"]] = text      # one entry for each store record
         # A page that has only short captures (a menu in a frame, a small
         # window) uses its short captures. Other reasons still apply.
         inside = [w for w in why.values() if w != "outside official dates"]
@@ -244,7 +280,10 @@ def main():
                             "url": v["url"], "original": v["original"], "wayback": v["wayback"],
                             "capture": v["capture"], "sha256": v["sha256"],
                             "text_changed": n == 0 or versions[n - 1]["text"] != v["text"]})
-        members = sorted({p for p in pages if group(p) == key} | {key})
+        # "dir" with no slash gets no file of its own: a file "dir" cannot be
+        # next to the folder "dir/", and Cloudflare Pages sends "dir" to "dir/".
+        members = sorted({p for p in pages if group(p) == key
+                          and not (not p.endswith("/") and p + "/" in folders)} | {key})
         index.append({"page": key, "slug": s, "urls": members,
                       "captures": all_counts.get(key, len(entries)), "versions": entries})
 
