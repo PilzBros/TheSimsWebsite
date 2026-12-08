@@ -1,0 +1,129 @@
+
+<html>
+<head>
+<title>navbar</title>
+<script language=javascript>
+var menu="";
+var submenu="";
+
+
+var exp_thesims1_on = new Image();
+var exp_thesims1_off = new Image();
+exp_thesims1_on.src = "../images/local/nav2004/exp_thesims_on.gif";
+exp_thesims1_off.src = "../images/local/nav2004/exp_thesims_off.gif";
+var exp_makinmagic1_on = new Image();
+var exp_makinmagic1_off = new Image();
+exp_makinmagic1_on.src = "../images/local/nav2004/exp_makinmagic_on.gif";
+exp_makinmagic1_off.src = "../images/local/nav2004/exp_makinmagic_off.gif";
+var exp_superstars1_on = new Image();
+var exp_superstars1_off = new Image();
+exp_superstars1_on.src = "../images/local/nav2004/exp_superstar_on.gif";
+exp_superstars1_off.src = "../images/local/nav2004/exp_superstar_off.gif";
+var exp_unleashed1_on = new Image();
+var exp_unleashed1_off = new Image();
+exp_unleashed1_on.src = "../images/local/nav2004/exp_unleashed_on.gif";
+exp_unleashed1_off.src = "../images/local/nav2004/exp_unleashed_off.gif";
+var exp_vacation1_on = new Image();
+var exp_vacation1_off = new Image();
+exp_vacation1_on.src = "../images/local/nav2004/exp_vacation_on.gif";
+exp_vacation1_off.src = "../images/local/nav2004/exp_vacation_off.gif";
+var exp_hotdate1_on = new Image();
+var exp_hotdate1_off = new Image();
+exp_hotdate1_on.src = "../images/local/nav2004/exp_hotdate_on.gif";
+exp_hotdate1_off.src = "../images/local/nav2004/exp_hotdate_off.gif";
+var exp_houseparty1_on = new Image();
+var exp_houseparty1_off = new Image();
+exp_houseparty1_on.src = "../images/local/nav2004/exp_houseparty_on.gif";
+exp_houseparty1_off.src = "../images/local/nav2004/exp_houseparty_off.gif";
+var exp_livinlarge1_on = new Image();
+var exp_livinlarge1_off = new Image();
+exp_livinlarge1_on.src = "../images/local/nav2004/exp_livinlarge_on.gif";
+exp_livinlarge1_off.src = "../images/local/nav2004/exp_livinlarge_off.gif";
+// on click change selected image, turn off old
+function click1(ident) { 
+	if (submenu != "") document.images[submenu].src=eval(submenu + "_off.src");
+	submenu=ident;
+} 
+
+// on mouse over change from off to on if not selected
+function over(ident) { 
+	if(ident!=submenu) document.images[ident].src = eval(ident + "_on.src");
+} 
+
+// on mouseout turn off image if not selected item
+function out(ident) { 
+	if (submenu != ident) document.images[ident].src=eval(ident + "_off.src");
+
+	//for (j=0; j < subImages.length; j++) {
+	//	if(submenu!=subImages[j]) 
+	//		document.images[subImages[j]].src=eval(subImages[j] + "_off.src");
+	//	}
+} 
+
+</script>
+
+<style type="text/css">
+body,html {
+font-family: Arial, Helvetica, sans-serif; font-size: 10pt;
+scrollbar-base-color: MEDIUM;
+scrollbar-face-color: MEDIUM;
+scrollbar-track-color: BACKGROUND;
+scrollbar-highlight-color: LIGHT;
+scrollbar-3dlight-color: MEDIUM;
+scrollbar-shadow-color: DARK;
+scrollbar-darkshadow-color: MEDIUM;
+scrollbar-arrow-color: DARK;
+ }
+	
+</style>
+</head>
+	
+<body bgcolor="white" background="../images/local/leftbg.gif">
+<div id="home" style="position:absolute; width:137; height:92; z-index:5; left: 0px; top: 8px; visibility: visible">
+
+<div id="home" style="position:relative;  z-index:5; left: 0px; top: 0px; visibility: visible">
+<a href="/us/index.html" target="_top"><img 
+src="../images/local/nav2004/simslogo_flag.gif" 
+name="simslogo"
+width="172" height="90" border="0"></a>
+</div>
+<div id="a" style="position:relative; z-index:5; left: 0px; top: -4px; visibility: visible"> 
+<a href="/us/index.html?menu=news&content=news/index.html" target="_top"><img src="../images/local/nav2004/news_off.gif" border="0" onmouseover="document.news.src='../images/local/nav2004/news_on.gif'" onmouseout="document.news.src='../images/local/nav2004/news_off.gif'" name="news"></a><a href="/us/index.html?menu=about&mode=close&content=about/index.html" target="_top"><img src="../images/local/nav2004/about_on.gif" border="0" name="about"></a><div id="a" style="position:relative; z-index:5; left: 20px; top: 0px; visibility: visible"><a href="../about/index.html" target="content"><img src="../images/local/nav2004/exp_thesims_off.gif" border="0"
+ onClick="click1('exp_thesims1')"
+ onmouseover="over('exp_thesims1')"
+ onmouseout="out('exp_thesims1')" name="exp_thesims1"></a></div><div id="a" style="position:relative; z-index:5; left: 20px; top: 0px; visibility: visible"><a href="../about/makinmagic/" target="content"><img src="../images/local/nav2004/exp_makinmagic_off.gif" border="0"
+ onClick="click1('exp_makinmagic1')"
+ onmouseover="over('exp_makinmagic1')"
+ onmouseout="out('exp_makinmagic1')" name="exp_makinmagic1"></a></div><div id="a" style="position:relative; z-index:5; left: 20px; top: 0px; visibility: visible"><a href="../about/superstar/" target="content"><img src="../images/local/nav2004/exp_superstar_off.gif" border="0"
+ onClick="click1('exp_superstars1')"
+ onmouseover="over('exp_superstars1')"
+ onmouseout="out('exp_superstars1')" name="exp_superstars1"></a></div><div id="a" style="position:relative; z-index:5; left: 20px; top: 0px; visibility: visible"><a href="../about/unleashed/" target="content"><img src="../images/local/nav2004/exp_unleashed_off.gif" border="0"
+ onClick="click1('exp_unleashed1')"
+ onmouseover="over('exp_unleashed1')"
+ onmouseout="out('exp_unleashed1')" name="exp_unleashed1"></a></div><div id="a" style="position:relative; z-index:5; left: 20px; top: 0px; visibility: visible"><a href="../about/vacation/" target="content"><img src="../images/local/nav2004/exp_vacation_off.gif" border="0"
+ onClick="click1('exp_vacation1')"
+ onmouseover="over('exp_vacation1')"
+ onmouseout="out('exp_vacation1')" name="exp_vacation1"></a></div><div id="a" style="position:relative; z-index:5; left: 20px; top: 0px; visibility: visible"><a href="../about/hotdate/" target="content"><img src="../images/local/nav2004/exp_hotdate_off.gif" border="0"
+ onClick="click1('exp_hotdate1')"
+ onmouseover="over('exp_hotdate1')"
+ onmouseout="out('exp_hotdate1')" name="exp_hotdate1"></a></div><div id="a" style="position:relative; z-index:5; left: 20px; top: 0px; visibility: visible"><a href="../about/houseparty/" target="content"><img src="../images/local/nav2004/exp_houseparty_off.gif" border="0"
+ onClick="click1('exp_houseparty1')"
+ onmouseover="over('exp_houseparty1')"
+ onmouseout="out('exp_houseparty1')" name="exp_houseparty1"></a></div><div id="a" style="position:relative; z-index:5; left: 20px; top: 0px; visibility: visible"><a href="../about/expansionpack/index.html" target="content"><img src="../images/local/nav2004/exp_livinlarge_off.gif" border="0"
+ onClick="click1('exp_livinlarge1')"
+ onmouseover="over('exp_livinlarge1')"
+ onmouseout="out('exp_livinlarge1')" name="exp_livinlarge1"></a></div><a href="/us/index.html?menu=exchange&content=exchange/index.html" target="_top"><img src="../images/local/nav2004/exchange_off.gif" border="0" onmouseover="document.exchange.src='../images/local/nav2004/exchange_on.gif'" onmouseout="document.exchange.src='../images/local/nav2004/exchange_off.gif'" name="exchange"></a><a href="/us/index.html?menu=getcool&content=getcool/" target="_top"><img src="../images/local/nav2004/getcool_off.gif" border="0" onmouseover="document.getcool.src='../images/local/nav2004/getcool_on.gif'" onmouseout="document.getcool.src='../images/local/nav2004/getcool_off.gif'" name="getcool"></a><a href="/us/index.html?menu=community&content=/us/chat/" target="_top"><img src="../images/local/nav2004/community_off.gif" border="0" onmouseover="document.community.src='../images/local/nav2004/community_on.gif'" onmouseout="document.community.src='../images/local/nav2004/community_off.gif'" name="community"></a><img src="../images/local/nav2004/navend.gif"  border="0"></a>
+</div>
+
+<div id="a" style="position:relative; z-index:5; left: 5px; top: 4px; visibility: visible"> 
+<a href="/us/index.html?content=about/bustinout/index.html" target="_top" ><img src="../images/local/nav2004/simsbo_logo_flag.gif" width="166" height="68" border="0" name="simsbologo"></a>
+</div>
+<a href="/us/index.html?menu=newsbo&content=about/bustinout/news/" target="_top"><img src="../images/local/nav2004/news_off.gif" border="0" onmouseover="document.newsbo.src='../images/local/nav2004/news_on.gif'" onmouseout="document.newsbo.src='../images/local/nav2004/news_off.gif'" name="newsbo"></a><a href="/us/index.html?menu=aboutbo&content=about/bustinout/index.html" target="_top"><img src="../images/local/nav2004/aboutbo_off.gif" border="0" onmouseover="document.aboutbo.src='../images/local/nav2004/aboutbo_on.gif'" onmouseout="document.aboutbo.src='../images/local/nav2004/aboutbo_off.gif'" name="aboutbo"></a><a href="/us/index.html?menu=getcoolbo&content=about/bustinout/downloadables/" target="_top"><img src="../images/local/nav2004/getcool_off.gif" border="0" onmouseover="document.getcoolbo.src='../images/local/nav2004/getcool_on.gif'" onmouseout="document.getcoolbo.src='../images/local/nav2004/getcool_off.gif'" name="getcoolbo"></a><a href="/us/navbars/navbar.php?menu=communitybo" target="_self"><img src="../images/local/nav2004/community_off.gif" border="0" onmouseover="document.communitybo.src='../images/local/nav2004/community_on.gif'" onmouseout="document.communitybo.src='../images/local/nav2004/community_off.gif'" name="communitybo"></a><img src="../images/local/nav2004/navend.gif"  border="0"></a>
+
+</div>
+
+</div>
+</body>
+</html>
+
+

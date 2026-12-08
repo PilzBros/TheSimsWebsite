@@ -1,0 +1,368 @@
+BODY {
+	margin : 10px 5px;
+	background-color : #046EB8;
+}
+
+.normal {
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 10pt;
+	color : #000000;
+}
+
+.buy {
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+	color : #000000;
+}
+
+.look {
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+	color : #666666;
+}
+
+.pipe {
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+	color : #666666;
+}
+
+.about {
+	font-family : Comic Sans MS,Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+	color : #7F7F7F;
+}
+
+A.buy {
+	COLOR : #990000;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+}
+A.buy:link {
+	COLOR : #990000;
+}
+A.buy:hover {
+	COLOR : #000000;
+}
+A.buy:active {
+	COLOR : #990000;
+}
+A.buy:visited {
+	COLOR : #990000;
+}
+A.buy:visited:hover {
+	COLOR : #000000;
+}
+
+A.og {
+	COLOR : #336699;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+}
+A.og:link {
+	COLOR : #336699;
+}
+A.og:hover {
+	COLOR : #000000;
+}
+A.og:active {
+	COLOR : #336699;
+}
+A.og:visited {
+	COLOR : #336699;
+}
+A.og:visited:hover {
+	COLOR : #000000;
+}
+
+A.v {
+	COLOR : #666600;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+}
+A.v:link {
+	COLOR : #666600;
+}
+A.v:hover {
+	COLOR : #000000;
+}
+A.v:active {
+	COLOR : #666600;
+}
+A.v:visited {
+	COLOR : #666600;
+}
+A.v:visited:hover {
+	COLOR : #000000;
+}
+
+A.h {
+	COLOR : #990000;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+}
+A.h:link {
+	COLOR : #990000;
+}
+A.h:hover {
+	COLOR : #000000;
+}
+A.h:active {
+	COLOR : #990000;
+}
+A.h:visited {
+	COLOR : #990000;
+}
+A.h:visited:hover {
+	COLOR : #000000;
+}
+
+A.p {
+	COLOR : #660099;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+}
+A.p:link {
+	COLOR : #660099;
+}
+A.p:hover {
+	COLOR : #000000;
+}
+A.p:active {
+	COLOR : #660099;
+}
+A.p:visited {
+	COLOR : #660099;
+}
+A.p:visited:hover {
+	COLOR : #000000;
+}
+
+A.l {
+	COLOR : #006633;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+}
+A.l:link {
+	COLOR : #006633;
+}
+A.l:hover {
+	COLOR : #000000;
+}
+A.l:active {
+	COLOR : #006633;
+}
+A.l:visited {
+	COLOR : #006633;
+}
+A.l:visited:hover {
+	COLOR : #000000;
+}
+
+A.o {
+	COLOR : #333333;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+}
+A.o:link {
+	COLOR : #333333;
+}
+A.o:hover {
+	COLOR : #000000;
+}
+A.o:active {
+	COLOR : #333333;
+}
+A.o:visited {
+	COLOR : #333333;
+}
+A.o:visited:hover {
+	COLOR : #000000;
+}
+
+A.ul {
+	COLOR : #3E509A;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+}
+A.ul:link {
+	COLOR : #3E509A;
+}
+A.ul:hover {
+	COLOR : #000000;
+}
+A.ul:active {
+	COLOR : #3E509A;
+}
+A.ul:visited {
+	COLOR : #3E509A;
+}
+A.ul:visited:hover {
+	COLOR : #000000;
+}
+
+A.help {
+	COLOR : #003366;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+	font-weight : bold
+}
+A.help:link {
+	COLOR : #003366;
+}
+A.help:hover {
+	COLOR : #000000;
+}
+A.help:active {
+	COLOR : #003366;
+}
+A.help:visited {
+	COLOR : #003366;
+}
+A.help:visited:hover {
+	COLOR : #000000;
+}
+
+A.legal {
+	COLOR : #333333;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+}
+A.legal:link {
+	COLOR : #333333;
+}
+A.legal:hover {
+	COLOR : #000000;
+}
+A.legal:active {
+	COLOR : #333333;
+}
+A.legal:visited {
+	COLOR : #333333;
+}
+A.legal:visited:hover {
+	COLOR : #000000;
+}
+
+.td-white {
+	background-color: #FFFFFF;
+}
+.td-dpblue {
+	background-color: #046EB8;
+}	
+.td-aqblue {
+	background-color: #00CCFF;
+}
+.td-og1 {
+	background-color: #AED0E8;
+}
+.td-og2 {
+	background-color: #DCF6FF;
+}
+.td-xb {
+	background-color: #C4C4A5;
+}
+.td-v1 {
+	background-color: #FFFFD8;
+}
+.td-v2 {
+	background-color: #E2E2B7;
+}
+.td-h1 {
+	background-color: #FFE5DE;
+}
+.td-h2 {
+	background-color: #E3CBC4;
+}
+.td-p1 {
+	background-color: #F3E6FF;
+}
+.td-p2 {
+	background-color: #CABAD8;
+}
+.td-v1 {
+	background-color: #FFFFD8;
+}
+.td-v2 {
+	background-color: #E2E2B7;
+}
+.td-l1 {
+	background-color: #E6FFF8;
+}
+.td-l2 {
+	background-color: #C7DFD8;
+}
+.td-o1 {
+	background-color: #EEEEEE;
+}
+.td-o2 {
+	background-color: #D6D4D4;
+}
+.td-ul1 {
+	background-color: #E5F7FF;
+}
+.td-ul2 {
+	background-color: #CFDEE5;
+}
+.td-ss1 {
+	background-color: #F5A857;
+}
+.td-ss2 {
+	background-color: #F4D5A4;
+}
+.td-mm1 {
+	background-color: #027FB8;
+}
+.td-mm2 {
+	background-color: #72D0DA;
+}
+#nav{
+	position:absolute;
+	left: 0px;
+	top: 60px;
+	z-index : 100;
+}
+
+A.ss {
+	COLOR : #CC3300;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+}
+A.ss:link {
+	COLOR : #CC3300;
+}
+A.ss:hover {
+	COLOR : #000000;
+}
+A.ss:active {
+	COLOR : #CC3300;
+}
+A.ss:visited {
+	COLOR : #CC3300;
+}
+A.ss:visited:hover {
+	COLOR : #CC3300;
+}
+
+A.mm {
+	COLOR : #093564;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 8pt;
+}
+A.mm:link {
+	COLOR : #DCF6FF;
+}
+A.mm:hover {
+	COLOR : #000000;
+}
+A.mm:active {
+	COLOR : #DCF6FF;
+}
+A.mm:visited {
+	COLOR : #DCF6FF;
+}
+A.mm:visited:hover {
+	COLOR : #000000;
+}
+}
+

@@ -1,0 +1,25 @@
+<!-- Home Page - checks to see if user registered -->
+
+<html>
+
+	<head>
+		<script language="Javascript" src="../code/cookie.js"></script>
+	</head>
+
+	<body>
+		<script>
+		// see if there is a cookie
+		//top.gbRegistered = registeredUserP();
+                var userTest = registeredUserP();
+		userTest = registeredUserP();
+
+		//if(top.gbRegistered) { // if there is, they are registered. May need to get an actual value
+		if(userTest) { // if there is, they are registered. May need to get an actual value
+			location = "mainreg.phtml";
+		} else {
+			//location = "mainnew.html";
+			location = "mainreg.phtml";
+		}
+		</script>
+	</body>
+<html>

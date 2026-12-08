@@ -1,0 +1,141 @@
+@charset "utf-8";
+/* CSS Document */
+
+body{
+	background: #ffffff url('../images/bg.jpg') repeat-x center top;
+	margin: 0;
+	padding: 0;
+	text-align: center;
+	}
+	
+p, a, img{
+	font-family: Arial, Helvetica, sans-serif;
+	color: #008ac4;
+	text-align: center;
+	font-size: 10px;
+	margin: 0px;
+	padding: 0px;
+	line-height: normal;
+	border: 0;
+	outline: 0;
+	}
+	
+.clear{
+	clear: both;
+	}
+
+#container{
+	min-width: 1000px;
+	height: 700px;
+    margin: 0px auto;
+    text-align: center;
+    background:  url('../images/main.jpg') no-repeat center top;
+    border: none;
+	}
+
+#content{
+	width: 1000px;
+    padding: 0px;
+	margin: 0px auto;
+	text-align:left;
+	}
+	
+#logo{
+	width: 380px; 
+	height: 285px;
+	margin: 0px auto;
+	}
+	
+#logo img{
+	-ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF)"; /* IE8 */   
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF);   /* IE6 & 7 */      
+	zoom: 1;
+	}
+	
+#simsLogo{
+	display: none;
+	}
+	
+#welcomeWord{
+	display: none;
+	}
+	
+#flags{
+	width: 600px;
+	height: 235px;
+	margin-left: 160px;
+    background:  url('../images/box.png') no-repeat left top;
+	}
+
+#flags ul{
+	text-align: center;
+	padding-top: 27px;
+	padding-left: 25px;
+	margin-top: 0px;
+	margin-left: 0px;
+	margin-bottom: 0px;
+	color: white;
+	width: 550px;
+	
+	}
+
+#flags ul li{
+	display: inline;
+	padding-left: 0;
+	padding-right: 0;
+	padding-bottom: 0px;
+	padding-top: 0px;
+	}
+
+#flags img{ 
+	background: no-repeat center top;
+	cursor: pointer;
+	}
+	
+#welcome{
+	margin-top: 10px;
+	margin-left: 142px;
+	}
+	
+#gameLogos{
+	width: 900px;
+	height: 200px;
+	margin-left: 10px;
+	text-align: center;
+	}
+
+#gameLogos a{
+	display: inline-block;
+	margin-left: -3px;
+	background: url(../images/logoSep.jpg) top right no-repeat;
+	}
+
+#gameLogos img{
+	background: url(../images/logoSep.jpg) top left no-repeat;
+	-ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF)"; /* IE8 */   
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF);   /* IE6 & 7 */      
+	zoom: 1;
+	}
+
+#footer{
+	width: 600px;
+    text-align: center;
+	margin-left: 160px;
+	display: none;
+	}
+	
+.footerImage{
+	width: 86px;
+	float: left;
+	margin:10px 10px 20px 20px;
+	}
+	
+.footerText{
+	width: 450px;
+	float: left;
+	margin:35px 20px 20px 0px;
+	}
+	
+#preload{
+	display: none;
+	}

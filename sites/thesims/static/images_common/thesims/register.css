@@ -1,0 +1,88 @@
+/* Style sheet for Registration pages*/
+
+A:link { color: #113399}
+A:visited { color: #113399}
+A:hover {color:#0099ff;}
+
+BODY, TABLE, TD, TH 
+{	
+	font-family:arial, sans-serif;
+	font-size: 10pt;
+	color: #000000;
+	bgcolor: #111111
+}
+
+
+.Normal
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-size: 10pt;
+	color: #000000;
+}
+
+.NormalBold
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-size: 10pt;
+	font-weight: bold;
+	color: #000000;
+}
+
+.NormalItalic
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-size: 10pt;
+	font-style: italic;
+	color: #000000;
+}
+
+.NormalRed
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-size: 10pt;
+	color: #AB0200;
+}
+
+.NormalBoldRed
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-weight: bold;
+	font-size: 10pt;
+	color: #AB0200;
+}
+
+
+.Title
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-weight: bold;
+	font-size: 12pt;
+	color: #113399;
+}
+
+
+.Legal
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-size: 8pt;
+	color: #000000;
+}
+
+.LegalBold
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-weight: bold;
+	font-size: 8pt;
+	color: #000000;
+}
+
+.RedLegal
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-size: 8pt;
+	color: #AB0200;
+}
+
+
+
+
