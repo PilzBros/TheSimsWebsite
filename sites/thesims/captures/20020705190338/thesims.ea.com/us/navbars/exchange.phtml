@@ -1,0 +1,138 @@
+<html>
+<head>
+<title>Navbar</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<!-- ImageReady Preload Script (nav bar4.psd) -->
+<script language="JavaScript">
+
+function newImage(arg) {
+	if (document.images) {
+		rslt = new Image();
+		rslt.src = arg;
+		return rslt;
+	}
+}
+
+function changeImages() {
+	if (document.images && (preloadFlag == true)) {
+		for (var i=0; i<changeImages.arguments.length; i+=2) {
+			document[changeImages.arguments[i]].src = changeImages.arguments[i+1];
+		}
+	}
+}
+
+var preloadFlag = false;
+function preloadImages() {
+	if (document.images) {
+		navbar2_ea_navbar2_download_over = newImage("images/navbar2_ea-navbar2_download.gif");
+		navbar2_download_over = newImage("images/navbar2_download-over.gif");
+		preloadFlag = true;
+	}
+}
+
+var downwindow;
+
+function popwin(URL, Name, Props, thisWin)
+{
+	var newwin = open(URL, Name, Props);
+        if (newwin.opener == null)
+        	newwin.opener = window;
+        newwin.opener.name = thisWin;
+        return newwin;
+}
+
+function setPages()
+{
+
+	preloadImages();
+
+
+}
+
+function Download()
+{
+
+pubwindow = popwin('../teleport/down/1.login.phtml?action=download&subject=&owner=', 'Teleporter', 'width=650,height=350,resizable=1,scrollbars=1,status=0,toolbar=0', 'FamilyWebPages');}
+
+
+</script>
+<!-- End Preload Script -->
+</head>
+<body bgcolor="#FFFFFF" onload="setPages()">
+<!-- ImageReady Slices (nav bar4.psd) -->
+<table border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td>
+			<img src="images/spacer.gif" width="86" height="1"></td>
+		<td>
+			<img src="images/spacer.gif" width="94" height="1"></td>
+		<td>
+			<img src="images/spacer.gif" width="253" height="1"></td>
+		<td>
+			<img src="images/spacer.gif" width="305" height="1"></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td rowspan="4">
+			<a href="../index.html" target="_top">
+				<img src="images/navbar2_home.gif" width="86" height="64" border="0" alt="Home"></a></td>
+		<td colspan="2">
+			<img src="images/spacer.gif" width="347" height="11"></td>
+		<td rowspan="2">
+			<img src="images/spacer.gif" width="305" height="27"></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="11"></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+			<map name="ImageMap65154">
+			<area shape="rect" alt="Register" coords="1,1,60,16" href="../index.html?action=section&subject=register" target="_top">
+			<area shape="rect" alt="Sitemap" coords="62,1,119,16" href="../index.html?action=section&subject=sitemap" target="_top">
+			<area shape="rect" alt="EA Store" coords="124,1,187,16" href="http://eastore.ea.com" target="_blank">
+			<area shape="rect" alt="EA.com" coords="188,1,246,16" href="http://www.ea.com" target="_blank">
+			<area shape="rect" alt="Support" coords="255,1,329,16" href="../index.html?action=section&subject=support" target="_top"></map>
+			<img name="navbar2_ea" src="images/navbar2_ea.gif" width="347" height="16" border="0" usemap="#ImageMap65154"></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="16"></td>
+	</tr>
+	<tr>
+		<td rowspan="4">
+			<a href="javascript:Download()"
+			   onmouseover="changeImages('navbar2_download', 'images/navbar2_download-over.gif'); return true;"
+			   onmouseout="changeImages('navbar2_download', 'images/navbar2_download.gif'); return true;">
+				<img name="navbar2_download" src="images/navbar2_download.gif" width="94" height="59" border="0"></a></td>
+		<td colspan="2">
+			<img src="images/spacer.gif" width="558" height="14"></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="14"></td>
+	</tr>
+	<tr>
+		<td colspan="2" rowspan="2">
+			<map name="ImageMap42268">
+			<area shape="rect" alt="About" coords="30,8,109,26" href="../index.html?action=section&subject=about" target="_top">
+			<area shape="rect" alt="Exchange" coords="121,6,216,27" href="../index.html?action=section&subject=exchange" target="_top">
+			<area shape="rect" alt="Get Cool" coords="228,7,306,27" href="../index.html?action=section&subject=getcool" target="_top">
+			<area shape="rect" alt="News" coords="315,6,350,29" href="../index.html?action=section&subject=news" target="_top">
+			<area shape="rect" alt="SimDay Events" coords="360,7,433,28" href="../index.html?action=section&subject=events" target="_top">
+			<area shape="rect" alt="Chat" coords="446,7,534,27" href="../index.html?action=section&subject=chat" target="_top"></map>
+			<img src="images/navbar2_sims.gif" width="558" height="33" border="0" usemap="#ImageMap42268"></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="23"></td>
+	</tr>
+	<tr>
+		<td rowspan="2">
+			<img src="images/spacer.gif" width="86" height="22"></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="10"></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+			<img src="images/spacer.gif" width="558" height="12"></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="12"></td>
+	</tr>
+</table>
+
+<!-- End ImageReady Slices -->
+</body>
+</html>

@@ -1,0 +1,620 @@
+<html>
+
+	<head>
+		<meta http-equiv="content-type" content="text/html;charset=ISO-8859-1">
+		<meta name="generator" content="Adobe GoLive 5">
+		<title>the sims</title>
+		<csscriptdict>
+			<script><!--
+CSInit = new Array;
+function CSScriptInit() {
+if(typeof(skipPage) != "undefined") { if(skipPage) return; }
+idxArray = new Array;
+for(var i=0;i<CSInit.length;i++)
+	idxArray[i] = i;
+CSAction2(CSInit, idxArray);}
+function CSClickReturn () {
+	var bAgent = window.navigator.userAgent; 
+	var bAppName = window.navigator.appName;
+	if ((bAppName.indexOf("Explorer") >= 0) && (bAgent.indexOf("Mozilla/3") >= 0) && (bAgent.indexOf("Mac") >= 0))
+		return true; // dont follow link
+	else return false; // dont follow link
+}
+
+
+
+
+
+
+CSAg = window.navigator.userAgent; CSBVers = parseInt(CSAg.charAt(CSAg.indexOf("/")+1),10);
+function IsIE() { return CSAg.indexOf("MSIE") > 0;}
+function CSIEStyl(s) { return document.all.tags("div")[s].style; }
+function CSNSStyl(s) { return CSFindElement(s,0); }
+function CSFindElement(n,ly) { if (CSBVers < 4) return document[n];
+	var curDoc = ly ? ly.document : document; var elem = curDoc[n];
+	if (!elem) { for (var i=0;i<curDoc.layers.length;i++) {
+		elem = CSFindElement(n,curDoc.layers[i]); if (elem) return elem; }}
+	return elem;
+}
+
+
+function CSButtonReturn () {
+	var bAgent = window.navigator.userAgent; 
+	var bAppName = window.navigator.appName;
+	if ((bAppName.indexOf("Explorer") >= 0) && (bAgent.indexOf("Mozilla/3") >= 0) && (bAgent.indexOf("Mac") >= 0))
+		return false; // follow link
+	else return true; // follow link
+}
+
+CSIm = new Object();
+function CSIShow(n,i) {
+	if (document.images) {
+		if (CSIm[n]) {
+			var img = (!IsIE()) ? CSFindElement(n,0) : document[n];
+			if (img && typeof(CSIm[n][i].src) != "undefined") {img.src = CSIm[n][i].src;}
+			if(i != 0)
+				self.status = CSIm[n][3];
+			else
+				self.status = " ";
+			return true;
+		}
+	}
+	return false;
+}
+function CSILoad(action) {
+	im = action[1];
+	if (document.images) {
+		CSIm[im] = new Object();
+		for (var i=2;i<5;i++) {
+			if (action[i] != '') { CSIm[im][i-2] = new Image(); CSIm[im][i-2].src = action[i]; }
+			else CSIm[im][i-2] = 0;
+		}
+		CSIm[im][3] = action[5];
+	}
+}
+CSStopExecution = false;
+function CSAction(array) { 
+	return CSAction2(CSAct, array);
+}
+function CSAction2(fct, array) { 
+	var result;
+	for (var i=0;i<array.length;i++) {
+		if(CSStopExecution) return false; 
+		var actArray = fct[array[i]];
+		if (actArray == null) return false;
+		var tempArray = new Array;
+		for(var j=1;j<actArray.length;j++) {
+			if((actArray[j] != null) && (typeof(actArray[j]) == "object") && (actArray[j].length == 2)) {
+				if(actArray[j][0] == "VAR") {
+					tempArray[j] = CSStateArray[actArray[j][1]];
+				}
+				else {
+					if(actArray[j][0] == "ACT") {
+						tempArray[j] = CSAction(new Array(new String(actArray[j][1])));
+					}
+				else
+					tempArray[j] = actArray[j];
+				}
+			}
+			else
+				tempArray[j] = actArray[j];
+		}			
+		result = actArray[0](tempArray);
+	}
+	return result;
+}
+CSAct = new Object;
+
+
+CSLoopIsRunning = false; CSFctArray = new Array; CSTimeoutID = null;
+function CSLoop() {	
+	CSLoopIsRunning = false;
+	for (i=0;i<CSFctArray.length;i++) {
+		var curFct = CSFctArray[i];
+		if (curFct)	{
+			if (curFct.DoFunction(curFct)) { CSLoopIsRunning = true; curFct.counter++; }
+			else CSFctArray[i] = 0;
+		}
+	}
+	if (CSLoopIsRunning) CSTimeoutID = setTimeout("CSLoop()", 1);
+}
+function CSStartFunction(fct,data) {
+	if (!CSLoopIsRunning) { CSFctArray = 0; CSFctArray = new Array; }
+	var fctInfo = new Object;
+	fctInfo.DoFunction = fct; fctInfo.counter = 0; fctInfo.data = data;
+	CSFctArray[CSFctArray.length] = fctInfo; 
+	if (!CSLoopIsRunning) CSLoop();
+}
+function CSStopFunction(sceneName) {
+	var i;
+	for (i=0;i<CSFctArray.length;i++) {
+		var curFct = CSFctArray[i];
+		if (curFct){ if (curFct.data.name == sceneName){ CSFctArray[i] = 0; return; } }
+	}
+}
+function CSStopComplete() {
+	if (CSTimeoutID == null) return;
+	clearTimeout (CSTimeoutID); CSLoopIsRunning = false; CSTimeoutID = null;
+}
+
+function CSSetStylePos(s,d,p) { if (IsIE()) { if (d == 0) CSIEStyl(s).posLeft = p; else CSIEStyl(s).posTop = p; }
+	else { if (d == 0) CSNSStyl(s).left = p; else CSNSStyl(s).top = p; } }
+function CSGetStylePos(s,d) { if (IsIE()) { if (d == 0) return CSIEStyl(s).posLeft; else return CSIEStyl(s).posTop; }
+	else { if (d == 0) return CSNSStyl(s).left; else return CSNSStyl(s).top; }}
+
+function CSSetStyleVis(s,v) { if (IsIE()) CSIEStyl(s).visibility = (v == 0) ? "hidden" : "visible";
+	else CSNSStyl(s).visibility = (v == 0) ? 'hide' : 'show'; }
+function CSGetStyleVis(s) { if (IsIE()) return (CSIEStyl(s).visibility == "hidden") ? 0 : 1;
+	else return (CSNSStyl(s).visibility == 'hide') ? 0 : 1;}
+
+function CSSetStyleDepth(style,depth) { if (IsIE()) CSIEStyl(style).zIndex = depth; else CSNSStyl(style).zIndex = depth;}
+function CSGetStyleDepth(style) { if (IsIE()) return (CSIEStyl(style).zIndex); else return (CSNSStyl(style).zIndex); }
+
+CSSeqArray = new Array;
+function CSSeqActionFct(seq,loopCount,continueLoop) {
+	if ((seq.loop < 2) || ((loopCount % 2) != 0)) {
+		for (var i=0;i<seq.actionCount;i++) {
+			if (seq.actions[3*i + 1] <= seq.frame) {
+				if ((loopCount > 1) && (seq.actions[3*i + 1] < seq.start)) continue;
+				if (seq.actions[3*i + 2] < loopCount) {
+					seq.actions[3*i + 2] = loopCount; CSLoopIsRunning = true;
+					CSAction(new Array(seq.actions[3*i + 0])); continueLoop = true;
+				}
+			} else { continueLoop = true; break; }
+		}
+	} else {
+		for (var i=seq.actionCount-1;i>=0;i--) {
+			if (seq.actions[3*i + 1] > seq.frame) {
+				if (seq.actions[3*i + 1] > seq.end) continue;
+				if (seq.actions[3*i + 2] < loopCount) {
+					seq.actions[3*i + 2] = loopCount; CSLoopIsRunning = true;
+					CSAction(new Array(seq.actions[3*i + 0])); continueLoop = true;
+				}
+			} else { continueLoop = true; break; }
+		}
+	}
+	return continueLoop;
+}		
+function CSSeqFunction(fctInfo)
+{
+	var seq = fctInfo.data; var oldFrame = seq.frame;
+	var newTicks = (new Date()).getTime();
+	seq.frame = Math.round((seq.fps * (newTicks - seq.startTicks)/1000.0) - 0.5);
+	var continueLoop  = false; var loopCount = 1;
+	
+	if (seq.loop > 0) {
+		continueLoop = true;
+		if (seq.loop == 1) {
+			var iv = (seq.end - seq.start);
+			var f = Math.round(((seq.frame - seq.start) / iv) - 0.5);
+			if (f < 0) f = 0;
+			loopCount = f+1;
+			seq.frame = seq.start + ((seq.frame - seq.start) % (seq.end - seq.start));
+		} else {
+			var iv = (seq.end - seq.start);
+			var f = Math.round(((seq.frame - seq.start) / iv) - 0.5);
+			if (f < 0) f = 0;
+			loopCount = f+1;
+			f = (seq.frame - seq.start) % (2 * iv);
+			if (f > iv) f = 2*iv - f;
+			seq.frame = seq.start + f;
+		}
+	}
+	continueLoop = CSSeqActionFct(seq,loopCount,continueLoop);
+	for (var i=0;i<seq.tracks.length;i++) {
+		var track = seq.tracks[i]; var frameCount = 0; var lastCount = 0; var partCount = 0;
+		var partIdx = track.parts.ticks.length;
+		for (var k=0;k<track.parts.ticks.length;k++) {
+			frameCount += track.parts.ticks[k];
+			if (frameCount > seq.frame) { partIdx = k; partCount = seq.frame - lastCount; break; }
+			lastCount = frameCount;
+		}
+		if (partIdx < track.parts.ticks.length) {
+			var type=track.parts.moveType[partIdx];
+			if(type==1) CSSetLinearPos (track, partIdx, partCount);
+			else if(type==2) CSSetCurvePos (track, partIdx, partCount);
+			else if(type==3) if (oldFrame != seq.frame) CSSetRandomPos (track, partIdx, partCount);
+							 else { x = CSGetStylePos(track.layer,0); y = CSGetStylePos(track.layer,1); }
+			CSSetStyleVis(track.layer,track.parts.visibilities[partIdx]);
+			CSSetStyleDepth(track.layer,track.parts.depths[partIdx]);
+			continueLoop = true;
+		} else {
+			var partIdx = track.parts.moveType.length-1;
+			var posArray = track.parts.positions;
+			var x = posArray[partIdx * 6 + 0]; var y = posArray[partIdx * 6 + 1];
+			CSSetStylePos(track.layer,0,x); CSSetStylePos(track.layer,1,y);
+			CSSetStyleVis(track.layer,track.parts.visibilities[partIdx]);
+			CSSetStyleDepth(track.layer,track.parts.depths[partIdx]);
+		}
+	}
+	return continueLoop;
+}
+function CSSetLinearPos (track, partIdx, partCount) {
+	var curTicks = track.parts.ticks[partIdx];
+	var pIdx1 = partIdx * 6; var pIdx2 = (partIdx+1) * 6;
+	var posArray = track.parts.positions;
+	var x = posArray[pIdx1 + 0]; var y = posArray[pIdx1 + 1];
+	var x1,x2,y1,y2;
+	var factor = partCount/curTicks;
+	x1 = x; y1 = y;
+	x2 = posArray[pIdx2 + 0]; y2 = posArray[pIdx2 + 1];
+	x = x1 * (1-factor) + x2 * factor; y = y1 * (1-factor) + y2 * factor;
+	CSSetStylePos(track.layer,0,x); CSSetStylePos(track.layer,1,y);
+}
+function CSSetCurvePos (track, partIdx, partCount) {
+	var curTicks = track.parts.ticks[partIdx];
+	var pIdx1 = partIdx * 6; var pIdx2 = (partIdx+1) * 6;
+	var posArray = track.parts.positions;
+	var x = posArray[pIdx1 + 0]; var y = posArray[pIdx1 + 1];
+	var x1,x2,x3,x4,y1,y2,y3,y4;
+	var factor = partCount/curTicks;
+	var t = factor; var u = t * t; var v = u * t;
+	var val1 = 3*(u-t) - v + 1; var val2 = 3*(v+t - 2*u); var val3 = 3*(u-v); var val4 = v;
+	x1 = x; y1 = y; x2 = posArray[pIdx1 + 2]; y2 = posArray[pIdx1 + 3];
+	x3 = posArray[pIdx1 + 4]; y3 = posArray[pIdx1 + 5];
+	x4 = posArray[pIdx2 + 0]; y4 = posArray[pIdx2 + 1];
+	x = x1 * val1 + x2 * val2 + x3 * val3 + x4 * val4;
+	y = y1 * val1 + y2 * val2 + y3 * val3 + y4 * val4;
+	CSSetStylePos(track.layer,0,x); CSSetStylePos(track.layer,1,y);
+}
+function CSSetRandomPos (track, partIdx, partCount) {
+	var curTicks = track.parts.ticks[partIdx];
+	var pIdx1 = partIdx * 6; var pIdx2 = (partIdx+1) * 6;
+	var posArray = track.parts.positions;
+	var x = posArray[pIdx1 + 0]; var y = posArray[pIdx1 + 1];
+	var x1,x2,y1,y2;
+	var factor = partCount/curTicks;
+	x1 = x; y1 = y;
+	x2 = posArray[pIdx2 + 0]; y2 = posArray[pIdx2 + 1];
+	var factorx = Math.random(); var factory = Math.random();
+	x = x1 * (1-factorx) + x2 * factorx; y = y1 * (1-factory) + y2 * factory;
+	CSSetStylePos(track.layer,0,x); CSSetStylePos(track.layer,1,y);
+}
+function CSStartSeq(name) {
+	var seq = CSGetScene(name); var date = new Date()
+	seq.startTicks = date.getTime()
+	for (var i=0;i<seq.actionCount;i++) seq.actions[3*i+2] = 0;
+	CSStartFunction(CSSeqFunction,seq);
+}
+function CSSceneObj (name,fps,loop,start,end,frame,sTicks,numAct,acts,tracks) {
+	this.name=name;this.fps=fps;this.loop=loop;this.start=start;this.end=end;
+	this.frame=frame;this.startTicks=sTicks;this.actionCount=numAct;
+	this.actions=acts;this.tracks=tracks;
+}
+function CSTrackObj (name,partIdx,partCount,parts) {
+	this.layer=name;this.partIdx=partIdx;this.partCount=partCount;this.parts=parts;
+}
+function CSPartObj (ticks,pos,depths,vis,moveType) {
+	this.ticks=ticks;this.positions=pos;this.depths=depths;this.visibilities=vis;
+	this.moveType=moveType;
+}
+function CSGetScene (name) {
+	for (i=0;i<CSSeqArray.length;i++) { var seq = CSSeqArray[i]; if (seq.name==name) return seq; }
+	return 0;
+}
+
+
+function CSAutoStartScene(action) { CSStartSeq (action[1]); }
+
+
+
+
+
+function CSSetImageURL(action) {
+	var img = null;
+	if (document.images) {
+		if (!IsIE()) img = CSFindElement(action[1],0);
+		else img = document.images[action[1]];
+		if (img) img.src = action[2];
+	}
+}
+function CSOpenWindow(action) {
+	var wf = "";	
+	wf = wf + "width=" + action[3];
+	wf = wf + ",height=" + action[4];
+	wf = wf + ",resizable=" + (action[5] ? "yes" : "no");
+	wf = wf + ",scrollbars=" + (action[6] ? "yes" : "no");
+	wf = wf + ",menubar=" + (action[7] ? "yes" : "no");
+	wf = wf + ",toolbar=" + (action[8] ? "yes" : "no");
+	wf = wf + ",directories=" + (action[9] ? "yes" : "no");
+	wf = wf + ",location=" + (action[10] ? "yes" : "no");
+	wf = wf + ",status=" + (action[11] ? "yes" : "no");		
+	window.open(action[1],action[2],wf);
+}
+CSImages=new Array();
+function CSPreloadImage(action) {
+	if (document.images) { CSImages[CSImages.length]=new Image(); CSImages[CSImages.length-1].src=action[1]; }
+}
+
+// --></script>
+		</csscriptdict>
+		<csactiondict>
+			<script><!--
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'attic',/*URL*/'images/main/05.gif',/*URL*/'images/main/05_over.gif',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'live large',/*URL*/'images/main/05a.gif',/*URL*/'images/main/05a_over.gif',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'hottub',/*URL*/'images/main/12.gif',/*URL*/'images/main/12_over.gif',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'bedroom',/*URL*/'images/main/17.gif',/*URL*/'images/main/17_over.gif',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'front door',/*URL*/'images/main/19.gif',/*URL*/'images/main/19_over.gif',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'web cams',/*URL*/'images/main/15.gif',/*URL*/'images/main/15_over.gif',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'lawn',/*URL*/'images/main/16.gif',/*URL*/'images/main/16_over.gif',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'living room',/*URL*/'images/main/21.gif',/*URL*/'images/main/21_over.gif',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'home movie corner',/*URL*/'images/main/22.gif',/*URL*/'',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'headline_1',/*URL*/'images/main/25_1.gif',/*URL*/'',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'headline_2',/*URL*/'images/main/25_2.gif',/*URL*/'',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'headline_3',/*URL*/'images/main/25_3.gif',/*URL*/'',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'headlines',/*URL*/'images/main/26.gif',/*URL*/'',/*URL*/'','');
+CSSeqArray[CSSeqArray.length] = new CSSceneObj(/*CMP*/"Scene 1",8,1,0,421,0,0,0,new Array(),new Array(new CSTrackObj(/*CMP*/"blimp",0,0,new CSPartObj(new Array(76,344,0),new Array(640,-150,0,0,0,0,500,30,0,0,0,0,-350,-40,0,0,0,0),new Array(3,3,0),new Array(1,1,1),new Array(1,1,2)))));
+CSInit[CSInit.length] = new Array(CSAutoStartScene,/*CMP*/'Scene 1');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/05_over.gif');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/05a_over.gif');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/16_over.gif');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/09_over.gif');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/12_over.gif');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/15_over.gif');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/17_over.gif');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/19_over.gif');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/21_over.gif');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/22_over.gif');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/26_over_1.gif');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/26_over_2.gif');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/main/26_over_3.gif');
+CSAct[/*CMP*/ 'B63980A69'] = new Array(CSSetImageURL,/*CMP*/ 'live large',/*URL*/ 'images/main/05a_over.gif');
+CSAct[/*CMP*/ 'B63980A611'] = new Array(CSSetImageURL,/*CMP*/ 'live large',/*URL*/ 'images/main/05a.gif');
+CSAct[/*CMP*/ 'B63980A613'] = new Array(CSOpenWindow,/*URL*/ 'tour_main.htm','_blank',460,350,false,false,false,false,false,false,false);
+CSAct[/*CMP*/ 'B63980A615'] = new Array(CSSetImageURL,/*CMP*/ 'front door',/*URL*/ 'images/main/19_over.gif');
+CSAct[/*CMP*/ 'B63980A617'] = new Array(CSSetImageURL,/*CMP*/ 'front door',/*URL*/ 'images/main/19.gif');
+CSAct[/*CMP*/ 'B63980A619'] = new Array(CSOpenWindow,/*URL*/ 'tour_main.htm','_blank',460,350,false,false,false,false,false,false,false);
+CSAct[/*CMP*/ 'B63980A621'] = new Array(CSSetImageURL,/*CMP*/ 'bedroom',/*URL*/ 'images/main/17_over.gif');
+CSAct[/*CMP*/ 'B63980A623'] = new Array(CSSetImageURL,/*CMP*/ 'bedroom',/*URL*/ 'images/main/17.gif');
+CSAct[/*CMP*/ 'B63980A625'] = new Array(CSOpenWindow,/*URL*/ 'cam_main.htm','_blank',410,430,false,false,false,false,false,false,false);
+CSAct[/*CMP*/ 'B63980A627'] = new Array(CSOpenWindow,/*URL*/ 'hottub_2.htm','blank',360,400,false,false,false,false,false,false,false);
+CSAct[/*CMP*/ 'B63980A629'] = new Array(CSSetImageURL,/*CMP*/ 'hottub',/*URL*/ 'images/main/12_over.gif');
+CSAct[/*CMP*/ 'B63980A631'] = new Array(CSSetImageURL,/*CMP*/ 'hottub',/*URL*/ 'images/main/12.gif');
+CSAct[/*CMP*/ 'B63980A633'] = new Array(CSOpenWindow,/*URL*/ 'home_main.htm','_blank',410,430,false,false,false,false,false,false,false);
+CSAct[/*CMP*/ 'B63980A635'] = new Array(CSSetImageURL,/*CMP*/ 'home movie corner',/*URL*/ 'images/main/22_over.gif');
+CSAct[/*CMP*/ 'B63980A637'] = new Array(CSSetImageURL,/*CMP*/ 'home movie corner',/*URL*/ 'images/main/22.gif');
+CSAct[/*CMP*/ 'B63980A639'] = new Array(CSSetImageURL,/*CMP*/ 'headlines',/*URL*/ 'images/main/26_over_3.gif');
+CSAct[/*CMP*/ 'B63980A641'] = new Array(CSSetImageURL,/*CMP*/ 'headlines',/*URL*/ 'images/main/26.gif');
+CSAct[/*CMP*/ 'B63980A643'] = new Array(CSSetImageURL,/*CMP*/ 'headlines',/*URL*/ 'images/main/26_over_2.gif');
+CSAct[/*CMP*/ 'B63980A645'] = new Array(CSSetImageURL,/*CMP*/ 'headlines',/*URL*/ 'images/main/26.gif');
+CSAct[/*CMP*/ 'B63980A647'] = new Array(CSSetImageURL,/*CMP*/ 'headlines',/*URL*/ 'images/main/26_over_1.gif');
+CSAct[/*CMP*/ 'B63980A649'] = new Array(CSSetImageURL,/*CMP*/ 'headlines',/*URL*/ 'images/main/26.gif');
+CSAct[/*CMP*/ 'B639890E92'] = new Array(CSSetImageURL,/*CMP*/ 'headlines',/*URL*/ 'images/main/26_over_1.gif');
+CSAct[/*CMP*/ 'B639892793'] = new Array(CSSetImageURL,/*CMP*/ 'headlines',/*URL*/ 'images/main/26.gif');
+CSAct[/*CMP*/ 'B639893394'] = new Array(CSSetImageURL,/*CMP*/ 'headlines',/*URL*/ 'images/main/26_over_2.gif');
+CSAct[/*CMP*/ 'B639893D95'] = new Array(CSSetImageURL,/*CMP*/ 'headlines',/*URL*/ 'images/main/26.gif');
+CSAct[/*CMP*/ 'B639894C96'] = new Array(CSSetImageURL,/*CMP*/ 'headlines',/*URL*/ 'images/main/26_over_3.gif');
+CSAct[/*CMP*/ 'B639895897'] = new Array(CSSetImageURL,/*CMP*/ 'headlines',/*URL*/ 'images/main/26.gif');
+CSAct[/*CMP*/ 'B639A2A90'] = new Array(CSSetImageURL,/*CMP*/ 'attic',/*URL*/ 'images/main/05_over.gif');
+CSAct[/*CMP*/ 'B639A2BE1'] = new Array(CSSetImageURL,/*CMP*/ 'attic',/*URL*/ 'images/main/05.gif');
+CSAct[/*CMP*/ 'B63AB5F010'] = new Array(CSOpenWindow,/*URL*/ 'hottub_2.htm','_blank',360,400,false,false,false,false,false,false,false);
+CSAct[/*CMP*/ 'B63AC22F358'] = new Array(CSSetImageURL,/*CMP*/ 'lawn',/*URL*/ 'images/main/16_over.gif');
+CSAct[/*CMP*/ 'B63AC23E359'] = new Array(CSSetImageURL,/*CMP*/ 'lawn',/*URL*/ 'images/main/16.gif');
+
+// --></script>
+		</csactiondict>
+		<csactions>
+			<csaction name="B63980A69" class="Set Image URL" type="onevent" val0="live large" val1="images/main/05a_over.gif">
+			<csaction name="B63980A611" class="Set Image URL" type="onevent" val0="live large" val1="images/main/05a.gif">
+			<csaction name="B63980A613" class="Open Window" type="onevent" val0="tour_main.htm" val1="_blank" val2="460" val3="350" val4="false" val5="false" val6="false" val7="false" val8="false" val9="false" val10="false">
+			<csaction name="B63980A615" class="Set Image URL" type="onevent" val0="front door" val1="images/main/19_over.gif">
+			<csaction name="B63980A617" class="Set Image URL" type="onevent" val0="front door" val1="images/main/19.gif">
+			<csaction name="B63980A619" class="Open Window" type="onevent" val0="tour_main.htm" val1="_blank" val2="460" val3="350" val4="false" val5="false" val6="false" val7="false" val8="false" val9="false" val10="false">
+			<csaction name="B63980A621" class="Set Image URL" type="onevent" val0="bedroom" val1="images/main/17_over.gif">
+			<csaction name="B63980A623" class="Set Image URL" type="onevent" val0="bedroom" val1="images/main/17.gif">
+			<csaction name="B63980A625" class="Open Window" type="onevent" val0="cam_main.htm" val1="_blank" val2="410" val3="430" val4="false" val5="false" val6="false" val7="false" val8="false" val9="false" val10="false">
+			<csaction name="B63980A627" class="Open Window" type="onevent" val0="hottub_2.htm" val1="blank" val2="360" val3="400" val4="false" val5="false" val6="false" val7="false" val8="false" val9="false" val10="false">
+			<csaction name="B63980A629" class="Set Image URL" type="onevent" val0="hottub" val1="images/main/12_over.gif">
+			<csaction name="B63980A631" class="Set Image URL" type="onevent" val0="hottub" val1="images/main/12.gif">
+			<csaction name="B63980A633" class="Open Window" type="onevent" val0="home_main.htm" val1="_blank" val2="410" val3="430" val4="false" val5="false" val6="false" val7="false" val8="false" val9="false" val10="false">
+			<csaction name="B63980A635" class="Set Image URL" type="onevent" val0="home movie corner" val1="images/main/22_over.gif">
+			<csaction name="B63980A637" class="Set Image URL" type="onevent" val0="home movie corner" val1="images/main/22.gif">
+			<csaction name="B63980A639" class="Set Image URL" type="onevent" val0="headlines" val1="images/main/26_over_3.gif">
+			<csaction name="B63980A641" class="Set Image URL" type="onevent" val0="headlines" val1="images/main/26.gif">
+			<csaction name="B63980A643" class="Set Image URL" type="onevent" val0="headlines" val1="images/main/26_over_2.gif">
+			<csaction name="B63980A645" class="Set Image URL" type="onevent" val0="headlines" val1="images/main/26.gif">
+			<csaction name="B63980A647" class="Set Image URL" type="onevent" val0="headlines" val1="images/main/26_over_1.gif">
+			<csaction name="B63980A649" class="Set Image URL" type="onevent" val0="headlines" val1="images/main/26.gif">
+			<csaction name="B63984E450" class="Preload Image" type="onload" val0="images/main/05_over.gif">
+			<csaction name="B63984FF52" class="Preload Image" type="onload" val0="images/main/16_over.gif">
+			<csaction name="B639851753" class="Preload Image" type="onload" val0="images/main/09_over.gif">
+			<csaction name="B639852054" class="Preload Image" type="onload" val0="images/main/12_over.gif">
+			<csaction name="B639852C55" class="Preload Image" type="onload" val0="images/main/15_over.gif">
+			<csaction name="B639853D56" class="Preload Image" type="onload" val0="images/main/17_over.gif">
+			<csaction name="B639854C57" class="Preload Image" type="onload" val0="images/main/19_over.gif">
+			<csaction name="B639855958" class="Preload Image" type="onload" val0="images/main/21_over.gif">
+			<csaction name="B639856759" class="Preload Image" type="onload" val0="images/main/26_over_1.gif">
+			<csaction name="B639857860" class="Preload Image" type="onload" val0="images/main/26_over_2.gif">
+			<csaction name="B639858561" class="Preload Image" type="onload" val0="images/main/26_over_3.gif">
+			<csaction name="B639890E92" class="Set Image URL" type="onevent" val0="headlines" val1="images/main/26_over_1.gif">
+			<csaction name="B639892793" class="Set Image URL" type="onevent" val0="headlines" val1="images/main/26.gif">
+			<csaction name="B639893394" class="Set Image URL" type="onevent" val0="headlines" val1="images/main/26_over_2.gif">
+			<csaction name="B639893D95" class="Set Image URL" type="onevent" val0="headlines" val1="images/main/26.gif">
+			<csaction name="B639894C96" class="Set Image URL" type="onevent" val0="headlines" val1="images/main/26_over_3.gif">
+			<csaction name="B639895897" class="Set Image URL" type="onevent" val0="headlines" val1="images/main/26.gif">
+			<csaction name="B639A2A90" class="Set Image URL" type="onevent" val0="attic" val1="images/main/05_over.gif">
+			<csaction name="B639A2BE1" class="Set Image URL" type="onevent" val0="attic" val1="images/main/05.gif">
+			<csaction name="B639A7BC0" class="Preload Image" type="onload" val0="images/main/05a_over.gif">
+			<csaction name="B639A7FB1" class="Preload Image" type="onload" val0="images/main/22_over.gif">
+			<csaction name="B63AB5F010" class="Open Window" type="onevent" val0="hottub_2.htm" val1="_blank" val2="360" val3="400" val4="false" val5="false" val6="false" val7="false" val8="false" val9="false" val10="false">
+			<csaction name="B63AC22F358" class="Set Image URL" type="onevent" val0="lawn" val1="images/main/16_over.gif">
+			<csaction name="B63AC23E359" class="Set Image URL" type="onevent" val0="lawn" val1="images/main/16.gif">
+		</csactions>
+		<style media="screen" type="text/css"><!--
+#blimp   { position: absolute; z-index: 3; top: -150px; left: 640px; width: 334px; height: 125px; visibility: visible }
+--></style>
+		<csactionitem name="B63984E450"></csactionitem>
+		<csactionitem name="B639A7BC0"></csactionitem>
+		<csactionitem name="B63984FF52"></csactionitem>
+		<csactionitem name="B639851753"></csactionitem>
+		<csactionitem name="B639852054"></csactionitem>
+		<csactionitem name="B639852C55"></csactionitem>
+		<csactionitem name="B639853D56"></csactionitem>
+		<csactionitem name="B639854C57"></csactionitem>
+		<csactionitem name="B639855958"></csactionitem>
+		<csactionitem name="B639A7FB1"></csactionitem>
+		<csactionitem name="B639856759"></csactionitem>
+		<csactionitem name="B639857860"></csactionitem>
+		<csactionitem name="B639858561"></csactionitem>
+		<cssequencer default="0">
+			<cssequence name="Scene 1" fps="8" loop="on" start="0" end="421" autoplay="on">
+				<cstrack layer="blimp" parts="0,640,-150,3,1,1,#ccccff,76,500,30,3,1,1,#ccccff,420,-350,-40,,1,2,#ccccff"></cstrack>
+			</cssequence>
+		</cssequencer>
+	</head>
+
+<div style="position:absolute; visibility:hidden;">
+<!-- SiteCatalyst code version: H.2.
+Copyright 1997-2005 Omniture, Inc. More info available at
+http://www.omniture.com -->
+<script language="JavaScript" src="/jscript/s_code.js"></script>
+<script language="JavaScript"><!--
+/* You may give each page an identifying name, server, and channel on
+the next lines. */
+s.pageName="TheSims.com About Microsite 1100"
+s.server=""
+s.channel="About"
+s.pageType="Home"
+s.prop1=""
+s.prop2=""
+s.prop3=""
+s.prop4=""
+s.prop5=""
+/* E-commerce Variables */
+s.campaign=""
+s.state=""
+s.zip=""
+s.events=""
+s.products=""
+s.purchaseID=""
+s.eVar1=""
+s.eVar2=""
+s.eVar3=""
+s.eVar4=""
+s.eVar5=""
+/************* DO NOT ALTER ANYTHING BELOW THIS LINE ! **************/
+var s_code=s.t();if(s_code)document.write(s_code)//--></script>
+<script language="JavaScript"><!--
+if(navigator.appVersion.indexOf('MSIE')>=0)document.write(unescape('%3C')+'\!-'+'-')
+//--></script><!--/DO NOT REMOVE/-->
+<!-- End SiteCatalyst code version: H.2. -->
+</div>
+
+
+	<body onload="CSScriptInit();" background="images/main/background.gif" bgcolor="#99ccff" topmargin="0" leftmargin="0" marginwidth="0" marginheight="0" alink="#336600" link="#336600" vlink="#336600">
+		<div align="center">
+			<table border="0" cellpadding="0" cellspacing="0" width="711" height="749">
+				<tr>
+					<td valign="top" align="right">
+						<div align="center">
+							<table border="0" cellpadding="0" cellspacing="0">
+								<tr height="63">
+									<td height="63" width="701"><img src="images/main/01.gif" width="319" height="63" border="0"><img src="images/main/02.gif" width="147" height="63" border="0"><img src="images/main/03.gif" width="233" height="63" border="0"></td>
+								</tr>
+								<tr height="190">
+									<td height="190" width="701">
+										<table border="0" cellpadding="0" cellspacing="0">
+											<tr height="190">
+												<td height="190">
+													<table border="0" cellpadding="0" cellspacing="0">
+														<tr height="165">
+															<td height="165"><img src="images/main/04.gif" width="31" height="165" border="0"><csobj w="207" h="165" t="Button" ht="images/main/05_over.gif" csover="B63980A69" csout="B63980A611"><a href="http://www.ea.com/storeEntry.jsp?sSku=15008&sDestinationURL=DETAIL&sEntryPoint=EXPSITE" target="_blank" onmouseover="CSAction(new Array(/*CMP*/'B63980A69'));return CSIShow(/*CMP*/'attic',1)" onmouseout="CSAction(new Array(/*CMP*/'B63980A611'));return CSIShow(/*CMP*/'attic',0)" onclick="return CSButtonReturn()"><img src="images/main/05.gif" width="207" height="165" name="attic" border="0"></a></csobj><csobj w="81" h="165" t="Button" ht="images/main/05a_over.gif" csover="B639A2A90" csout="B639A2BE1"><a href="http://www.ea.com/storeEntry.jsp?sSku=142278938&sDestinationURL=DETAIL&sEntryPoint=EXPSITE" target="_blank" onmouseover="CSAction(new Array(/*CMP*/'B639A2A90'));return CSIShow(/*CMP*/'live large',1)" onmouseout="CSAction(new Array(/*CMP*/'B639A2BE1'));return CSIShow(/*CMP*/'live large',0)" onclick="return CSButtonReturn()"><img src="images/main/05a.gif" width="81" height="165" name="live large" border="0"></a></csobj></td>
+														</tr>
+														<tr height="25">
+															<td height="25"><img src="images/main/08.gif" width="31" height="25" border="0"><img src="images/main/09.gif" width="207" height="25" border="0"><img src="images/main/10.gif" width="81" height="25" border="0"></td>
+														</tr>
+													</table>
+												</td>
+												<td height="190" width="147"><img src="images/main/06.gif" width="147" height="88" border="0"><img src="images/main/11.gif" width="147" height="102" border="0"></td>
+												<td height="190" width="233"><img src="images/main/07.gif" width="233" height="88" border="0"><csobj w="233" h="102" t="Button" csclick="B63AB5F010" ht="images/main/12_over.gif" csover="B63AC22F358" csout="B63AC23E359"><a href="#" onmouseover="CSAction(new Array(/*CMP*/'B63AC22F358'));return CSIShow(/*CMP*/'hottub',1)" onmouseout="CSAction(new Array(/*CMP*/'B63AC23E359'));return CSIShow(/*CMP*/'hottub',0)" onclick="CSAction(new Array(/*CMP*/'B63AB5F010'));return CSClickReturn()"><img src="images/main/12.gif" width="233" height="102" name="hottub" border="0"></a></csobj></td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr height="276">
+									<td height="276" width="701">
+										<table border="0" cellpadding="0" cellspacing="0">
+											<tr>
+												<td width="238">
+													<table border="0" cellpadding="0" cellspacing="0" width="64">
+														<tr height="42">
+															<td height="42" width="238"><img src="images/main/13.gif" width="117" height="42" border="0"><img src="images/main/14.gif" width="121" height="42" border="0"></td>
+														</tr>
+														<tr height="132">
+															<td height="132" width="238"><csobj w="238" h="132" t="Button" csover="B63980A615" csout="B63980A617" csclick="B63980A613" ht="images/main/17_over.gif"><a href="#" onmouseover="CSAction(new Array(/*CMP*/'B63980A615'));return CSIShow(/*CMP*/'bedroom',1)" onmouseout="CSAction(new Array(/*CMP*/'B63980A617'));return CSIShow(/*CMP*/'bedroom',0)" onclick="CSAction(new Array(/*CMP*/'B63980A613'));return CSClickReturn()"><img src="images/main/17.gif" width="238" height="132" name="bedroom" border="0"></a></csobj></td>
+														</tr>
+														<tr height="102">
+															<td height="102" width="238"><img src="images/main/18.gif" width="49" height="102" border="0"><csobj w="139" h="102" t="Button" ht="images/main/19_over.gif" csover="B63980A621" csout="B63980A623" csclick="B63980A619"><a href="#" onmouseover="CSAction(new Array(/*CMP*/'B63980A621'));return CSIShow(/*CMP*/'front door',1)" onmouseout="CSAction(new Array(/*CMP*/'B63980A623'));return CSIShow(/*CMP*/'front door',0)" onclick="CSAction(new Array(/*CMP*/'B63980A619'));return CSClickReturn()"><img src="images/main/19.gif" width="139" height="102" name="front door" border="0"></a></csobj><img src="images/main/20.gif" width="50" height="102" border="0"></td>
+														</tr>
+													</table>
+												</td>
+												<td>
+													<table border="0" cellpadding="0" cellspacing="0">
+														<tr height="130">
+															<td height="130" width="461"><csobj w="254" h="130" t="Button" csclick="B63980A625" ht="images/main/15_over.gif"><a href="#" onmouseover="return CSIShow(/*CMP*/'web cams',1)" onmouseout="return CSIShow(/*CMP*/'web cams',0)" onclick="CSAction(new Array(/*CMP*/'B63980A625'));return CSClickReturn()"><img src="images/main/15.gif" width="254" height="130" name="web cams" border="0"></a></csobj><csobj w="207" h="130" t="Button" csover="B63980A629" ht="images/main/16_over.gif" csout="B63980A631" csclick="B63980A627"><a href="#" onmouseover="CSAction(new Array(/*CMP*/'B63980A629'));return CSIShow(/*CMP*/'lawn',1)" onmouseout="CSAction(new Array(/*CMP*/'B63980A631'));return CSIShow(/*CMP*/'lawn',0)" onclick="CSAction(new Array(/*CMP*/'B63980A627'));return CSClickReturn()"><img src="images/main/16.gif" width="207" height="130" name="lawn" border="0"></a></csobj></td>
+														</tr>
+														<tr height="146">
+															<td height="146" width="461"><csobj w="240" h="146" t="Button" ht="images/main/21_over.gif" csclick="B63980A633" csover="B63980A635" csout="B63980A637"><a href="#" onmouseover="CSAction(new Array(/*CMP*/'B63980A635'));return CSIShow(/*CMP*/'living room',1)" onmouseout="CSAction(new Array(/*CMP*/'B63980A637'));return CSIShow(/*CMP*/'living room',0)" onclick="CSAction(new Array(/*CMP*/'B63980A633'));return CSClickReturn()"><img src="images/main/21.gif" width="240" height="146" name="living room" border="0"></a></csobj><csobj w="77" h="146" t="Button"><a href="#" onmouseover="return CSIShow(/*CMP*/'home movie corner',1)" onmouseout="return CSIShow(/*CMP*/'home movie corner',0)" onclick="return CSButtonReturn()"><img src="images/main/22.gif" width="77" height="146" name="home movie corner" border="0"></a></csobj><img src="images/main/23.gif" width="144" height="146" border="0"></td>
+														</tr>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td width="701">
+										<table border="0" cellpadding="0" cellspacing="0">
+											<tr height="78">
+												<td height="78" width="107"><img src="images/main/24.gif" width="107" height="78" border="0"></td>
+												<td height="78" width="58">
+													<table border="0" cellpadding="0" cellspacing="0">
+														<tr>
+															<td><csobj w="58" h="48" t="Button" csover="B639890E92" csout="B639892793"><a href="#" onmouseover="CSAction(new Array(/*CMP*/'B639890E92'));return CSIShow(/*CMP*/'headline_1',1)" onmouseout="CSAction(new Array(/*CMP*/'B639892793'));return CSIShow(/*CMP*/'headline_1',0)" onclick="return CSButtonReturn()"><img src="images/main/25_1.gif" width="58" height="48" name="headline_1" border="0"></a></csobj></td>
+														</tr>
+														<tr>
+															<td><csobj w="58" h="15" t="Button" csover="B639893394" csout="B639893D95"><a href="#" onmouseover="CSAction(new Array(/*CMP*/'B639893394'));return CSIShow(/*CMP*/'headline_2',1)" onmouseout="CSAction(new Array(/*CMP*/'B639893D95'));return CSIShow(/*CMP*/'headline_2',0)" onclick="return CSButtonReturn()"><img src="images/main/25_2.gif" width="58" height="15" name="headline_2" border="0"></a></csobj></td>
+														</tr>
+														<tr>
+															<td><csobj w="58" h="15" t="Button" csover="B639894C96" csout="B639895897"><a href="#" onmouseover="CSAction(new Array(/*CMP*/'B639894C96'));return CSIShow(/*CMP*/'headline_3',1)" onmouseout="CSAction(new Array(/*CMP*/'B639895897'));return CSIShow(/*CMP*/'headline_3',0)" onclick="return CSButtonReturn()"><img src="images/main/25_3.gif" width="58" height="15" name="headline_3" border="0"></a></csobj></td>
+														</tr>
+													</table>
+												</td>
+												<td height="78" width="243"><csobj w="243" h="78" t="Button"><a href="#" onmouseover="return CSIShow(/*CMP*/'headlines',1)" onmouseout="return CSIShow(/*CMP*/'headlines',0)" onclick="return CSButtonReturn()"><img src="images/main/26.gif" width="243" height="78" name="headlines" border="0"></a></csobj></td>
+												<td width="70" height="78"><img src="images/main/27.gif" width="70" height="78" border="0"></td>
+												<td height="78" width="77"><img src="images/main/28.gif" width="77" height="78" border="0" usemap="#28b63989d1"></td>
+												<td height="78" width="144"><a href="http://www.thesims.ea.com" target="_blank"><img src="images/main/29.gif" width="144" height="78" border="0"></a></td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+							<table border="0" cellpadding="0" cellspacing="0" height="142" width="700">
+								<tr height="60">
+									<td valign="bottom" align="left" height="60" width="259"><font color="#330000" size="3">This site requires Quicktime and<br>Flash Player plug-ins.<br>
+										</font></td>
+									<td valign="bottom" align="right" height="60"><font size="2"><a href="http://www.ea.com/global/legal/legalnotice.jsp" target="_blank">&copy;2000 Electronic Arts Inc. All rights reserved</a> -<a href="http://www.ea.com/global/legal/tos.jsp" target="_blank">Terms of Service</a></font></td>
+								</tr>
+								<tr>
+									<td align="left" valign="middle" width="259">
+											</td>
+									<td align="right" valign="bottom">
+									  <a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><img src="images/icons/privacy.gif" width="64" height="45" border="0"></a>
+									  <a href="http://www.esrb.org" target="_blank"><img src="images/tint.gif" width="86" height="55" border="0" alt="Comic Mischief,
+Mature Sexual Themes,
+Violence"></a>
+									</td>
+								</tr>
+							</table>
+						</div>
+					</td>
+				</tr>
+			</table>
+			<map name="28b63989d1"><area shape="rect" coords="46,1,76,63" href="http://www.thesims.ea.com" target="_blank"></map><map name="25b6397eb7"><area shape="polygon" coords="33,63,58,65,54,78,31,74" nohref onmouseover="CSAction(new Array(/*CMP*/'B63980A639'));return true;" csover="B63980A639" onmouseout="CSAction(new Array(/*CMP*/'B63980A641'));" csout="B63980A641"><area shape="polygon" coords="14,61,11,44,11,43,41,50,38,63,17,61" nohref onmouseover="CSAction(new Array(/*CMP*/'B63980A643'));return true;" csover="B63980A643" onmouseout="CSAction(new Array(/*CMP*/'B63980A645'));" csout="B63980A645"><area shape="polygon" coords="40,26,21,39,54,56,56,30,40,26" nohref onmouseover="CSAction(new Array(/*CMP*/'B63980A647'));return true;" csover="B63980A647" onmouseout="CSAction(new Array(/*CMP*/'B63980A649'));" csout="B63980A649"></map>
+			<div id="blimp">
+				<img src="images/main/blimp_1.gif" width="334" height="125" border="0"></div>
+		</div>
+		<p></p>
+	</body>
+
+</html>

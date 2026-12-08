@@ -1,0 +1,79 @@
+<html><head>
+<script language="javascript">
+<!--
+var CURR_IMAGE=0;
+var bigImages = new Array();
+var TOTAL_IMAGES = 6;
+var imagePath = "images/screenshots/";
+var thisgame = "thesiminsider";
+
+
+function loadImages()	{
+	for(a=0;a<TOTAL_IMAGES;a++)	{
+		bigImages[a] = imagePath+ "screenshot_" + (a+1) + ".jpg";
+	};
+};
+
+function next()	{
+	if (CURR_IMAGE+1<TOTAL_IMAGES)	
+		CURR_IMAGE++;
+	else	
+		CURR_IMAGE=0;		
+		
+	setImage();
+};
+
+function previous()	{
+	if(CURR_IMAGE-1>=0)
+		CURR_IMAGE--;
+	else
+		CURR_IMAGE=TOTAL_IMAGES-1;
+
+	setImage();
+};
+
+function goTo(number)	{
+	CURR_IMAGE = number;
+	setImage();	
+};
+
+function setImage()	{
+	document.images["sshot"].src = bigImages[CURR_IMAGE];
+};
+
+function writeLinks()	{
+		for(a=0;a<TOTAL_IMAGES;a++)	{
+		document.write("<a class=\"sshotlink\" href=\"javascript:goTo(" + a + "\);\">");
+		document.write((a+1) + "</a> ")
+	}
+};
+//-->
+</script>
+<style type="text/css">
+.sshotlink	{
+	font-family:arial;
+	font-size:10pt;
+	color:#ffffff;
+}
+</style>
+</head>
+<body leftmargin="0" rightmargin="0" topmargin="0" marginheight="0" marginwidth="0" onload="javascript:loadImages();" bgcolor="#0070ae">
+<center>
+<table width=355 cellpadding=0 cellspacing=0>
+<tr>
+	<td valign=middle width=332>
+		<img src="images/screenshots/exclusive_header.gif"></td>
+	<td width=23>
+		<a href="javascript:self.close();"><img src="images/screenshots/close_but.gif" border="0"></a></td>
+</tr>
+</table>
+<br>
+<a class="imagelinks-premium"><img src="images/screenshots/screenshot_1.jpg" name="sshot" border="0" class="imagelinks-premium" width=480 height=400></a><br>
+<a href="javascript:previous();" class="sshotlink">&lt; PREV</a>
+<script>
+	writeLinks();
+</script>
+ <a href="javascript:next();" class="sshotlink">NEXT &gt;</a>
+</center>
+</body>
+</html>

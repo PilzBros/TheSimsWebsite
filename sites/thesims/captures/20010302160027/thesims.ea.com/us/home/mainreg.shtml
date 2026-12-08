@@ -1,0 +1,336 @@
+<?
+include("../../register/src/reg_user.phtml");
+redirect_if_nonreg("mainnew.html");
+
+?>
+
+<html>
+
+	<head>
+		<title>Registered User Home Page</title>
+		<script language="JavaScript1.2" src="../code/copyright.js"></script>
+		<script language="Javascript" src="../code/sharednav.js"></script>
+		<script language="JavaScript"><!--
+function initPageImages() {
+		  if(document.images) {
+        	joinoff      = new Image();
+        	joinoff.src  = "images/local/joinsimwatchoff.gif";
+        	joinroll     = new Image();
+        	joinroll.src = "images/local/joinsimwatchroll.gif";
+
+        	orderoff      = new Image();
+        	orderoff.src  = "images/local/toporderoff.gif";
+        	orderroll     = new Image();
+        	orderroll.src = "images/local/toporderroll.gif";
+          }
+		setLeftNav("home");
+        }
+// -->
+		</script>
+	</head>
+
+<body bgcolor="white" onload="initPageImages();" link="#113399" alink="#113399" vlink="gray">
+<!-- <script language="javascript"> setLeftNav("home"); </script> -->
+<!-- Registered User Home Page -->
+<!-- main table (2 rows, 2 columns)-->
+	<table border="0" cellpadding="0" cellspacing="10" width="588">
+		<tr>
+			<td colspan="2" align="center" valign="top"><!-- 1st row top of table with "Create.." and "Order now"-->
+				<table border="0" cellpadding="0" cellspacing="0">
+					<tr>
+						<td><img height="64" width="395" src="images/local/top_feb4.gif" alt="The Sims: The Sims In Stores! "></td>
+						<td><!--<a href="http://www.eastore.ea.com/cgi-bin/eastore.storefront/EN/product/15008" target="_blank" onmouseover='roll("order");' onmouseout='off("order");'>--><a href="http://www.amazon.com/exec/obidos/ASIN/B000040OEI/ref=e_h_m_a_1/104-8013463-8902805" target="_blank" onmouseover='roll("order");' onmouseout='off("order");'><img height="64" width="88" src="images/local/toporderoff.gif" border="0" name="order" alt="Order Now!"></a></td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" valign="top"><!-- Second row of main table (contains tables) -->
+<!-- left column of main table contains a table with Promo1, news and language picker-->
+				<table border="0" cellpadding="0" cellspacing="2" width="75">
+					<tr>
+						<td>
+
+<!-- PROMO1 table -->
+							<table cellpadding="0" cellspacing="0" border="0">
+								<tr width="346" align="center">
+									<td><a href="../getcool/gamedownload/index.html"><img src="images/local/simsspotlightheader.gif" width="346" height="32" border="0"></a></td>
+								</tr>
+								<tr width="346" align="center">
+									<td>
+										<table bgcolor="#3666b4" width="346" cellpadding="0" cellspacing="0" border="0">
+											<tr width="346" align="center">
+												<td>
+													<table width="344" bgcolor="#f0f0f0" cellpadding="0" cellspacing="0" border="0">
+														<tr>
+															<td colspan="3"><img src="images/global/onepixel.gif" width="10" height="5" border="0" alt=""></td>
+														</tr>
+														<tr width="344" align="center">
+															<td><img src="images/global/onepixel.gif" width="10" height="1" border="0" alt=""></td>
+															<td align="left"><font face="Arial,Helvetica,sans-serif" size="2"><b>New Cuckoo Clock!</b></font><font face="Arial,Helvetica,sans-serif" size="2"><br>
+															It’s cheesy, it’s noisy, it’s ugly -- you gotta get it! A perfect addition to any house, from kitschy to classic. <BR><a href="../getcool/gamedownload/index.html">Downloads for Your Game</a>
+																
+															</td> 
+															<td width="45%" valign="top"><a href="../getcool/gamedownload/index.html"><img src="images/local/cclockfront.gif" height="110" width="120" border="0"></a></td>
+														</tr>
+														<tr>
+															<td colspan="3"><img src="images/global/onepixel.gif" width="10" height="10" border="0" alt=""></td>
+														</tr>
+													</table>
+												</td>
+											</tr>
+											<tr width="346" align="center">
+												<td><img src="images/global/onepixel.gif" width="10" height="1" border="0" alt=""></td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+					<tr>
+						<td>
+<!-- spacer row -->
+							<img height="10" width="100" src="images/global/onepixel.gif" alt=""></td>
+					</tr>
+					<tr>
+						<td>
+<!-- news table -->
+							<table cellpadding="0" cellspacing="0" border="0">
+								<tr width="346" align="center">
+									<td><a href="../news/index.html"><img src="images/local/newsheader.gif" width="346" height="27" border="0"></a></td>
+								</tr>
+								<tr width="346" align="center">
+									<td>
+										<table bgcolor="#3666b4" width="346" cellpadding="0" cellspacing="0" border="0">
+											<tr width="346" align="center">
+												<td>
+													<table width="344" bgcolor="#f0f0f0" cellpadding="0" cellspacing="0" border="0">
+														<tr>
+															<td colspan="3"><img src="images/global/onepixel.gif" width="10" height="12" border="0"></td>
+														</tr>
+														<tr width="344" align="center">
+															<td>
+																<img src="images/global/onepixel.gif" width="15" height="1" border="0" alt="">
+															</td>
+															<td align="left"> 
+															<font face="Arial,Helvetica,sans-serif" size="2"><p><b><font size="1">Friday, February 18, 2000</font></b><br>
+                                                                                                                       		 <b><font color="#000066" size="3">Valentine's Day<br>Skins Contest Winners!</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">We received some great sweetheart Skins for our Valentine's Day Contest! Check out the winners and download the Skins ...<br><a href="../events/contests/valentinewinners.html">Go to Contest Winners</a></font></p>                                 
+                                                                                                                           	  <div align="center"><hr color="#000000" width="70%" size="1"></div>
+															<font face="Arial,Helvetica,sans-serif" size="2"><p><b><font size="1">Thursday, February 17, 2000</font></b><br>
+                                                                                                                       		 <b><font color="#000066" size="3">New SimDay Download</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">More fun for your game! The Cuckoo Clock has arrived and is ready to bug your Sims.<br><a href="../getcool/gamedownload/index.html">Go to Downloads for Your Game</a></font></p>                                 
+                                                                                                                           	  <div align="center"><hr color="#000000" width="70%" size="1"></div>
+																  <font face="Arial,Helvetica,sans-serif" size="2"><p><b><font size="1">Thursday, February 17, 2000</font></b><br>
+                                                                                                                       		 <b><font color="#000066" size="3">The Simmys are Coming</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">Coming soon,  our first Family Album Contest -- The Simmys! We would like to thank everyone who made the Simmys possible ... <br><a href="../events/index.html">Go to SimDay Events!</a></font></p>                                 
+                                                                                                                           	  <div align="center"><hr color="#000000" width="70%" size="1"></div>
+																  <font face="Arial,Helvetica,sans-serif" size="2"><p><b><font size="1">Wednesday, February 16, 2000</font></b><br>
+                                                                                                                        	  <b><font color="#000066" size="3">Attention Voodoo Card Owners</font></b><br>
+																  <font face="Arial,Helvetica,sans-serif" size="2">Voodoo card owners experiencing problems with the Viewing, Saving, or Exporting of a Face, your problems are solved. This version also contains an uninstaller that can be run from the Windows Start Menu. <br><a href="../getcool/faces/index.html">Go to FaceLift!</a></font></p>                                 
+                                                                                                                        	  <div align="center"><hr color="#000000" width="70%" size="1"></div>	
+																  <font face="Arial,Helvetica,sans-serif" size="2"><p><b><font size="1">Friday, February 11, 2000</font></b><br>
+                                                                                                                       		  <b><font color="#000066" size="3">USAToday.com Review</font></b><br>
+																  <font face="Arial,Helvetica,sans-serif" size="2">Reporter A.S. Berman of USAToday.com states &quot; ... The Sims, not content merely to be a triumph of gaming artistry, also reveals life to be what it is: a glorified pursuit of food and love, punctuated by frequent trips to the loo.&quot;<br><a href="http://www.usatoday.com/life/cyber/tech/review/games/cgg135.htm" target="_blank">Go to USAToday.com</a></font></p>                                 
+                                                                                                                           	  <div align="center"><hr color="#000000" width="70%" size="1"></div>
+																 <font face="Arial,Helvetica,sans-serif" size="2"><p><b><font size="1">Friday, February 11, 2000</font></b><br>
+                                                                                                                       		 <b><font color="#000066" size="3">Taking Control of the Little People</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">Gamecenter.com said &quot; ... just as in the real world, there isn't enough time in the day to complete everything that needs to be done, so you must be extremely frugal with how your Sims spend their free time.&quot;<br><a href="http://www.gamecenter.com/Reviews/Item/0,6,0-3736,00.html" target="_blank">Gamecenter.com Review</a></font></p>                                 
+                                                                                                                           	  <div align="center"><hr color="#000000" width="70%" size="1"></div>																 
+																 <font face="Arial,Helvetica,sans-serif" size="2"><p><b><font size="1">Thursday, February 10, 2000</font></b><br>
+                                                                                                                       		 <b><font color="#000066" size="3">GamePro.com Review</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">GamePro.com gave The Sims a 5 out of 5, stating &quot; ... The game is so unique, so simple to understand, so easy to play and utterly enjoyable. It's destined to be a massive hit.&quot;<br><a href="http://www.gameproworld.com/gpw/pc/article/0,1579,4614,00.html" target="_blank">GamePro.com Review</a></font></p>                                 
+                                                                                                                           	  <div align="center"><hr color="#000000" width="70%" size="1"></div>
+																 <p><b><font size="1">Thursday, February 10, 2000</font></b><br>
+                                                                                                                       		 <b><font color="#000066" size="3">Two Great Downloads!</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">This week we have Five New Skins and Four New Wall Lights -- all created by your friendly Maxis Artists. <br><a href="../getcool/gamedownload/index.html">Go to Downloads for Your Game</a></font></p>																                                                                                                                               
+                                                                                                                                 <div align="center"><hr color="#000000" width="70%" size="1"></div>
+																 <p><b><font size="1">Thursday, February 10, 2000</font></b><br>
+                                                                                                                       		 <b><font color="#000066" size="3">Love is in The Air!</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">Our new contest is up and running! The theme: Valentine's Day. Your mission: Create a romantic couple, by February 15.<br><a href="../events/index.html#contest">Go to Contest</a></font></p>																                                                                                                                               
+                                                                                                                                 <div align="center"><hr color="#000000" width="70%" size="1"></div>
+																 <p><b><font size="1">Tuesday, February 8, 2000</font></b><br>
+                                                                                                                       		 <b><font color="#000066" size="3">The Sims on TechtalkRadio</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">Bored at work or home? Try listening to TechtalkRadio's coverage of The Sims.&quot;<BR><a href="http://www.techtalkradio.com/files/thesims.asf" target="_blank">Go to TechtalkRadio</a></font></p>																                                                                                                                               
+                                                                                                                        	 <div align="center"><hr color="#000000" width="70%" size="1"></div>
+																 <p><b><font size="1">Monday, February 7, 2000</font></b><br>
+                                                                                                                       		 <b><font color="#000066" size="3">Playing Virtual God</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">The Sims in the San Francisco Chronicle ... &quot;The Sims lets control freaks run characters' everyday lives.&quot;<BR><a href="http://www.sfgate.com/cgi-bin/article.cgi?file=/chronicle/archive/2000/02/05/DD17093.DTL" target="_blank">San Francisco Chronicle</a></font></p>																                                                                                                                               
+                                                                                                                        	 <div align="center"><hr color="#000000" width="70%" size="1"></div>
+																 <p><b><font size="1">Friday, February 4, 2000</font></b><br>
+                                                                                                                       		 <b><font color="#000066" size="3">The Sims in Time Magazine</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">Reporter Anita Hamilton takes you through the lives of her Sims in Time Magazine's February 7 issue. Want to check out The Sims on Time.com?<BR><a href="http://www.pathfinder.com/time/magazine/articles/0,3266,38420,00.html" target="_blank">Go to Time.com</a></font></p>																                                                                                                                               
+                                                                                                                        	 <div align="center"><hr color="#000000" width="70%" size="1"></div>
+																 <p><b><font size="1">Friday, February 4, 2000</font></b><br>
+													                         <b><font color="#000066" size="3">IGN.com Article</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">Check out IGN.com's review by reporter Ryan Thompson. Ryan says he &quot;uses his godlike authority to create a better, stronger, single male...&quot; <BR><a href="http://www.gaming-age.com/news4/2-2-2000-1656.shtml" target="_blank">Go to IGN.com</a></font></p>																                                                                                                                               
+                                                                                                                        	 <div align="center"><hr color="#000000" width="70%" size="1"></div>
+																 <p><b><font size="1">Thrusday, February 3, 2000</font></b><br>
+											                                         <b><font color="#000066" size="3">Enter the ETOnline.com Sim Sweepstakes</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">Check out ETOnline.com's &quot;Sim Sweepstakes&quot on Monday for a chance to have Maxis' Artists render you as a Sim. <BR><a href="http://www.etonline.com/html/CyberScoop/2161.html" target="_blank">Go to ETOnline.com</a></font></p>																                                                                                                                               
+                                                                                                                        	 <div align="center"><hr color="#000000" width="70%" size="1"></div>
+																 <p><b><font size="1">Thursday, February 3, 2000</font></b><br>
+																 <b><font color="#000066" size="3">Direct Hit from DailyRadar.com</font></b><br>
+																 <font face="Arial,Helvetica,sans-serif" size="2">The Sims received DailyRadar.com's highest rating: a Direct Hit. Read the full review. <BR><a href="http://www.dailyradar.com/reviews/game_review_542.html" target="_blank">Go to DailyRadar.com</a></font></p>																                                                                                                                               
+                                                                                                                         	 <div align="center"><hr color="#000000" width="70%" size="1"></div>	
+																 <p><b><font size="1">Thursday, February 3, 2000</font></b><br>															 
+																 <b><font color="#000066" size="3">Downloads for Your Game</font></b><br>
+																 The Sims production team has been hard at work brainstorming, creating and building downloadable fun! This SimDay we are giving you 5 new homes and a Slot Machine to be added to your game. <BR><a href="../getcool/gamedownload/index.html">Go To Downloads for Your Game</a></p>
+																 <div align="center"><hr color="#000000" width="70%" size="1"></div>
+																 <p><b><font size="1">Tuesday, February 1, 2000</font></b><br>
+                                                                                                                       		 <b><font color="#000066" size="3">The Sims Exchange Coming Soon!</font></b><br>
+																 Today we're announcing a whole new section on TheSims.com -- The Sims Exchange! When it goes live, owners of The Sims will be able to Teleport their Families, Houses and Albums to the Exchange, as well as search, browse and download new Families into their own Neighborhoods.</font></p>
+																 
+                                                                                                                                
+																</font>
+															</font></font></font></font></font></td>
+															<td>
+																<img src="images/global/onepixel.gif" width="15" height="1" border="0" alt="">
+															</td>
+														</tr>
+														<tr>
+															<td colspan="3"><img src="images/global/onepixel.gif" width="1" height="10" border="0" alt=""></td>
+														</tr>
+													</table>
+												</td>
+											</tr>
+											<tr width="346" align="center">
+												<td><img src="images/global/onepixel.gif" width="1" height="1" border="0" alt=""></td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+				</table>
+			</td>
+			<td align="center" valign="top">
+<!-- right colcumn of main table (table with join simwatch, promo 2 and other ea sites-->
+				<table border="0" cellpadding="0" cellspacing="2" width="75">
+					<tr>
+						<td align="center" valign="top">
+							<a href="../chat/index.html" onmouseover='roll("join");' onmouseout='off("join");'><img height="60" width="155" src="images/local/joinsimwatchoff.gif" name="join" border="0" alt="Chat Now!"></a>
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<img height="10" width="100" src="images/global/onepixel.gif" alt="">
+						</td>
+					</tr>
+					<tr>
+						<td>
+<!-- features fun stuff -->
+							<table cellpadding="0" cellspacing="0" border="0" width="202">
+								<tr width="202" align="center">
+									<td><a href="../events/index.html#contest"><img src="images/local/simexchangemini.gif" width="202" height="27" border="0"></a></td>
+								</tr>
+								<tr width="202" align="center">
+									<td>
+										<table bgcolor="#3666b4" width="202" cellpadding="0" cellspacing="0" border="0">
+											<tr width="200" align="center">
+												<td>
+													<table width="200" bgcolor="#f0f0f0" cellpadding="0" cellspacing="0" border="0">
+														<tr>
+															<td colspan="3"><img src="images/global/onepixel.gif" width="10" height="12" border="0"></td>
+														</tr>
+  														<tr>
+  															<td><img src="images/global/onepixel.gif" width="10" border="0"></td>
+  															<td valign="top" align="left" bgcolor="#f0f0f0">
+																<font face="Arial,Helvetica,sans-serif" size="2">
+																<p><b><nobr>Coming Soon!!</nobr></b><br>The Sims Exchange will allow you to Teleport your Families and Homes and download another player's.
+															</td>
+  															<td><img src="images/global/onepixel.gif" width="10" border="0"></td>
+														</tr>
+														<tr>
+															<td colspan="3"><img src="images/global/onepixel.gif" width="1" height="10" border="0" alt=""></td>
+														</tr>
+													</table>
+												</td>
+											</tr>
+											<tr width="202" align="center">
+												<td><img src="images/global/onepixel.gif" width="1" height="1" border="0" alt=""></td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+					<tr>
+						<td align="center" valign="top">
+							<img height="10" width="100" src="images/global/onepixel.gif" alt="">
+						</td>
+					</tr>
+					<tr>
+						<td align="center" valign="top">
+<!-- other sites row -->
+<!--  (Fan Site Spotlight) -->
+							<table cellpadding="0" cellspacing="0" border="0" width="202">
+								<tr width="202" align="center">
+									<td><a href="../chat/links/index.html"><img src="images/local/promo2header_fan.gif" width="202" height="27" border="0"></a></td>
+								</tr>
+								<tr width="202" align="center">
+									<td>
+										<table bgcolor="#3666b4" width="202" cellpadding="0" cellspacing="0" border="0">
+											<tr width="200" align="center">
+												<td>
+													<table width="200" bgcolor="#f0f0f0" cellpadding="0" cellspacing="0" border="0">
+														<tr>
+															<td colspan="3"><img src="images/global/onepixel.gif" width="10" height="12" border="0"></td>
+														</tr>
+  														<tr>
+  															<td><img src="images/global/onepixel.gif" width="10" border="0"></td>
+  															<td valign="top" align="left" bgcolor="#f0f0f0">
+																<font face="Arial,Helvetica,sans-serif" size="2">
+																<p><a href="http://thesimscenter.simstuff.com/" target="_blank">The Sims Discussion Center</a><br> This site has an easy-to-follow layout and the skins are grouped by artist! Check out this cool site, and others, by <a href="../chat/links/index.html">clicking here</a>.</font>
+
+
+															</td>
+  															<td><img src="images/global/onepixel.gif" width="10" border="0"></td>
+														</tr>
+														<tr>
+															<td colspan="3"><img src="images/global/onepixel.gif" width="1" height="10" border="0" alt=""></td>
+														</tr>
+													</table>
+												</td>
+											</tr>
+											<tr width="202" align="center">
+												<td><img src="images/global/onepixel.gif" width="1" height="1" border="0" alt=""></td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+					<tr>
+						<td align="center" valign="top">
+							<img height="10" width="100" src="images/global/onepixel.gif" alt="">
+						</td>
+					</tr>
+					<tr>
+						<td align="center" valign="top">
+<!-- other sites row -->
+								<img height="36" width="160" src="images/local/moreheader.gif"><br>
+								<a href="http://www.simcity.com" target="_blank"><img height="33" width="97" src="images/local/simcitylogo.gif" border="0" alt="SimCity 3000" vspace="10"></a><br>
+								<a href="http://www.simthemepark.com" target="_blank"><img height="33" width="97" src="images/local/themeparklogo.gif" border="0" alt="SimTheme Park"></a><br><br>
+								<a href="javascript:showCopyright(1);"><font size="1">&copy;2000 Electronic Arts. All rights reserved </font></a><font size="1">- <a href="/us/home/tos.html">Terms of Service</a><br>Site created by <a href="http://www.redhillstudios.com" target="_blank">Red Hill Studios</a></font><br>
+								<font size="1">Want to change languages? <A href="/index.phtml?newlg=yes" target="_top">Click here</A></font>
+								<br><br>
+						</td>
+					</tr>
+					<tr align="center">
+						<td>
+							<nobr><img src="images/local/teen.gif" border="0" alt="ESRB"> <a href="http://www.ea.com/privacy.html" target="_blank"><img height="41" width="60" src="../images/local/privacycertified_sm.gif" border="0" alt="ESRB" align="top"></a></nobr><BR>
+<A HREF="http://www.esrb.com" target="_new"><img src="/esrbi.gif" width="100" height="80" ALT="ESRBi" border="0"></A>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+</body>
+
+</html>

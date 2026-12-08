@@ -1,0 +1,227 @@
+<html>
+
+	<head>
+		<title>New User Home Page</title>
+		<script language="JavaScript1.2" src="../code/copyright.js"></script>
+		<script language="Javascript" src="../code/cookie.js"></script>
+		<script language="Javascript" src="../code/sharednav.js"></script>
+		<script language="JavaScript"><!--
+function newImage(arg) {
+	if (document.images) {
+		rslt = new Image();
+		rslt.src = arg;
+		return rslt;
+	}
+}
+
+function changeImages() {
+	if (document.images && (preloadFlag == true)) {
+		for (var i=0; i<changeImages.arguments.length; i+=2) {
+			document[changeImages.arguments[i]].src = changeImages.arguments[i+1];
+		}
+	}
+}
+
+var preloadFlag = false;
+function preloadImages() {
+	if (document.images) {
+		newregisterover    = newImage("images/local/newregisterover.gif");
+		linksover = newImage("images/local/linksover.gif");
+		newvideosover      = newImage("images/local/newvideosover.gif");
+		//newvideosover028   = newImage("images/local/newvideosover-28.gif");
+		newscreenshotsover = newImage("images/local/newscreenshotsover.gif");
+		newpreviewsover    = newImage("images/local/newpreviewsover.gif");
+		neworderover       = newImage("images/local/neworderover.gif");
+		//new33over          = newImage("images/local/new33over.gif");
+		//new38over          = newImage("images/local/new38over.gif");
+		preloadFlag        = true;
+	}
+}
+
+// called in onload in body tag. Preloads images and sets timers to animate characters
+function initPage() {
+	preloadImages();
+	setTimeout("animateCharacter(1)", 2000);
+	setTimeout("animateCharacter(2)", 5000);
+	setTimeout("animateCharacter(3)", 8000);
+	setLeftNav("home");
+}
+
+// animate the character. Just switch a gif to an animated gif
+function animateCharacter(xsWhich) {
+	vsName = "character" + xsWhich.toString();
+	vsURL  = "images/local/newcharacter" + xsWhich.toString() + "anim.gif";
+
+	document.images[vsName].src = vsURL;
+}
+
+// -->
+		</script>
+	</head>
+
+	<body bgcolor="white" onload="initPage();" link="#113399" alink="#113399" vlink="gray">
+		<!-- <script language="javascript"> setLeftNav("home"); </script> -->
+		<table border="0" cellpadding="0" cellspacing="0">
+			<tr>
+				<td><img src="images/local/spacer.gif" width="16" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="68" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="6" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="71" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="61" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="7" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="49" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="16" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="7" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="14" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="64" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="13" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="38" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="16" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="5" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="6" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="47" height="1"></td>
+				<td><img src="images/local/spacer.gif" width="36" height="1"></td>
+				<td></td>
+			</tr>
+			<tr>
+				<td colspan="18"><img src="images/local/new01.gif" width="540" height="6"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="6"></td>
+			</tr>
+			<tr>
+				<td colspan="6"><img src="images/local/new02.gif" width="229" height="8"></td>
+				<td rowspan="3"><img src="images/local/newcharacter1.gif" width="49" height="66" name="character1"></td>
+				<td colspan="7" rowspan="3"><img src="images/local/new04.jpg" width="168" height="66"></td>
+				<td colspan="4" rowspan="3"><img src="images/local/new05.gif" width="94" height="66"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="8"></td>
+			</tr>
+			<tr>
+				<!--<td colspan="3"><a href="http://206.132.59.130/servlet/simsRegister?goesto=protected&page=simshome" target="content" onmouseover="changeImages('newregister', 'images/local/newregisterover.gif'); return true;" onmouseout="changeImages('newregister', 'images/local/newregister.gif'); return true;"><img name="newregister" src="images/local/newregister.gif" width="90" height="50" border="0"></a></td>-->
+				<td colspan="3"><a href="/us/register/registration_chooser.phtml" target="content" onmouseover="changeImages('newregister', 'images/local/newregisterover.gif'); return true;" onmouseout="changeImages('newregister', 'images/local/newregister.gif'); return true;"><img name="newregister" src="images/local/newregister.gif" width="90" height="50" border="0"></a></td>
+				<td colspan="3" rowspan="3"><img src="images/local/new07.jpg" width="139" height="136"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="50"></td>
+			</tr>
+			<tr>
+				<td rowspan="17"><img src="images/local/new08.gif" width="16" height="297"></td>
+				<td colspan="2" rowspan="2"><img src="images/local/new09.jpg" width="74" height="86"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="8"></td>
+			</tr>
+			<tr>
+				<td colspan="4" rowspan="6"><img src="images/local/new10.jpg" width="86" height="179"></td>
+				<td colspan="2" rowspan="2"><img src="images/local/newcharacter2.gif" width="77" height="87" name="character2"></td>
+				<td colspan="5" rowspan="3"><img src="images/local/new12.jpg" width="112" height="107"></td>
+				<td rowspan="10"><img src="images/local/new13.gif" width="36" height="207"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="78"></td>
+			</tr>
+			<tr>
+				<td rowspan="7"><img src="images/local/new14.jpg" width="68" height="115"></td>
+				<td colspan="2" rowspan="6"><img src="images/local/newcharacter3.gif" width="77" height="110" name="character3"></td>
+				<td colspan="2" rowspan="6"><img src="images/local/new16.jpg" width="68" height="110"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="9"></td>
+			</tr>
+			<tr>
+				<td colspan="2" rowspan="3"><img src="images/local/new17.jpg" width="77" height="69"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="20"></td>
+			</tr>
+			<tr>
+				<td rowspan="2"><img src="images/local/new18.jpg" width="38" height="49"></td>
+				<td colspan="4"><a href="../chat/links/index.html" onclick='goSubsection("chat", "links");return true;' onmouseover="changeImages('links', 'images/local/linksover.gif'); return true;" onmouseout="changeImages('links', 'images/local/links.gif'); return true;"><img name="links" src="images/local/links.gif" width="74" height="45" border="0"></a></td>
+				<td><img src="images/local/spacer.gif" width="1" height="45"></td>
+			</tr>
+			<tr>
+				<td colspan="2"><img src="images/local/new20.jpg" width="21" height="4"></td>
+				<td colspan="2" rowspan="6"><img src="images/local/new21.gif" width="53" height="55"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="4"></td>
+			</tr>
+			<tr>
+				<td><img src="images/local/new22.jpg" width="64" height="23"></td>
+				<td colspan="4" rowspan="4"><a href="../about/videos/index.html" onclick='goSubsection("about", "videos");return true;' onmouseover="changeImages('newvideos', 'images/local/newvideosover.gif'); return true;" onmouseout="changeImages('newvideos', 'images/local/newvideos.gif'); return true;"><img name="newvideos" src="images/local/newvideos.gif" width="72" height="45" border="0"></a></td>
+				<td><img src="images/local/spacer.gif" width="1" height="23"></td>
+			</tr>
+			<tr>
+				<td colspan="3"><img src="images/local/new24.jpg" width="72" height="9"></td>
+				<td colspan="2" rowspan="5"><a href="../about/screenshots/index.html" onclick='goSubsection("about", "screenshots");return true;' onmouseover="changeImages('newscreenshots', 'images/local/newscreenshotsover.gif'); return true;" onmouseout="changeImages('newscreenshots', 'images/local/newscreenshots.gif'); return true;"><img name="newscreenshots" src="images/local/newscreenshots.gif" width="78" height="45" border="0"></a></td>
+				<td><img src="images/local/spacer.gif" width="1" height="9"></td>
+			</tr>
+			<tr>
+				<td colspan="3" rowspan="7"><img src="images/local/new26.jpg" width="138" height="50"></td>
+				<td colspan="3" rowspan="6"><a href="../exchange/index.html" onclick='goSubsection("about", "previews");return true;' onmouseover="changeImages('newpreviews', 'images/local/newpreviewsover.gif'); return true;" onmouseout="changeImages('newpreviews', 'images/local/newpreviews.gif'); return true;"><img name="newpreviews" src="images/local/newpreviews.gif" width="72" height="45" border="0"></a></td>
+				<td rowspan="7"><img src="images/local/new28.jpg" width="7" height="50"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="5"></td>
+			</tr>
+			<tr>
+				<td rowspan="8"><a href="../exchange/index.html"><img src="images/local/new29_2000.gif" width="68" height="96" border="0"></a></td>
+				<td><img src="images/local/spacer.gif" width="1" height="8"></td>
+			</tr>
+			<tr>
+				<td colspan="4" rowspan="3"><img src="images/local/new30.gif" width="72" height="28"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="6"></td>
+			</tr>
+			<tr>
+				<td rowspan="2"><img src="images/local/new31.gif" width="6" height="22"></td>
+				<td colspan="2" rowspan="5"><!--<a href="http://www.eastore.ea.com/cgi-bin/eastore.storefront/EN/product/15008" target="_blank" onmouseover="changeImages('neworder', 'images/local/neworderover.gif'); return true;" onmouseout="changeImages('neworder', 'images/local/neworder.gif'); return true;">--><a href="http://www.eastore.ea.com/cgi-bin/eastore.storefront/EN/product/15008" target="_blank" onmouseover="changeImages('neworder', 'images/local/neworderover.gif'); return true;" onmouseout="changeImages('neworder', 'images/local/neworder.gif'); return true;"><img name="neworder" src="images/local/neworder.gif" width="83" height="50" border="0"></a></td>
+				<td><img src="images/local/spacer.gif" width="1" height="17"></td>
+			</tr>
+			<tr>
+				<td colspan="2"><img name="new33" src="images/local/new33.gif" width="78" height="5"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="5"></td>
+			</tr>
+			<tr>
+				<td colspan="7" rowspan="4"><a href="../exchange/index.html"><img src="images/local/new34_2000.gif" width="156" height="60" border="0"></a></td>
+				<td><img src="images/local/spacer.gif" width="1" height="4"></td>
+			</tr>
+			<tr>
+				<td colspan="3"><img src="images/local/new35.gif" width="72" height="5"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="5"></td>
+			</tr>
+			<tr>
+				<td colspan="4" rowspan="2"><a href="../exchange/index.html"><img src="images/local/new36_2000.gif" width="145" height="51" border="0"></A></td>
+				<td colspan="3" rowspan="2"><a href="../exchange/index.html"><img src="images/local/new37_2000.gif" width="72" height="51" border="0"></A></td>
+				<td><img src="images/local/spacer.gif" width="1" height="19"></td>
+			</tr>
+			<tr>
+				<td colspan="2"><img name="new38" src="images/local/new38.gif" width="83" height="32"></td>
+				<td><img src="images/local/spacer.gif" width="1" height="32"></td>
+			</tr>
+		</table><!-- language picker, privacy, copyright, etc. -->
+		<font face="Arial,Helvetica,sans-serif" size="2">
+		<p><font size="1">Click here to <a href="/us/register/login.phtml?goesto=/us/home/mainreg.phtml" target="content">login</a> if you are already registered.</font></p>
+		</font>
+		
+		<table border="0" cellpadding="0" cellspacing="0" width="540">
+			<tr>
+				<td>
+					<table border="0" cellpadding="0" cellspacing="0">
+						<tr>
+							<td><a href="javascript:showCopyright(1);"><font size="1">&copy;2000 Electronic Arts. All rights reserved </font></a><font size="1">-<a href="/us/home/tos.html">Terms of Service</a><br>
+							Site created by <a href="http://www.redhillstudios.com" target="_blank">Red Hill Studios</a></font></a><BR>
+<font size="1">Want to change languages? <A href="/index.phtml?newlg=yes" target="_top">Click here</A></font>	<br></td>
+						</tr>
+						<tr>
+							<td><img src="images/global/onepixel.gif" height="5" width="20"></td>
+						</tr>
+						<tr align="left" >
+							<td><img src="images/local/teen.gif" border="0" alt="ESRB"> <a href="http://www.ea.com/privacy.html" target="_blank"><img height="41" width="60" src="../images/local/privacycertified_sm.gif" border="0" alt="ESRB" align="top"></a><BR>
+<A HREF="http://www.esrb.com" target="_new"><img src="/esrbi.gif" width="100" height="80" ALT="ESRBi" border="0"></A><br><font face="Arial,Helvetica,sans-serif" size="1"><nobr>The content of this site may change due to interactive exchanges.</nobr></font></td>
+						</tr>
+					</table>
+				</td>
+				<td>
+					<table border="0" cellpadding="0" cellspacing="0" width="200">
+						<tr>
+							<td><img height="36" width="160" src="images/local/moreheader.gif"></td>
+						</tr>
+						<tr>
+							<td><a href="http://www.simcity.com" target="_blank"><img height="33" width="97" src="images/local/simcitylogo.gif" border="0" alt="SimCity 3000" vspace="10"></a></td>
+						</tr>
+						<tr>
+							<td><a href="http://www.simthemepark.com" target="_blank"><img height="33" width="97" src="images/local/themeparklogo.gif" border="0" alt="SimTheme Park"></a></td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+		</table>
+	
+	</body>
+
+</html>
+

@@ -1,0 +1,192 @@
+<html>
+
+	<head>
+		<title>Screenshots</title>
+		<script language="JavaScript1.2" src="../../../code/copyright.js"></script>
+		<script language="Javascript" src="../../../code/sharednav.js"></script>
+		<script language="JavaScript"><!--
+// init the page images
+function initPageImages() {
+	if(document.images) {
+    	    prevoff      = new Image();
+ 	      	prevoff.src  = "images/global/prevoff.gif";
+        	prevroll     = new Image();
+        	prevroll.src = "images/global/prevroll.gif";
+
+        	nextoff     = new Image();
+        	nextoff.src = "images/global/nextoff.gif";
+     	    nextroll    = new Image();
+        	nextroll.src = "images/global/nextroll.gif";
+	}
+	setLeftNav("about");
+}
+// -->
+		</script>
+		<script language="Javascript"><!--
+/////////////////// CHANGE THIS TO THE TOTAL OF IMAGES AND THUMBNAILs and the # of # field	
+var gkMaxPics = 15;
+///////////////////
+
+var giCurPic = 1;
+
+function scrollPic(xsDirection) {
+	switch(xsDirection) {
+		case "next":
+			giCurPic = 1 + (giCurPic % gkMaxPics);
+			break;
+		case "prev":
+			giCurPic = 1 + ((giCurPic + (gkMaxPics - 2)) % gkMaxPics);
+			break;
+	}
+	
+	showScreen(giCurPic);
+}
+
+function showScreen(xiWhich) {
+	giCurPic = xiWhich; // this is in case the function is called from the thumbnail click
+	document.ScreenNum.CurPicNum.value = xiWhich;
+	document["screenpic"].src = "images/global/gba2_screen00" + eval(xiWhich) + ".gif";
+}
+
+function getNumPics() {
+	return gkMaxPics;
+}
+// -->
+		</script>
+		
+<script language="javascript">
+function getBannerName() {
+ 	return "../../banners/banner1.gif";
+}
+</script>
+
+		<script language="JavaScript1.1" SRC="http://ads.web.aol.com/file/adsWrapper.js"></script>
+</head>
+
+	<body onLoad=initPageImages(); bgcolor="white" background="images/global/viewerbg.gif" link="#113399" alink="#113399" vlink="gray">
+		<!-- <script language="javascript"> setLeftNav("about"); </script> -->
+		
+<div align="left"> 
+  <!-- PATH NAVIGATION -->
+  				<table>
+						<tr>
+							<td align="left">
+								<a href="../../../index.html" target="_top"><font size="2" face="arial,helvetica" color="#999933"><b>The Sims</b></font></a>
+								<font size="2" face="arial,helvetica" color="#999933"><b> : </b></font>
+								<a href="../index.html" target="content"><font size="2" face="arial,helvetica" color="#999933"><b>About The Sims Bustin' Out</b></font></a>
+								<font size="2" face="arial,helvetica" color="#999933"><b> : </b></font>
+								<font size="2"face="arial,helvetica" color="gray"><b>Game Boy&reg; Advance Screenshots</b></font><br><br>
+							</td>
+						</tr>
+
+<!-- Viewer Table -->
+			<table border="0" cellpadding="0" cellspacing="0">
+				<tr>
+					<td colspan="5"><img height="12" width="256" src="images/global/top.gif" alt=""></td>
+				</tr>
+				<tr>
+					<td><img height="160" width="8" src="images/global/left.gif" alt=""></td>
+					<td><img src="images/global/gba2_screen001.gif" name="screenpic" alt=""></td>
+					<td><img height="160" width="8" src="images/global/right.gif" alt=""></td>
+					<td><img src="../images/global/onepixel.gif" width="15" height="10" alt=""></td>
+					<td width="150" valign="top"><img height="30" width="110" src="images/local/screenshotsheader.gif" alt="">
+						<font face="Arial,Helvetica,sans-serif" size="2">
+						<p><i>Use the viewer arrows to page through the gallery.</i><br>
+						<br>
+					<a href="gba_index.html">Page 1</a><br>
+					Page 2<br>
+					<a href="gba_screens03.html">Page 3</a><br>
+						</font>
+					</td>
+				</tr>
+				<tr>
+					<td colspan="3"><nobr><img src="images/global/bottom1.gif" alt="" width="50" height="36"><a href="#" onmouseover='roll("prev");' onmouseout='off("prev");' onclick='scrollPic("prev");return false;'><img src="images/global/prevoff.gif" name="prev" border="0"></a><a href="#" onmouseover='roll("next");' onmouseout='off("next");' onclick='scrollPic("next");return false'><img src="images/global/nextoff.gif" name="next" border="0"></a><img src="images/global/bottom2.gif" width="48" height="36"></nobr></td>
+					<td></td>
+					<td><p><a href="index.html"><font face="Arial,Helvetica,sans-serif" size="2">View Console screenshots <br>for The Sims Bustin' Out</font></a></p></td>
+				</tr>
+				<tr>
+					<td align="center" colspan="3">
+						<form name="ScreenNum">
+						<input type="text" name="CurPicNum" size="4" value="13"> of <font face="courier">
+						<script lanugage="Javascript">
+document.write(getNumPics());
+
+						</script>
+						</font>
+						</form>
+					</td>
+					<td></td>
+					<td></td>					
+				</tr>
+			</table><br>
+<!-- THUMBNAIL TABLE -->
+			<table border="0" cellpadding="0" cellspacing="0">
+				<tr>
+					<td><table bordercolor="blue" border="1" cellpadding="8" cellspacing="2">
+							<tr bgcolor="#87ceeb">
+								<td align="center"><a href="javascript:showScreen(1);"><img src="images/global/gba_thumb_screen0016.gif" height="38" width="50" border="0" alt="Screen 1"><br>
+									1</a></td>
+								<td align="center"><a href="javascript:showScreen(2);"><img src="images/global/gba_thumb_screen0017.gif" height="38" width="50" border="0" alt="Screen 2"><br>
+									2</a></td>
+								<td align="center"><a href="javascript:showScreen(3);"><img src="images/global/gba_thumb_screen0018.gif" height="38" width="50" border="0" alt="Screen 3"><br>
+									3</a></td>
+								<td align="center"><a href="javascript:showScreen(4);"><img src="images/global/gba_thumb_screen0019.gif" height="38" width="50" border="0" alt="Screen 4"><br>
+									4</a></td>
+								<td align="center"><a href="javascript:showScreen(5);"><img src="images/global/gba_thumb_screen0020.gif" height="38" width="50" border="0" alt="Screen 5"><br>
+									5</a></td>
+							</tr>
+							
+							 <tr bgcolor="#87ceeb">
+							 	<td align="center"><a href="javascript:showScreen(6);"><img src="images/global/gba_thumb_screen0021.gif" height="38" width="50" border="0" alt="Screen 6"><br>
+									6</a></td>
+								<td align="center"><a href="javascript:showScreen(7);"><img src="images/global/gba_thumb_screen0022.gif" height="38" width="50" border="0" alt="Screen 7"><br>
+									7</a></td>
+								<td align="center"><a href="javascript:showScreen(8);"><img src="images/global/gba_thumb_screen0023.gif" height="38" width="50" border="0" alt="Screen 8"><br>
+									8</a></td>
+								<td align="center"><a href="javascript:showScreen(9);"><img src="images/global/gba_thumb_screen0024.gif" height="38" width="50" border="0" alt="Screen 9"><br>
+									9</a></td>
+								<td align="center"><a href="javascript:showScreen(10);"><img src="images/global/gba_thumb_screen0025.gif" height="38" width="50" border="0" alt="Screen 10"><br>
+									10</a></td>							
+							</tr>  
+							
+							 <tr bgcolor="#87ceeb">
+							 	<td align="center"><a href="javascript:showScreen(11);"><img src="images/global/gba_thumb_screen0026.gif" height="38" width="50" border="0" alt="Screen 11"><br>
+									11</a></td>	
+								<td align="center"><a href="javascript:showScreen(12);"><img src="images/global/gba_thumb_screen0027.gif" height="38" width="50" border="0" alt="Screen 12"><br>
+									12</a></td>
+								<td align="center"><a href="javascript:showScreen(13);"><img src="images/global/gba_thumb_screen0028.gif" height="38" width="50" border="0" alt="Screen 13"><br>
+									13</a></td>	
+								<td align="center"><a href="javascript:showScreen(14);"><img src="images/global/gba_thumb_screen0029.gif" height="38" width="50" border="0" alt="Screen 14"><br>
+									14</a></td>
+								<td align="center"><a href="javascript:showScreen(15);"><img src="images/global/gba_thumb_screen0030.gif" height="38" width="50" border="0" alt="Screen 15"><br>
+									15</a></td>							
+							</tr> 
+							
+							
+
+
+
+						</table>
+						<br><br>
+						</td>
+					<td><img height="20" width="25" src="../images/global/onepixel.gif" alt=""></td>
+					<td width="150" valign="top">
+							<font face="Arial,Helvetica,sans-serif" size="2"><i>Click on a thumbnail to jump directly to that image.</i></font>
+					</td>
+				</tr>
+			</table>		
+		</div>
+<!-- Begin copyright and privacy information -->
+			<table border="0" cellpadding="0" cellspacing="10" width="588">
+		<tr valign="top">
+			<td colspan="2" align="center"><font face="Arial,Helvetica,sans-serif" size="1"><a href="http://www.ea.com/global/legal/legalnotice.jsp" class="legal" target="_new">&copy;2004 Electronic Arts Inc. Trademarks belong to their respective owners. All rights reserved</a><br>
+			<a href="http://www.ea.com/global/legal/tos.jsp" class="legal" target="_blank">Terms of Service</a> | <a href="http://www.ea.com/global/legal/privacy.jsp" class="legal" target="_blank">Privacy Policy</a></font></td>
+		</tr>
+		<tr valign="top">
+			<td colspan="2" align="center"><a href="http://www.ea.com/global/legal/privacy.jsp" target="_new"><img src="/us/images/local/esrb_pr.gif" border="0" alt="Privacy Policy"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="http://www.esrb.com" target="_new"><img src="/us/images/local/everyone.gif" border="0" alt="Comic Mischief, Mild Violence"></A></td>
+		</tr>
+	</table><!-- End copyright and privacy information -->
+	<script language="JavaScript1.1" SRC="http://ads.web.aol.com/file/adsEnd.js"></script>
+</body>
+</html>
