@@ -17,6 +17,14 @@ Maxis developed The Sims and The Sims 2. Electronic Arts published them. Electro
 - Flash files play with Ruffle, an open-source Flash player.
 - The `MISSING.md` file of each site lists the content that we could not recover.
 
+## The Sims site (`thesims`)
+
+- The site has the pages of two hosts: `thesims.com/us/` (2000 to 2002) and `thesims.ea.com` (from 2001). The two hosts used the same paths, thus the site keeps one path for each page.
+- The home page `/us/` is a frame set, as on the old site. The address `/` sends the visitor to `/us/`.
+- From 2007, the address `/` showed a general EA portal. The pages in `/us/` stayed the site of The Sims until 2008. Thus, the official dates end in 2008, and the portal is not a version of `/`.
+- This site has phase 1: the news, the About The Sims pages, the comic strips, Get Cool Stuff, events, support and downloads. The Exchange (families, lots, Teleport) and the user albums are not in this site. [MISSING.md](sites/thesims/MISSING.md) tells what is not in the site, and why.
+- Three files are too large for Cloudflare Pages (25 MiB for each file): `us/will/GDC2001.zip` and two Bustin' Out CD files. They are in `media/`, and the links go to their Wayback copies.
+
 ## Repo layout
 
 ```
@@ -33,6 +41,7 @@ sites/
     cdx/                 saved capture index (CDX) of the site
     MISSING.md           content that we could not recover, and why
     known_missing.txt    links that the link check accepts as known gaps
+    media/               files larger than 25 MiB (not deployed; the links go to the Wayback copy)
 ```
 
 ## Build

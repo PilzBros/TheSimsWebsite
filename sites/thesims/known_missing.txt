@@ -1,3 +1,82 @@
 # Links that the link check accepts as known gaps. Each line is a URL
 # substring, or "SOURCE_PREFIX -> URL_SUBSTRING". Add only real, checked
 # losses, and write the reason for each one in MISSING.md.
+
+# gaps:start (the gaps tool writes this block; do not edit it)
+path: code/copyright.js
+path: code/sharednav.js
+path: us/about/bustinout/bbs/index.html
+path: us/about/bustinout/code/copyright.js
+path: us/about/bustinout/code/sharednav.js
+path: us/about/bustinout/contest_rules.html
+path: us/about/bustinout/downloadables/assets/BO_cd-cvr_cd2.jpg
+path: us/about/bustinout/downloadables/assets/BO_cd-tray_cd1.jpg
+path: us/about/bustinout/downloadables/assets/BO_cd-tray_cd2.jpg
+path: us/about/bustinout/news/console_screens02.html
+path: us/about/code/copyright.js
+path: us/about/code/sharednav.js
+path: us/about/hotdate/microsite/(Empty Reference!)
+path: us/about/hotdate/microsite/homeone.html
+path: us/about/hotdate/microsite/images/HousePartyDJ.exe
+path: us/about/houseparty/microsite/(Empty Reference!)
+path: us/about/microsite1100/images/flash/poolparty12a.swf
+path: us/about/microsite1100/images/movies/alien.mov
+path: us/about/microsite1100/images/movies/bed.mov
+path: us/about/microsite1100/images/movies/birth.mov
+path: us/about/microsite1100/images/movies/closetcam.mov
+path: us/about/microsite1100/images/movies/crystal.mov
+path: us/about/microsite1100/images/movies/death.mov
+path: us/about/microsite1100/images/movies/fusion.mov
+path: us/about/microsite1100/images/movies/hottub.mov
+path: us/about/microsite1100/images/movies/llama.mov
+path: us/about/microsite1100/images/movies/pizza.mov
+path: us/about/microsite1100/images/movies/poker.mov
+path: us/about/microsite1100/images/movies/shower.mov
+path: us/about/videos/alan.mov
+path: us/about/videos/david.mov
+path: us/about/videos/dolores.mov
+path: us/about/videos/elwood.mov
+path: us/about/videos/maurice.mov
+path: us/about/videos/sims_teaser.mpeg
+path: us/about/videos/soon.mov
+path: us/chat/bbs/messages.html
+path: us/chat/bbs_plain/messages.html
+path: us/chat/chat_rules.html
+path: us/chat/links/www.simstadt.de
+path: us/code/jsmenu.js
+path: us/downloads/graphics_pack_1.zip
+path: us/downloads/housepartynews.zip
+path: us/downloads/ps2chat_log7-12-02.zip
+path: us/downloads/sims_desktop_theme.zip
+path: us/downloads/simshow.zip
+path: us/event/index.html
+path: us/getcool/code/copyright.js
+path: us/getcool/code/sharednav.js
+path: us/getcool/comicsarchives/poolpage1.html
+path: us/getcool/skin/index.html
+path: us/news/december2000.html
+path: us/news/images/local/april_fools.jpg
+path: us/news/images/local/doubledeluxe_1.jpg
+path: us/news/images/local/gba_1.gifg
+path: us/news/images/local/makinmagic_10.jpg
+path: us/news/images/local/makinmagic_11.jpg
+path: us/news/images/local/makinmagic_12.jpg
+path: us/news/images/local/makinmagic_6.jpg
+path: us/news/images/local/makinmagic_8.jpg
+path: us/news/images/local/makinmagic_9.jpg
+path: us/news/simsps2_fire.mov
+path: us/news/simsps2_fire.zip
+path: us/news/src=
+path: us/support/www.microsoft.com/directx
+anchor: history/us-news/20040909095519.html#fansite
+anchor: history/us-support/20020606232411.html#vacationfaq
+anchor: history/us-support/20020628030554.html#vacationfaq
+anchor: history/us-support/20020802224921.html#vacationfaq
+anchor: us/getcool/gamedownload/index.html#house
+anchor: us/getcool/gamedownload/index.html#skins
+anchor: us/getcool/index.html#artstudio
+anchor: us/getcool/index.html#desktop
+anchor: us/getcool/index.html#gamedown
+anchor: us/getcool/index.html#makecool
+anchor: us/home/mainreg.phtml#fansite
+# gaps:end
