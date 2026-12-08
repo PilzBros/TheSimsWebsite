@@ -38,16 +38,16 @@ wayback = ""                          # Wayback link in the banner (default: the
 [theme]
 # Colours, font and width of the banner and the PAGE HISTORY bar.
 # Take them from the old site.
-header_bg = "#333333"
+header_bg = "#393C7F"
 header_fg = "#FFFFFF"
-body_bg = "#FFFFF0"
-body_fg = "#000000"
-link = "#003399"
-accent = "#AA0000"                    # older-version state and year titles
-old_bg = "#FFF1C9"                    # background of the bar on an older version
-font = "Arial,Helvetica,sans-serif"
+body_bg = "#E8ECFF"
+body_fg = "#000066"
+link = "#2A3AA0"
+accent = "#B02000"                    # older-version state and year titles
+old_bg = "#F0EC9F"                    # background of the bar on an older version
+font = "Verdana,Arial,Helvetica,sans-serif"
 font_size = "8pt"
-width = "764px"
+width = "983px"
 
 [banner]
 label = ""                            # default: UNOFFICIAL ARCHIVE — NOT AN <first company> WEBSITE
