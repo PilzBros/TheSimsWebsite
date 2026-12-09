@@ -70,16 +70,6 @@ Each site has its own Cloudflare Pages project.
 | Environment variables | `HUGO_VERSION=0.131.0`, `PYTHON_VERSION=3.11` |
 | Build watch paths | `sites/<site>/*`, `kit/*` |
 
-## Commits
-
-Install the commit hook one time in each clone:
-
-```bash
-bash kit/install_hooks.sh
-```
-
-The hook refuses a commit when the author is not the identity in `.commit-identity`.
-
 ## Tools
 
 The `kit/` folder is a pinned copy of WaybackSiteKit. Do not change it here. Change the kit repo, then copy the new version with `bash kit/sync_kit.sh <version>`.
