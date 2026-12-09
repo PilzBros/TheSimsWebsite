@@ -99,6 +99,7 @@ min_text_chars = 200
 redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
 exclude = []                          # path prefixes with no history (forums)
 index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
+files_at_page_time = true             # the Flash front page (2005) loads movies that changed in 2006
 
 [placeholders]
 # Many crawls kept a page but not all of its images. Show a box with the alt

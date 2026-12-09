@@ -385,6 +385,66 @@
    ]
   },
   {
+   "page": "/index_flash.php",
+   "slug": "index_flash_php",
+   "urls": [
+    "/index_flash.php"
+   ],
+   "captures": 576,
+   "versions": [
+    {
+     "ts": "20040624182153",
+     "rel": "history/index_flash_php/20040624182153.html",
+     "url": "/index_flash.php",
+     "original": "http://thesims.ea.com:80/index_flash.php",
+     "wayback": "https://web.archive.org/web/20040624182153id_/http://thesims.ea.com:80/index_flash.php",
+     "capture": "20040624182153/thesims.ea.com/index_flash.php",
+     "sha256": "5ab8a687014253f2ff83895b25fcfb238cb22c5f64840396c1b01307ed95de5a",
+     "text_changed": true
+    },
+    {
+     "ts": "20040713024100",
+     "rel": "history/index_flash_php/20040713024100.html",
+     "url": "/index_flash.php",
+     "original": "http://thesims.ea.com:80/index_flash.php",
+     "wayback": "https://web.archive.org/web/20040713024100id_/http://thesims.ea.com:80/index_flash.php",
+     "capture": "20040713024100/thesims.ea.com/index_flash.php",
+     "sha256": "7d9bdbdf3e0a8ded7a8b45610ed045514498e7b2d0fd8abe7c796b254034ec12",
+     "text_changed": false
+    },
+    {
+     "ts": "20040822023705",
+     "rel": "history/index_flash_php/20040822023705.html",
+     "url": "/index_flash.php",
+     "original": "http://thesims.ea.com:80/index_flash.php",
+     "wayback": "https://web.archive.org/web/20040822023705id_/http://thesims.ea.com:80/index_flash.php",
+     "capture": "20040822023705/thesims.ea.com/index_flash.php",
+     "sha256": "66c22c74587a0fba61de420e109427ba4119e0d8fec5176496487c18034d3a9f",
+     "text_changed": false
+    },
+    {
+     "ts": "20050104023728",
+     "rel": "history/index_flash_php/20050104023728.html",
+     "url": "/index_flash.php",
+     "original": "http://thesims.ea.com:80/index_flash.php",
+     "wayback": "https://web.archive.org/web/20050104023728id_/http://thesims.ea.com:80/index_flash.php",
+     "capture": "20050104023728/thesims.ea.com/index_flash.php",
+     "sha256": "b3863ade88ceae4f65369bb191635fd442b424e8447e83c7a36e882eb18f9159",
+     "text_changed": true
+    },
+    {
+     "ts": "20051201042849",
+     "rel": "history/index_flash_php/20051201042849.html",
+     "url": "/index_flash.php",
+     "original": "http://thesims.ea.com:80/index_flash.php",
+     "wayback": "https://web.archive.org/web/20051201042849id_/http://thesims.ea.com:80/index_flash.php",
+     "capture": "20051201042849/thesims.ea.com/index_flash.php",
+     "sha256": "a166b9eba8d15c37390a622e6a982508ab60b9e736e2ca1686db5e2a7d3f6f92",
+     "text_changed": false
+    }
+   ]
+  },
+  {
    "page": "/index_ww_flash.php",
    "slug": "index_ww_flash_php",
    "urls": [
