@@ -80,6 +80,7 @@ publisher = "Electronic Arts"
 
 [versions]
 max_versions = 50
+history = false                       # only the latest capture of each page; older versions are in archive/ (too many files for Cloudflare Pages)
 volatile = []                         # regex of text that changes on each visit (session codes)
 not_real_titles = []                  # title text of captures that are not real pages
 not_real_text = []                    # page text of captures that are not real pages
