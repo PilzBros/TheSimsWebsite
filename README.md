@@ -28,7 +28,6 @@ Maxis developed The Sims and The Sims 2. Electronic Arts published them. Electro
 ## Repo layout
 
 ```
-.commit-identity         the allowed commit author
 kit/                     pinned copy of WaybackSiteKit (do not edit)
 sites/
   <site>/
