@@ -15,7 +15,10 @@ gives the other files. It reads the fetch log of the raw store and writes:
   3. Files of old page versions: when an old version in versions.json used a
      file that had different bytes at that time, the capture from that time
      goes to static/history/_files/<timestamp>/<path>. The build changes the
-     link on that old version only.
+     link on that old version only. With [versions] files_at_page_time = true,
+     the latest version of a page gets the files of its time in the same way.
+     Use it when files changed after the last capture of some pages (for
+     example a Flash menu that loads other movies).
   4. sites/<site>/manifest.json: for each file in static/ that this tool
      wrote, the original address, the capture time and the SHA-256. It also
      has the query pages and the old-version files, for the build.
@@ -283,11 +286,10 @@ def main():
     subs = {}
     sub_recs = substitute_records(site, sdir, sp)
     if sub_recs:
-        limit = site["versions"]["max_versions"]
-        from wsk.versions import displayed
+        from wsk.versions import shown
         sources = []
         for p in pages:
-            for v in displayed(p["versions"], limit):
+            for v in shown(site, p["versions"]):
                 src = os.path.join(site.path("captures"), v["capture"])
                 if os.path.isfile(src):
                     with open(src, "rb") as fh:
@@ -349,11 +351,18 @@ def main():
     # 3. Files of old versions.
     hist, hfiles = {}, {}
     placed_digest = {"/" + rel: r.get("sha256") for rel, r in plan.items()}
-    limit = site["versions"]["max_versions"]
-    from wsk.versions import displayed
+    from wsk.versions import shown as shown_versions
+    # With [versions] files_at_page_time, the latest version gets the files of
+    # its own time too (when a file changed after the last capture of the page).
+    at_page_time = bool(site["versions"].get("files_at_page_time", False))
     for p in pages:
-        shown = displayed(p["versions"], limit)
-        for v in shown[:-1]:
+        vs = shown_versions(site, p["versions"])
+        todo = [(v, [v["rel"]]) for v in vs[:-1]]
+        if at_page_time and vs:
+            last = vs[-1]
+            todo.append((last, [sitepaths.url_to_rel(u) for u in [p["page"]] + p.get("urls", [])]
+                         + [last["rel"]]))
+        for v, rels in todo:
             src = os.path.join(site.path("captures"), v["capture"])
             if not os.path.isfile(src):
                 continue
@@ -374,7 +383,8 @@ def main():
                 if r.get("sha256") == placed_digest[apath]:
                     continue
                 target = "/history/_files/%s%s" % (r["_ts"], apath)
-                hist.setdefault(v["rel"], {})[apath] = target
+                for rel in rels:
+                    hist.setdefault(rel, {})[apath] = target
                 hfiles[target.lstrip("/")] = r
 
     # 4. Files that are too large to deploy go to media/, not to static/.

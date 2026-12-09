@@ -104,11 +104,10 @@ class Frames:
         self.public = site.public
         self.height = int(site.cfg.get("frames", {}).get("height", 26))
         self.pages = versions.load_pages(site)
-        limit = site["versions"]["max_versions"]
         self.count = {}        # file of a page (or of an old version) -> (page path, versions shown)
         self.old = {}          # file of an old version -> (version, page path)
         for p in self.pages:
-            shown = versions.displayed(p["versions"], limit)
+            shown = versions.shown(site, p["versions"])
             for v in shown[:-1]:
                 if v.get("rel"):
                     self.old[v["rel"]] = (v, p["page"])

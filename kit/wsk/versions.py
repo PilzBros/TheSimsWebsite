@@ -19,6 +19,10 @@ This build step does these things for each page in versions.json:
      each month at most. The other versions stay in captures/ but are not built.
   5. It writes the /history/ index page.
 
+With [versions] history = false, the site shows only the latest capture of each
+page: no bar, no /history/ files and no /history/ index. The older versions stay
+in versions.json; the archive_versions tool packs them into the site folder.
+
 The bar is plain HTML (<details> and links), so it works without JavaScript.
 The small script only closes the menu on an outside click or Escape. Styles are
 inline, because many old captures load no style sheet. The colours come from
@@ -146,14 +150,27 @@ def displayed(versions, limit):
     return keep
 
 
+def history_on(site):
+    """False when [versions] history = false: the site shows only the latest
+    capture of each page. There is no PAGE HISTORY bar and no /history/ folder."""
+    return bool(site["versions"].get("history", True))
+
+
+def shown(site, versions):
+    """The versions that the site shows for one page, oldest first. The last
+    one is the page itself. With [versions] history = false: only the latest."""
+    if not history_on(site):
+        return list(versions[-1:])
+    return displayed(versions, site["versions"]["max_versions"])
+
+
 def history_map(site, full=False):
     """For each built /history/ file: the address of the latest page (or, with
     full=True, the pair (page address, version record)). The seo step uses this
     for the canonical link of old versions."""
     out = {}
-    limit = site["versions"]["max_versions"]
     for page in load_pages(site):
-        for v in displayed(page["versions"], limit)[:-1]:
+        for v in shown(site, page["versions"])[:-1]:
             out[v["rel"]] = (page["page"], v) if full else page["page"]
     return out
 
@@ -381,11 +398,11 @@ def run(site, check=False):
             write(dest, text)
 
     for page in pages:
-        versions = displayed(page["versions"], limit)
-        shown = {v["rel"] for v in versions}
+        versions = shown(site, page["versions"])
+        shown_rels = {v["rel"] for v in versions}
         for v in page["versions"]:
             path = os.path.join(site.public, v["rel"])
-            if v["rel"] not in shown:
+            if v["rel"] not in shown_rels:
                 n_hidden += 1
                 if os.path.isfile(path) and not check:
                     os.remove(path)
@@ -434,6 +451,10 @@ def run(site, check=False):
             continue
         if not check and os.path.isfile(latest_path) and latest["rel"] not in targets:
             os.remove(latest_path)   # the page itself is now this version
+            try:                     # no empty /history/<page>/ folders
+                os.removedirs(os.path.dirname(latest_path))
+            except OSError:
+                pass
         for v in versions[:-1]:
             path = os.path.join(site.public, v["rel"])
             if not os.path.isfile(path):
@@ -450,7 +471,7 @@ def run(site, check=False):
                 continue
             put(v["rel"], text)
             n_old += 1
-    if pages and site["versions"]["history_index"] and not check:
+    if pages and site["versions"]["history_index"] and history_on(site) and not check:
         history_index(site, pages, limit)
     print("versions: %d pages, %d page files set to their latest capture, %d older versions "
           "given the bar, %d made from captures/, %d not shown (over %d versions), "

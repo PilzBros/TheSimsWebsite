@@ -19,11 +19,18 @@ with "auto", the menu bar shows only a play button. [flash] unmute_overlay is
 "visible" (the default) or "hidden". "visible" puts a mute icon over a movie
 that plays with no sound, and the first click on the movie only turns on the
 sound. "hidden" removes that icon, so the first click goes to the movie.
+
+Links in a movie: the build cannot change the links inside a .swf file. Thus
+the Ruffle settings get rewrite rules (urlRewriteRules). A link or a request
+to an address in [download] scope of an original host goes to the same path
+on our site (the host of the page). A link to a host in the link map with a
+live site goes to that site, as the crosslinks step does for HTML links. Set
+[flash] rewrite_links = false to turn this off.
 """
 import json
 import re
 
-from wsk import config
+from wsk import config, crosslinks, sitepaths
 from wsk.html_util import (BODY_RE, HEAD_CLOSE_RE, body_start, block_re, count,
                            is_redirect_shim, pages, read, report, write)
 
@@ -43,7 +50,49 @@ AUTOPLAY = ("auto", "on", "off")
 UNMUTE_OVERLAY = ("visible", "hidden")
 
 
-def ruffle_config(autoplay="auto", unmute_overlay="visible"):
+JS_SPECIAL_RE = re.compile(r"([.*+?^${}()|\[\]\\/])")
+
+
+def js_re(text):
+    """text as a literal part of a JavaScript regular expression."""
+    return JS_SPECIAL_RE.sub(r"\\\1", text)
+
+
+def rewrite_rules(site):
+    """[(JavaScript regex literal, JavaScript expression of the replacement)]
+    for the links and requests of Flash movies."""
+    s = site["site"]
+    prefixes = {sitepaths.norm_host(k): v.rstrip("/") for k, v in s.get("host_prefix", {}).items()}
+    hosts = [sitepaths.norm_host(h) for h in s["original_hosts"]]
+    hosts += [h for h in prefixes if h not in hosts]
+    scopes = []
+    for sc in site["download"]["scope"]:
+        h, _, path = sc.partition("/")
+        if sitepaths.norm_host(h) in hosts:
+            scopes.append((sitepaths.norm_host(h), "/" + path if path else ""))
+    if not scopes:
+        scopes = [(h, "") for h in hosts]
+    rules = []
+    for host, path in scopes:
+        ahead = js_re(path) if path else r"\/|$"
+        rules.append(("/^https?:\\/\\/(?:www\\.)?%s(?::80)?(?=%s)/i" % (js_re(host), ahead),
+                      "location.origin+%s" % json.dumps(prefixes.get(host, ""))))
+    own = s["host"].lower()
+    for e in crosslinks.live_entries(site, crosslinks.load_map()):
+        if e["to"].lower() == own or e["from"] in hosts:
+            continue
+        path = e["path_prefix"] if e["path_prefix"] not in ("", "/") else ""
+        ahead = js_re(path) if path else r"\/|$"
+        if e["mode"] == "home":
+            rules.append(("/^https?:\\/\\/(?:www\\.)?%s(?::80)?(?=%s).*$/i" % (js_re(e["from"]), ahead),
+                          json.dumps("https://%s%s/" % (e["to"], e["to_prefix"]))))
+        else:
+            rules.append(("/^https?:\\/\\/(?:www\\.)?%s(?::80)?(?=%s)/i" % (js_re(e["from"]), ahead),
+                          json.dumps("https://%s%s" % (e["to"], e["to_prefix"]))))
+    return rules
+
+
+def ruffle_config(autoplay="auto", unmute_overlay="visible", rules=()):
     """The script that sets window.RufflePlayer.config."""
     if autoplay not in AUTOPLAY:
         raise SystemExit("[flash] autoplay must be one of %s, not %r" % (AUTOPLAY, autoplay))
@@ -54,13 +103,17 @@ def ruffle_config(autoplay="auto", unmute_overlay="visible"):
             "warnOnUnsupportedContent": False, "splashScreen": True}
     if unmute_overlay != "visible":
         conf["unmuteOverlay"] = unmute_overlay
-    return ("window.RufflePlayer=window.RufflePlayer||{};"
-            "window.RufflePlayer.config=%s;" % json.dumps(conf, separators=(",", ":")))
+    js = ("window.RufflePlayer=window.RufflePlayer||{};"
+          "window.RufflePlayer.config=%s;" % json.dumps(conf, separators=(",", ":")))
+    if rules:
+        js += "window.RufflePlayer.config.urlRewriteRules=[%s];" % ",".join(
+            "[%s,%s]" % (rx, repl) for rx, repl in rules)
+    return js
 
 
-def block(url, autoplay="auto", unmute_overlay="visible"):
+def block(url, autoplay="auto", unmute_overlay="visible", rules=()):
     return ("<!-- ruffle:start -->\n<script>%s</script>\n<script src=\"%s\"></script>\n"
-            "<!-- ruffle:end -->" % (ruffle_config(autoplay, unmute_overlay), url))
+            "<!-- ruffle:end -->" % (ruffle_config(autoplay, unmute_overlay, rules), url))
 
 
 def has_flash(text):
@@ -95,7 +148,8 @@ def main():
     site = config.load(args)
     config.need_public(site)
     f = site["flash"]
-    tag = block(f["ruffle_url"], f.get("autoplay", "auto"), f.get("unmute_overlay", "visible"))
+    rules = rewrite_rules(site) if f.get("rewrite_links", True) else []
+    tag = block(f["ruffle_url"], f.get("autoplay", "auto"), f.get("unmute_overlay", "visible"), rules)
     counts = {}
     for path, _rel in pages(site.public):
         count(counts, process(path, tag, args.check))
