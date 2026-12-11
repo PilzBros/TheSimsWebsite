@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- en -->
+<icons>
+	<icon image="./videocarouselAssets/icons/ep7walkthru.jpg"		tooltip="Walkthrough"	titleTxt="Designer Walkthrough"	videoName="videocarouselAssets/videos/ep7walkthru"			description=""/>
+	<icon image="./videocarouselAssets/icons/ep7nb_broll.jpg"		tooltip="B Roll"	titleTxt="Pocketful of Sunshine B Roll"	videoName="videocarouselAssets/videos/ep7nb_broll"			description=""/>
+	<icon image="./videocarouselAssets/icons/ep7nbmusicvid.jpg"		tooltip="Music Video"	titleTxt="Pocketful of Sunshine music video"	videoName="videocarouselAssets/videos/ep7nbmusicvid"			description=""/>
+	<icon image="./videocarouselAssets/icons/teaser.jpg"		tooltip="Teaser"	titleTxt="Teaser"	videoName="videocarouselAssets/videos/teaser"			description=""/>
+</icons>
