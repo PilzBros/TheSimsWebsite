@@ -1,0 +1,1 @@
+rate no asset id or user id 

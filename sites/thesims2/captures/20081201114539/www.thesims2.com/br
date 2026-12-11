@@ -1,0 +1,681 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"  "http://www.w3.org/TR/1999/REC-html401-19991224/loose.dtd">
+<html>
+	<head>
+		<title>The Sims 2</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+		<meta name="keywords" content="thesims.br - the sims 2, the sims, hot date, house party, livin, it up, party pack, community, meeting place, news, games">
+		<meta name="description" content="thesims.br">
+
+		
+					<link href="hardcoded/Css/format.css" rel="stylesheet" type="text/css">
+				
+		<!--[if IE]>
+		<link rel="stylesheet" href="hardcoded/Css/ie.css" type="text/css">
+		<![endif]-->
+		<script language="javascript" type="text/javascript" src="hardcoded/Lib/general.js"></script>
+		<script>
+			function scrollToTop()
+			{
+				window.scrollBy(0, -30000);
+				return false;
+			}
+
+			function scrollToBottom()
+			{
+				window.scrollBy(0, 30000);
+				return false;
+			}
+
+			function doSubmitForm(obj)
+			{
+				document[obj].submit();
+				return false;
+			}
+
+			function submitLoginForm()
+			{
+				document.loginForm.submit();
+				return false;
+			}
+
+
+			// http://www.idocs.com/tags/forms/index_famsupp_157.html
+			function loginKeyEvent(myfield, e)
+			{
+				var keycode;
+
+				if ( window.event )
+					keycode = window.event.keyCode;
+				else if ( e )
+					keycode = e.which;
+				else
+					return true;
+
+				if (keycode == 13)
+				{
+					myfield.form.submit();
+					return false;
+				}
+				else
+					return true;
+			}
+
+			function setLinkClr(obj, clr)
+			{
+				if ( document.all )
+					obj.style.color = clr;
+				else
+					obj.color = clr
+			}
+
+			function chgimg(imgname, newimg)
+			{
+				document.images[imgname].src = newimg;
+			}
+
+			function openScreenshot(img, rtitle, width, height)
+			{
+				window.open("pages.view_screenshot.asp?img="+img, "gaadsg", "width=" + width + ",height=" + height + ",toolbar=no,resizable=no,scrollbars=no");
+				return false;
+			}
+
+			function openScreenshot2(img, rtitle, width, height)
+			{
+				window.open("pages.view_screenshot.asp?img="+img, "gaadsg", "width=" + width + ",height=" + height + ",toolbar=no,resizable=no,scrollbars=no");
+			}
+
+			function SetCookie(cookieName,cookieValue,nDays)
+			{
+				var today = new Date();
+				var expire = new Date();
+				if (nDays==null || nDays==0) nDays=1;
+				expire.setTime(today.getTime() + 3600000*24*nDays);
+				document.cookie = cookieName+"="+escape(cookieValue) + ";expires="+expire.toGMTString();
+			}
+
+
+			function openMessage()
+			{
+				document.location.href = "messages.read.asp";
+			}
+
+
+		</script>
+		<script type="text/javascript" src="inc/FlashFixLib.js"></script>
+		<script type="text/javascript" src="inc/common.js"></script>
+		<script type="text/javascript" src="inc/swfobject.js"></script>
+	</head>
+	<body onLoad="SetColumnHeightEqual('latestDownloadsContent','latestForumContent')" >
+		<table width="974" border="0" align="center" cellpadding="0" cellspacing="0">
+			<tr>
+				<td width="211" valign="top">
+					
+								<script type="text/javascript">FlashRenderer.RenderLeftMenu('/hardcoded/Flash/leftmenu_br?submenu=&item=&loggedin=0&night=0');</script>
+								<noscript>
+									<object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=8,0,0,0" width="220" height="1117" id="leftmenu_de" align="middle">
+									<param name="allowScriptAccess" value="sameDomain" />
+									<param name="movie" value="/hardcoded/Flash/leftmenu_br.swf?submenu=&item=&loggedin=0&night=0" />
+									<param name="quality" value="high" />
+									<param name="bgcolor" value="#003366" />
+									<embed src="/hardcoded/Flash/leftmenu_br.swf?submenu=&item=&loggedin=0&night=0" quality="high" bgcolor="#003366" width="220" height="1117" name="leftmenu_de" align="middle" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />
+									</object>
+								</noscript>
+							
+				</td>
+				<td colspan="2" width="763" valign="top">
+					<table width="763" border="0" cellspacing="0" cellpadding="0">
+						<tr>
+							<td colspan="2">
+								
+											<script type="text/javascript">FlashRenderer.RenderTopMenu('/hardcoded/Flash/topmenu_br_spring?night=0&globalSound=1');</script>
+											<noscript>
+												<object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=8,0,0,0" width="780" height="238" id="topmenu" align="middle">
+												<param name="allowScriptAccess" value="sameDomain" />
+												<param name="movie" value="/hardcoded/Flash/topmenu_br_spring.swf?night=0&globalSound=1" />
+												<param name="quality" value="high" />
+												<param name="bgcolor" value="#003366" />
+												<embed src="/hardcoded/Flash/topmenu_br_spring.swf?night=0&globalSound=1" quality="high" bgcolor="#003366" width="780" height="238" name="topmenu" align="middle" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />
+												</object>
+											</noscript>
+										
+							</td>
+						</tr>
+						<tr>
+							
+										<td colspan="2" style='padding-left: 10px;'>
+											<!-- -->
+									
+				<style type='text/css'>
+					#stats {
+						position: absolute;
+							width: 1px;
+							height: 1px;
+							top: 0;
+							left: 0;
+						}
+				</style>
+				<div id="stats">
+					<!-- SiteCatalyst code version: H.0.
+					Copyright 1997-2005 Omniture, Inc. More info available at
+					http://www.omniture.com -->
+					<script language="javascript"><!--
+					/* Specify the Report Suite ID(s) to track here */
+					var s_account="eaeacom,eaeacomeu,easportsbr";
+					//-->
+					</script>
+					<script language="JavaScript" src="/SiteCatalyst/s_code_remote.js"></script>
+					<script language="JavaScript"><!--
+					/* You may give each page an identifying name, server, and channel on
+					the next lines. */
+					s_ea.pageName="EA:EA Games:PRODUCT:The Sims Homepage";
+					s_ea.channel="EA Games";
+					s_ea.server = "SITE:Sims Portal";
+					s_ea.pageType=""
+					s_ea.prop1=""
+					s_ea.prop2="eaeu"
+					s_ea.prop3="EA Games"
+					s_ea.prop4="The Sims"
+					s_ea.prop5=""
+					s_ea.prop6=""
+					s_ea.prop7="EA:EA Games:PRODUCT:The Sims Homepage:Front Page"
+					s_ea.prop8="Unknown"
+					/* E-commerce Variables */
+					s_ea.campaign=""
+					s_ea.state=""
+					s_ea.zip=""
+					s_ea.events=""
+					s_ea.products=""
+					s_ea.purchaseID=""
+					s_ea.eVar1=""
+					s_ea.eVar2=""
+					s_ea.eVar3=""
+					s_ea.eVar4=""
+					s_ea.eVar5=""
+					s_ea.eVar2="eaeu"
+					/************* DO NOT ALTER ANYTHING BELOW THIS LINE ! **************/
+					var s_code=s_ea.t();if(s_code)document.write(s_code)//--></script>
+					<!-- End SiteCatalyst code version: H.0. -->
+				</div>
+			
+<style>
+
+
+
+</style>
+<div class="selfClear" style="position: relative;">
+	
+	<!-- Left column -->
+	<div class="leftColumn">
+		
+							<div class='columnWidth2 col0'>
+						
+					<div id="mainSpotImage"><OBJECT
+						classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
+						codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=8,0,0,0"
+						WIDTH=507
+						HEIGHT=223>
+						<PARAM NAME=movie VALUE="../images/spots/155-marquee-thesims.swf">
+						<PARAM NAME=menu VALUE=false>
+						<PARAM NAME=quality VALUE=best>
+						<EMBED
+							src="../images/spots/155-marquee-thesims.swf"
+							menu=false
+							quality=best
+							WIDTH=507
+							HEIGHT=223
+							TYPE="application/x-shockwave-flash"
+							PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash">
+						</EMBED>
+					</OBJECT></div>
+				
+								</div>
+							
+							<div class='columnWidth1 col0'>
+						
+				<div class="proBanner">
+					<a href='clicktrace.asp?id=301'target='_blank'><img src='images/spots/301-assine.jpg' border='0'></a><br>
+														
+				</div>
+			
+								</div>
+							
+							<div class='columnWidth1 col1'>
+						
+<div id="latestForumpostsBox" class="spotBox greenspot">
+	<div class="bt"><div></div><h2 class="tforums">FÓRUM</h2></div>
+	<div class="bw">
+		<div class="bw1">
+			<div class="bw2">
+				<div class="bw3">
+					<div class="boxContent" id="latestForumContent">
+						<table width="100%" border="0" cellpadding="0" cellspacing="0">
+							<tr>
+								<td width="195" class="headerRow">Tópico</td>
+								<td width="46" class="headerRow">Respostas</td>
+							</tr>
+							
+										<tr>
+											<td><a href=''><a href="forums.view.asp?fID=231&tID=141127">Como q casa?</a></td>
+											<td align="right">15</td>
+										</tr>
+									
+										<tr>
+											<td><a href=''><a href="forums.view.asp?fID=231&tID=141744">Você está ancioso para la...</a></td>
+											<td align="right">7</td>
+										</tr>
+									
+										<tr>
+											<td><a href=''><a href="forums.view.asp?fID=231&tID=109223">Novo por aqui!? Apresente...</a></td>
+											<td align="right">5532</td>
+										</tr>
+									
+										<tr>
+											<td><a href=''><a href="forums.view.asp?fID=231&tID=141758">Como faço para crackear u...</a></td>
+											<td align="right">3</td>
+										</tr>
+									
+										<tr>
+											<td><a href=''><a href="forums.view.asp?fID=231&tID=141010">relacionamentos com PNJ</a></td>
+											<td align="right">9</td>
+										</tr>
+									
+										<tr>
+											<td><a href=''><a href="forums.view.asp?fID=231&tID=141737">como mudar nomes de sims?</a></td>
+											<td align="right">3</td>
+										</tr>
+									
+										<tr>
+											<td><a href=''><a href="forums.view.asp?fID=231&tID=141677">Oque vocês acharam do meu...</a></td>
+											<td align="right">8</td>
+										</tr>
+									
+										<tr>
+											<td><a href=''><a href="forums.view.asp?fID=231&tID=141745">Onde esta aquela tal de L...</a></td>
+											<td align="right">8</td>
+										</tr>
+									
+										<tr>
+											<td><a href=''><a href="forums.view.asp?fID=231&tID=141738">Mudar hobby.</a></td>
+											<td align="right">4</td>
+										</tr>
+									
+										<tr>
+											<td><a href=''><a href="forums.view.asp?fID=231&tID=141754">pq eu ñ consigo instalar ...</a></td>
+											<td align="right">1</td>
+										</tr>
+									
+						</table>
+						<div class="selfClear"><span class="spotbutton"><a href='forums.main.asp'>Ir para o fórum</a></span></div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="bb"><div></div></div>
+</div>
+								</div>
+							
+							<div class='columnWidth2 col0'>
+						
+
+<script type="text/javascript">
+	var Tabber = {
+		selTab: null,
+		selTabButton: null,
+		tabs: new Array(5),
+		tabButtons: new Array(5),
+		
+		tab: function( tab_id ) {
+			if( this.selTab != null && this.selTabButton != null ) {
+				this.selTab.style.display = "none";
+				this.selTabButton.className = "";
+			}
+			this.selTab = this.tabs[ tab_id ];
+			this.selTabButton = this.tabButtons[ tab_id ];
+			this.selTabButton.className = "active";
+			this.selTab.style.display = "block";
+		}
+	}
+</script>
+
+
+
+<div id="gppWidget" class="spotBox bluespot">
+	<div class="bt"><div></div><h2>Destaque</h2></div>
+	<div class="bw">
+		<div class="bw1">
+			<div class="bw2">
+				<div class="bw3">
+					<div class="boxContent" >
+						<div class="tabMenu">
+							<ul>
+								
+											<li id="li_0"><a href="#" onclick="Tabber.tab( 0 );return false;" onfocus="this.blur();">OFERTA</a></li>
+										
+											<li id="li_1"><a href="#" onclick="Tabber.tab( 1 );return false;" onfocus="this.blur();">SPORE</a></li>
+										
+							</ul>
+						</div>
+						<div class="ttop"></div>
+						<div class="tabContent">
+							
+										<div id="tabContent_0" class="tabSubContent">
+										
+														<div class="selfClear">
+													
+															<div class="tabSpot2 selfClear">
+																
+																			<div class="image">
+																				<img src="images/spots/340-banner_walmart.jpg">
+																			</div>
+																			<div class="textfield">
+																		
+																	<div class="header">Frete Grátis</div>
+																	<div class="ingress"></div>
+																	<div class="ingress">
+																	<a href='clicktrace.asp?id=340'><font size=2><b>Clique Aqui</b></font></a>
+																				</div>
+																			
+																</div>
+															</div>
+														
+														</div>
+													
+										
+										</div>
+										<script type="text/javascript">
+											Tabber.tabs[ 0 ] = document.getElementById( "tabContent_0" );
+											Tabber.tabButtons[ 0 ] = document.getElementById( "li_0" );
+										</script>				
+									
+										<div id="tabContent_1" class="tabSubContent">
+										
+														<div class="selfClear">
+													
+															<div class="tabSpot2 selfClear">
+																
+																			<div class="image">
+																				<img src="images/spots/331-spore.jpg">
+																			</div>
+																			<div class="textfield">
+																		
+																	<div class="header">Já nas lojas</div>
+																	<div class="ingress"></div>
+																	<div class="ingress">
+																	<a href='clicktrace.asp?id=331'><font size=2><b>Confira</b></font></a>
+																				</div>
+																			
+																</div>
+															</div>
+														
+														</div>
+													
+										
+										</div>
+										<script type="text/javascript">
+											Tabber.tabs[ 1 ] = document.getElementById( "tabContent_1" );
+											Tabber.tabButtons[ 1 ] = document.getElementById( "li_1" );
+										</script>				
+									
+						</div>
+					</div><!-- boxcontent -->
+					<script type="text/javascript">
+						Tabber.tab( 0 );	
+					</script>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="bb"><div></div></div>
+</div>
+								</div>
+							
+	</div>
+
+	<!-- Right column -->	
+	<div class="rightColumn">
+		<div class='columnWidth1 col2'>
+		
+<div id="latestNewsBox" class="spotBox bluespot">
+	<div class="bt"><div></div><h2 class="tnews">Noticias mais recentes</h2></div>
+	<div class="bw">
+		<div class="bw1">
+			<div class="bw2">
+				<div class="bw3">
+					<div class="boxContent">
+						
+									<h1 class="firstItem">11-01-2008</h1>
+									<h2><a href='news.read.asp?id=343'>PROMOÇÃO SPOREPEDIA</a></h2>
+									<p>
+										Quer ganhar o novo pacote de partes "Spore - Medonhas e Fofinhas"? Saiba já como participar!
+									</p>
+									
+												<div class="starLink newsLink">
+													<a href='news.read.asp?id=343'><img src="hardcoded/Images/news_arrow.gif" border="0" align="absmiddle"> EU QUERO!</a>
+												</div>
+											
+												<div class="line"></div>
+											
+									<h1 >10-23-2008</h1>
+									<h2><a href='news.read.asp?id=342'>Selo The Sims anuncia Steve Jablonsky como o gênio por trás do áudio criativo de The Sims 3</a></h2>
+									<p>
+										O Renomado Compositor Steve Jablonsky Define um Som Clássico Para a Continuação da Franquia Para PC Mais Vendida de Todos os Tempos.
+									</p>
+									
+												<div class="starLink newsLink">
+													<a href='pages.view_page.asp?id=452' ><img src="hardcoded/Images/news_arrow.gif" border="0" align="absmiddle"> Saiba mais</a>
+												</div>
+											
+						<div class="selfClear"><span class="spotbutton"><a href='news.archive.asp'>Mais notícias</a></span></div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="bb"><div></div></div>
+</div>
+		<div class="spotBox yellowspot genspot">
+			<div class="bt"><div></div><h2>AGORA NO AR</h2></div>
+			<div class="bw">
+				<div class="bw1">
+					<div class="bw2">
+						<div class="bw3">
+							<div class="boxContent">
+								
+			<div class="spotitem selfClear">
+				<h3>Simpost 3G - Outubro</h3>
+				
+				<p><object width="220" height="165"><param name="movie" value="http://www.youtube.com/v/C9jl8Dkc2IE&hl=en&fs=1&rel=0"></param><param name="allowFullScreen" value="true"></param><embed src="http://www.youtube.com/v/C9jl8Dkc2IE&hl=en&fs=1&rel=0" type="application/x-shockwave-flash" allowfullscreen="true" width="220" height="165"></embed></object></p>
+				
+			</div>
+		
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="bb"><div></div></div>
+		</div>
+		
+<div id="communityWidget" class="spotBox bluespot">
+	<div class="bt"><div></div><h2>INFO DA COMUNIDADE</h2></div>
+	<div class="bw">
+		<div class="bw1">
+			<div class="bw2">
+				<div class="bw3">
+					<div class="boxContent" >
+						
+							<div class="statsbg">
+								<div class="stats smallFont">
+									Novos membros, últimos 30 dias:<br>
+									<span class="statsFont">21077</span><br>
+									Usuários logados:<br>
+									<span class="statsFont">173</span><br>
+								</div>
+								<div class="smallFont playerNames" style="color: #FFF">5 contas registradas mais recentes:</div>
+								<div class="playerNames selfClear"  style="padding-top: 10px;">
+									<span class='playerName'>
+										talithaprates, daniijonas, Loraça, canihaverafaela, wallaaoa
+									</span>
+								</div>						
+							</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="bb"><div></div></div>
+</div>
+	</div>
+	</div>
+	
+</div>
+
+
+							</td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+			<tr>
+				<td colspan="3" align="center">
+					<span id="legals">
+						<a class="text" href="http://www.ea.com/global/legal/legalnotice.jsp" target="_blank">&copy; 2008 Electronic Arts Inc. All Rights Reserved</a> |
+						<a class="text" href="http://www.ea.com/global/legal/privacy_noseal.jsp" target="blank">Pol&iacute;tica de Privacidade</a> |
+						<a class="text" href="http://www.ea.com/global/legal/tos.jsp" target="blank">Termos de Servi&ccedil;o</a> |
+						<a class="text" href="http://account.ea.com/reg/entry/subscribe-entry.jsp?site=eaeu&country=pt_BR&locale=pt_BR" target="blank">Registre-se</a><br>
+						Electronic Arts Ltda, R. Fidêncio Ramos, 195 4° andar, Conjs 41, 43 ,45, São Paulo 04551-010 Brazil <br>
+						Registered Number: 02.184.024/0001-73<br>
+					</span>
+					<div id="bottomLogos">
+						<img src="hardcoded/Images/brand_ealogo.gif">
+					</div>
+				</td>
+			</tr>
+		</table>
+		
+			<script language="JavaScript" type="text/javascript">
+			<!--
+			// -----------------------------------------------------------------------------
+			// Globals
+			// Major version of Flash required
+			var requiredMajorVersion = 8;
+			// Minor version of Flash required
+			var requiredMinorVersion = 0;
+			// Revision of Flash required
+			var requiredRevision = 0;
+			// the version of javascript supported
+			var jsVersion = 1.0;
+			// -----------------------------------------------------------------------------
+			// -->
+			</script>
+			<script language="VBScript" type="text/vbscript">
+			<!-- // Visual basic helper required to detect Flash Player ActiveX control version information
+			Function VBGetSwfVer(i)
+			  on error resume next
+			  Dim swControl, swVersion
+			  swVersion = 0
+			  
+			  set swControl = CreateObject("ShockwaveFlash.ShockwaveFlash." + CStr(i))
+			  if (IsObject(swControl)) then
+			    swVersion = swControl.GetVariable("$version")
+			  end if
+			  VBGetSwfVer = swVersion
+			End Function
+			// -->
+			</script>
+			<script language="JavaScript1.1" type="text/javascript">
+			<!-- // Detect Client Browser type
+			var isIE  = (navigator.appVersion.indexOf("MSIE") != -1) ? true : false;
+			var isWin = (navigator.appVersion.toLowerCase().indexOf("win") != -1) ? true : false;
+			var isOpera = (navigator.userAgent.indexOf("Opera") != -1) ? true : false;
+			jsVersion = 1.1;
+			// JavaScript helper required to detect Flash Player PlugIn version information
+			function JSGetSwfVer(i){
+				// NS/Opera version >= 3 check for Flash plugin in plugin array
+				if (navigator.plugins != null && navigator.plugins.length > 0) {
+					if (navigator.plugins["Shockwave Flash 2.0"] || navigator.plugins["Shockwave Flash"]) {
+						var swVer2 = navigator.plugins["Shockwave Flash 2.0"] ? " 2.0" : "";
+			      		var flashDescription = navigator.plugins["Shockwave Flash" + swVer2].description;
+						descArray = flashDescription.split(" ");
+						tempArrayMajor = descArray[2].split(".");
+						versionMajor = tempArrayMajor[0];
+						versionMinor = tempArrayMajor[1];
+						if ( descArray[3] != "" ) {
+							tempArrayMinor = descArray[3].split("r");
+						} else {
+							tempArrayMinor = descArray[4].split("r");
+						}
+			      		versionRevision = tempArrayMinor[1] > 0 ? tempArrayMinor[1] : 0;
+			            flashVer = versionMajor + "." + versionMinor + "." + versionRevision;
+			      	} else {
+						flashVer = -1;
+					}
+				}
+				// MSN/WebTV 2.6 supports Flash 4
+				else if (navigator.userAgent.toLowerCase().indexOf("webtv/2.6") != -1) flashVer = 4;
+				// WebTV 2.5 supports Flash 3
+				else if (navigator.userAgent.toLowerCase().indexOf("webtv/2.5") != -1) flashVer = 3;
+				// older WebTV supports Flash 2
+				else if (navigator.userAgent.toLowerCase().indexOf("webtv") != -1) flashVer = 2;
+				// Can't detect in all other cases
+				else {
+					
+					flashVer = -1;
+				}
+				return flashVer;
+			} 
+			// If called with no parameters this function returns a floating point value 
+			// which should be the version of the Flash Player or 0.0 
+			// ex: Flash Player 7r14 returns 7.14
+			// If called with reqMajorVer, reqMinorVer, reqRevision returns true if that version or greater is available
+			function DetectFlashVer(reqMajorVer, reqMinorVer, reqRevision) 
+			{
+			 	reqVer = parseFloat(reqMajorVer + "." + reqRevision);
+			   	// loop backwards through the versions until we find the newest version	
+				for (i=25;i>0;i--) {	
+					if (isIE && isWin && !isOpera) {
+						versionStr = VBGetSwfVer(i);
+					} else {
+						versionStr = JSGetSwfVer(i);		
+					}
+					if (versionStr == -1 ) { 
+						return false;
+					} else if (versionStr != 0) {
+						if(isIE && isWin && !isOpera) {
+							tempArray         = versionStr.split(" ");
+							tempString        = tempArray[1];
+							versionArray      = tempString .split(",");				
+						} else {
+							versionArray      = versionStr.split(".");
+						}
+						versionMajor      = versionArray[0];
+						versionMinor      = versionArray[1];
+						versionRevision   = versionArray[2];
+						
+						versionString     = versionMajor + "." + versionRevision;   // 7.0r24 == 7.24
+						versionNum        = parseFloat(versionString);
+			        	// is the major.revision >= requested major.revision AND the minor version >= requested minor
+						if ( (versionMajor > reqMajorVer) && (versionNum >= reqVer) ) {
+							return true;
+						} else {
+							return ((versionNum >= reqVer && versionMinor >= reqMinorVer) ? true : false );	
+						}
+					}
+				}	
+				return (reqVer ? false : 0.0);
+			}
+			// -->
+			</script>
+			<script> 
+				if ( !DetectFlashVer(8, 0, 0) )
+				{
+					if ( confirm("This TheSims site utilises Flash technology. You do not appear to have Macromedia Flash Player 8 or later installed, do you wish to go to Macromedia's site for download?") )
+						document.location.href = "http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash";
+
+				}
+			</script>
+		
+	</body>
+</html>

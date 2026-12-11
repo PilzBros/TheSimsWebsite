@@ -1,0 +1,314 @@
+<!--<?xml version="1.0" encoding="UTF-8" ?> -->
+  <rss xmlns:itunes="http://www.itunes.com/DTDs/Podcast-1.0.dtd" version="2.0">
+  <channel>
+  <title>The Sims 2 Podcast</title> 
+  <description>The people behind everyone's favorite simulation game, The Sims 2, answer community-submitted questions.</description> 
+	<image>
+      <title>The Sims 2 Podcast</title>
+      <url>http://thesims2.ea.com/podcasts/images/sims2_podcast.jpg</url>
+      <link>http://thesims2.ea.com</link>
+    </image>
+  <link>http://thesims2.ea.com/</link> 
+  <language>en-us</language> 
+  <copyright>&#xA9; 2005 Electronic Arts Inc. All Rights Reserved.</copyright> 
+  <itunes:explicit>No</itunes:explicit> 
+  <itunes:summary>The people behind everyone's favorite simulation game, The Sims 2, answer community-submitted questions.</itunes:summary> 
+  <itunes:subtitle>The Sims 2 Podcast</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:owner>
+  <itunes:email>noemail@noemail.com</itunes:email> 
+  <itunes:name>Electronic Arts Inc</itunes:name> 
+  </itunes:owner>
+  <itunes:image href="http://thesims2.ea.com/podcasts/images/sims2_podcast.jpg" />
+  
+  
+  <!-- iTunes Browse Podcasts Category -->
+  <itunes:category text="Arts &amp; Entertainment">
+ <!-- iTunes Browse Podcasts Subcategory -->
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  
+  <item>
+  <title>SimCity, MySims, Castaway, Castaway Stories, and of course Bon Voyage!</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_15_allgames.mp3</link> 
+  <description>Almost 20 minutes of Rod Humble giving you the inside track on the new SimCity, MySims, Castaway, Castaway Stories, and Bon Voyage.  Did we miss anything?</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_15_allgames.mp3" length="4737173" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <pubDate>Mon, 6 Aug 2007 12:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>19:44</itunes:duration>
+  <itunes:subtitle>The head of The Sims Studio talks about the changes that were made to create The Sims Life Stories and how it is different from The Sims 2.</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>Updates on all the games we're working on directly from Head Of Studio, Rod Humble.</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+  
+  <item>
+  <title>What Is The Sims Life Stories?</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_14_simsstories.mp3</link> 
+  <description>MaxoidDano sits down with the head of The Sims Studio to discuss the upcoming game, TheSims Life Stories.</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_14_simsstories.mp3" length="6962240 " type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <pubDate>Fri, 2 Feb 2007 12:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>9:40</itunes:duration>
+  <itunes:subtitle>The head of The Sims Studio talks about the changes that were made to create The Sims Life Stories and how it is different from The Sims 2.</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>What makes The Sims Life Stories different from The Sims 2?  How is this game 'Laptop Friendly' and why is it for new users?</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+  
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA podcast videocast University Nightlife Open for Business</itunes:keywords> 
+  <item>
+  <title>The Sims 2: Howard Jones</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_13_howard_jones.mp3</link> 
+  <description>'80's legend Howard Jones sits down with MaxoidDano to discuss his music, what it was like to sing in Simlish, and the danger of owning a Defender arcade machine.</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_13_howard_jones.mp3" length="2611328" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <pubDate>Tue, 21 Feb 2006 12:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>5:26</itunes:duration>
+  <itunes:subtitle>Synth-pop pioneer Howard Jones chats about contributing music to The Sims 2: Open For Business.</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>'80's legend Howard Jones sits down with MaxoidDano to discuss his music, what it was like to sing in Simlish, and the danger of owning a Defender arcade machine.</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+  
+ <item>
+  <title>The Sims 2: Howard Jones</title> 
+  <link>http://thesims2.ea.com/podcasts/video/podcast_12_howard_jones.mov</link> 
+  <description>The cheeky, furry MaxoidMonkey got a chance to chat with higher primate and techno-pop maestro Howard Jones about re-recording his hit "Things Can Only Get Better" in Simlish...and more!</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/video/podcast_12_howard_jones.mov" length="2639664" type="video/mov" /> 
+  <category>Podcasts</category> 
+  <pubDate>Tue, 14 Feb 2006 12:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>3:25</itunes:duration>
+  <itunes:subtitle>We chat with musician Howard Jones about Open For Business in our first ever videocast!</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>The cheeky, furry MaxoidMonkey got a chance to chat with higher primate and techno-pop maestro Howard Jones about re-recording his hit "Things Can Only Get Better" in Simlish...and more!</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+ 
+  <item>
+  <title>The Sims 2: Kajagoogoo</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_11_kajagoogoo.mp3</link> 
+  <description>Audio Director Robi Kauker talks briefly about the music in our upcoming Open For Business Expansion pack, and then MaxoidDano sits down with 80's new wave icons Kajagoogoo to get their take on what it's like to sing in Simlish.</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_11_kajagoogoo.mp3" length="3766400" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <pubDate>Thu, 09 Feb 2006 12:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>7:50</itunes:duration>
+  <itunes:subtitle>New Wavers Kajagoogoo chat about singing in Simlish and more!</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>Audio Director Robi Kauker talks briefly about the music in our upcoming Open For Business Expansion pack, and then MaxoidDano sits down with 80's new wave icons Kajagoogoo to get their take on what it's like to sing in Simlish.</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+ 
+  <item>
+  <title>The Sims 2: Open For Business Part II</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_10_ofb2.mp3</link> 
+  <description>Sr. Producers Tim LeTourneau and Don Laabs answer more Open For Business questions from the community.</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_10_ofb2.mp3" length="5529728" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <!--<media:content url="http://www.thesims2.com/podcasts/audio/podcast_07_turkeycast.mp3" fileSize="5204992" type="audio/mpeg">-->
+  <pubDate>Wed, 06 Feb 2006 12:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>11:31</itunes:duration>
+  <itunes:subtitle>The ever-ebullient MaxoidDano sits down with Senior Producers Tim LeTourneau and Don Laabs to answer community-submitted questions about the new Open For Business Expansion Pack.</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>The ever-ebullient MaxoidDano sits down with Senior Producers Tim LeTourneau and Don Laabs to answer community-submitted questions about the new Open For Business Expansion Pack.</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+  
+  <item>
+  <title>The Sims 2: Open For Business</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_09_ofb.mp3</link> 
+  <description>The ever-ebullient MaxoidDano sits down with Senior Producers Tim LeTourneau and Don Laabs to answer community-submitted questions about the new Open For Business Expansion Pack.</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_09_ofb.mp3" length="5483520" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <!--<media:content url="http://www.thesims2.com/podcasts/audio/podcast_07_turkeycast.mp3" fileSize="5204992" type="audio/mpeg">-->
+  <pubDate>Wed, 01 Feb 2006 14:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>11:25</itunes:duration>
+  <itunes:subtitle>The ever-ebullient MaxoidDano sits down with Senior Producers Tim LeTourneau and Don Laabs to answer community-submitted questions about the new Open For Business Expansion Pack.</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>The ever-ebullient MaxoidDano sits down with Senior Producers Tim LeTourneau and Don Laabs to answer community-submitted questions about the new Open For Business Expansion Pack.</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+  
+  <item>
+  <title>The Sims 2: HolidayCast</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_08_holidaycast.mp3</link> 
+  <description>Elmo and Patsy bring you this electric tale of holiday horrors, <em>Grandma Got Electrocuted By Our Reindeer</em>.</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_08_holidaycast.mp3" length="1715200" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <!--<media:content url="http://www.thesims2.com/podcasts/audio/podcast_07_turkeycast.mp3" fileSize="5204992" type="audio/mpeg">-->
+  <pubDate>Tues, 20 Dec 2005 16:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>3:34</itunes:duration>
+  <itunes:subtitle>Beware the perils of improper electrical maintenance in this Holiday story taken from The Sims 2 Story Exchange.</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>Follow along as The Sims 2 Web Team read a Holiday story submitted by community members Elmo and Patsy.</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+  
+  <item>
+  <title>The Sims 2: TurkeyCast</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_07_turkeycast.mp3</link> 
+  <description>Felseylax29 and Coffeeandbananas wrote a rockin' Thanksgiving story on our Story Exchange, and we give it the full radio-play treatment.</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_07_turkeycast.mp3" length="1576960" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <!--<media:content url="http://www.thesims2.com/podcasts/audio/podcast_07_turkeycast.mp3" fileSize="5204992" type="audio/mpeg">-->
+  <pubDate>Fri, 18 Nov 2005 16:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>3:16</itunes:duration>
+  <itunes:subtitle>Listen to this hilarious adaptation of a Thanksgiving story from The Sims 2 Story Exchange.</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>Follow along as The Sims 2 Web Team (and a very special guest) read a Thanksgiving story submitted by community members felseylax29 and coffeeandbananas.</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+  
+  <item>
+  <title>The Sims 2: Game Design II</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_06_game_design_II.mp3</link> 
+  <description>The Sims 2 Game Designers Charles London and Hunter Howe return by popular demand to answer more community questions (and crack wise).</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_06_game_design_II.mp3" length="5204992" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <!--<media:content url="http://www.thesims2.com/podcasts/audio/podcast_06_game_design_II.mp3" fileSize="5204992" type="audio/mpeg">-->
+  <pubDate>Wed, 09 Nov 2005 16:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>10:50</itunes:duration>
+  <itunes:subtitle>Hear the second part of The Sims 2 game design team talking about their trade and answering questions submitted by you!</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>The Sims 2 Game Designers Charles London and Hunter Howe return by popular demand to answer more community questions (and crack wise).</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+  
+   <item>
+  <title>The Sims 2: Game Design</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_05_game_design.mp3</link> 
+  <description>The Sims 2 Game Designers Charles London and Hunter Howe take a few minutes to answer your questions and provide a few hilarious insights into designing The Sims 2.</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_05_game_design.mp3" length="4894848" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <!--<media:content url="http://www.thesims2.com/podcasts/audio/podcast_01_nightlife.mp3" fileSize="10040320" type="audio/mpeg">-->
+  <pubDate>Thu, 2 Nov 2005 16:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>10:11</itunes:duration>
+  <itunes:subtitle>Hear The Sims 2 game design team talk about their trade.</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>The Sims 2 Game Designers Charles London and Hunter Howe take a few minutes to answer your questions and provide a few hilarious insights into designing The Sims 2.</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+  
+    <item>
+  <title>The Sims 2: Handheld</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_04_handheld.mp3</link> 
+  <description>The Sims 2 Handheld Games Producer, Virginia McArthur, answers your questions about the upcoming versions of The Sims 2 for the PSP, DS, GBA, and mobile platforms.</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_04_handheld.mp3" length="5361792" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <!--<media:content url="http://www.thesims2.com/podcasts/audio/podcast_01_nightlife.mp3" fileSize="10040320" type="audio/mpeg">-->
+  <pubDate>Thu, 13 Oct 2005 11:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>11:09</itunes:duration>
+  <itunes:subtitle>Learn all about The Sims 2 for handheld devices.</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>The Sims 2 Handheld Games Producer, Virginia McArthur, fields questions provided by Sims fans.</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+  
+    <item>
+  <title>The Sims 2: Mobile</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_03_mobile.mp3</link> 
+  <description>The Sims 2 Mobile Producer, Shanti Bergel, answers your questions about the upcoming versions of The Sims 2 for mobile devices.</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_03_mobile.mp3" length="3167232" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <!--<media:content url="http://www.thesims2.com/podcasts/audio/podcast_01_nightlife.mp3" fileSize="10040320" type="audio/mpeg">-->
+  <pubDate>Wed, 05 Oct 2005 11:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>6:35</itunes:duration>
+  <itunes:subtitle>Learn all about The Sims 2 for mobile phones.</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>The Sims 2 Mobile Producer, Shanti Bergel, fields questions provided by Sims fans.</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+  
+     <item>
+  <title>The Sims 2: Console</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_02_console.mp3</link> 
+  <description>The Sims 2 Sr. Producer  for consoles, Scot Amos, answers your questions about the upcoming versions of The Sims 2 for Xbox, Gamecube, and Playstation 2.</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_02_console.mp3" length="4647040" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <!--<media:content url="http://www.thesims2.com/podcasts/audio/podcast_01_nightlife.mp3" fileSize="10040320" type="audio/mpeg">-->
+  <pubDate>Thu, 29 Sep 2005 11:00:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>9:40</itunes:duration>
+  <itunes:subtitle>Learn all about The Sims 2 for console gaming systems.</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>The Sims 2 Senior Producer for consoles , Scot Amos, fields questions provided by Sims fans.</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+  
+    <item>
+  <title>The Sims 2: Nightlife</title> 
+  <link>http://thesims2.ea.com/podcasts/audio/podcast_01_nightlife.mp3</link> 
+  <description>The Sims 2 Sr. Producer Tim LeTourneau answers your questions about the Nightlife Expansion Pack.</description> 
+  <enclosure url="http://thesims2.ea.com/podcasts/audio/podcast_01_nightlife.mp3" length="10040320" type="audio/mpeg" /> 
+  <category>Podcasts</category> 
+  <!--<media:content url="http://www.thesims2.com/podcasts/audio/podcast_01_nightlife.mp3" fileSize="10040320" type="audio/mpeg">-->
+  <pubDate>Thu, 15 Sep 2005 02:33:00 -0800</pubDate>
+  <itunes:explicit>no</itunes:explicit>
+  <itunes:category text="Arts &amp; Entertainment">
+  <itunes:category text="Games" /> 
+  </itunes:category>
+  <itunes:duration>20:40</itunes:duration>
+  <itunes:subtitle>Learn all about the new expansion pack for The Sims 2, Nightlife.</itunes:subtitle> 
+  <itunes:author>Electronic Arts Inc.</itunes:author> 
+  <itunes:summary>The Sims 2 Senior Producer Tim LeTourneau fields questions provided by Sims fans about the latest expansion pack, Nightlife.</itunes:summary> 
+  <itunes:keywords>Sims Simulation Will Wright Llama Maxis Electronic Arts EA Games Entertainment</itunes:keywords> 
+  </item>
+ 
+ 
+  </channel>
+  </rss>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0"?>
+<!-- crossdomain.xml policy file to allow the simscarnival to access the production high score list for the sushi game -->
+<!-- simscarnival.com  production  -->
+<!-- *.carnival.ea.com qa          -->
+<!-- 10.30.73.*        development -->
+<cross-domain-policy>
+    <allow-access-from domain="*.simscarnival.com"/>
+    <allow-access-from domain="*.carnival.ea.com"/>
+    <allow-access-from domain="10.30.73.*"/>
+	<allow-access-from domain="*.simbeta.com"/>
+	<allow-access-from domain="thesims3.ea.com"/>
+</cross-domain-policy>

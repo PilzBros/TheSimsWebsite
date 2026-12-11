@@ -60,7 +60,7 @@ title_suffix = " | The Sims 2 Archive"
 image = ""                            # share image, for example "/images/share.png"
 home_description = ""
 default_description = ""
-noindex = ["404.html"]
+noindex = ["404.html", "blank-IGNORE.html"]   # blank-IGNORE.html: an empty helper page of the original site
 
 [seo.game]
 name = "The Sims 2"
@@ -87,6 +87,7 @@ not_real_text = []                    # page text of captures that are not real 
 min_text_chars = 200
 redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
 exclude = []                          # path prefixes with no history (forums)
+alias_patterns = [['/{2,}', '/']]     # "//" in an address is "/": "thesims2.ea.com//" is the home page; else it writes over index.html
 index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
 
 [placeholders]

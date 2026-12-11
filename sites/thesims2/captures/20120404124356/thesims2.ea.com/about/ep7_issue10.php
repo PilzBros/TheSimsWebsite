@@ -1,0 +1,570 @@
+		<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+		
+		<html>
+		<head>
+			<title>TheSims2.com - About - The Sims&trade; 2 FreeTime Hobby Magazines</title>
+							<link href="http://thesims2.ea.com/stylesheets/main.css" rel="stylesheet" type="text/css">
+									<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+		<meta http-equiv="P3P" content="CP='NOI NID CUR OUR STP'">
+		<link rel="SHORTCUT ICON" href="/favicon.ico" type="image/ico">
+		
+		<script type="text/javascript" src="/jscript/dropdown.js"></script>
+		<script src="/jscript/AC_OETags.js" language="javascript"></script>
+		<script language="JavaScript">
+			<!--
+			// PRELOADING IMAGES
+			if (document.images) {
+			
+			 img0=new Image(); img0.src="/images/nav/nav1.jpg"; 
+			 img1=new Image(); img1.src="/images/nav/nav2.jpg"; 
+			 img2=new Image(); img2.src="/images/nav/nav3.jpg"; 
+			 img3=new Image(); img3.src="/images/nav/nav4.jpg"; 
+			 img4=new Image(); img4.src="/images/nav/nav5.jpg"; 
+			 img5=new Image(); img5.src="/images/nav/nav6.jpg"; 
+			 img6=new Image(); img6.src="/images/nav/nav7.jpg"; 
+			 img7=new Image(); img7.src="/images/nav/nav8.jpg"; 
+			 img8=new Image(); img8.src="/images/nav/nav9.jpg"; 
+			 img9=new Image(); img9.src="/images/nav/nav10.jpg";
+			 img10=new Image(); img10.src="/images/nav/side_left.jpg"; 
+			 img11=new Image(); img11.src="/images/nav/side_left_2.jpg";  
+			}
+			
+			//-->
+		</script>
+				</head>
+		<body bgcolor="#003062">
+		
+		<div style='position:absolute; visibility:hidden;'><!-- SiteCatalyst code version: H.2.
+		Copyright 1997-2005 Omniture, Inc. More info available at
+		http://www.omniture.com -->
+		<script language='JavaScript' src='/jscript/s_code.js'></script>
+		<script language='JavaScript'><!--
+		/* You may give each page an identifying name, server, and channel on
+		the next lines. */
+		var s_pageName='/about/ep7_issue10.php';
+		s.pageName='/about/ep7_issue10.php';
+		var s_pageURL='http://thesims2.ea.com/about/ep7_issue10.php';
+		s.pageURL='http://thesims2.ea.com/about/ep7_issue10.php';
+		s.server='';
+		s.channel='About';
+		s.pageType='Marketing';
+		s.prop1='Logged Out';
+		s.prop2='';
+		s.prop3='';
+		s.prop4='';
+		s.prop5='';
+		/* E-commerce Variables */
+		s.campaign='';
+		s.state='';
+		s.zip='';
+		s.events='';
+		s.products='';
+		s.purchaseID='';
+		s.eVar1='';
+		s.eVar2='';
+		s.eVar3='';
+		s.eVar4='';
+		s.eVar5=''; //-->
+		/************* DO NOT ALTER ANYTHING BELOW THIS LINE ! **************/
+		var s_code=s.t();if(s_code)document.write(s_code)//--></script>
+		<script language='JavaScript' type='text/javascript'><!--
+		if(navigator.appVersion.indexOf('MSIE')>=0)document.write(unescape('%3C')+'\!-'+'-')
+		//--></script><!--/DO NOT REMOVE/-->
+		<!-- End SiteCatalyst code version: H.2. --></div>				<div id="puck" style="position:absolute; width:149px; height:149px; left: 20px; top: 41px; z-index:2;">
+				<a href="http://thesims2.ea.com/index.php"><img src="http://thesims2.ea.com/images/logo_puck_small.gif" alt="" width="149" height="149" border="0"></a>
+				</div>
+							
+			<!----table width not to exceed 983 pixels----->
+			
+		
+				
+				
+				<div style="position: absolute; left: 134; top: 26; z-index: 1">
+				<style>
+				#dropmenudiv {
+					margin-top: 3px;
+					position: absolute;
+					border: 1px solid #003062;
+					border-bottom-width: 0;
+					font:normal 12px Verdana;
+					line-height: 18px;
+					z-index: 3;
+					background-color: #FE5D2F;
+				}
+					
+					#dropmenudiv a {
+					color: white;
+					width: 100%;
+					display: block;
+					text-indent: 3px;
+					border-bottom: 1px solid #003062;
+					padding: 1px 0;
+					z-index: 4;
+					text-decoration: none;
+					font-weight: bold;
+				}
+					
+					#dropmenudiv a:hover {background-color: #5D96DD;z-index: 5;}
+				</style>
+<table width="859" height="79" border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td><img border="0" src="/images/nav/side_left_2.jpg" width="48" height="79" alt=""></td>
+		<td>
+			<a href="/about/index.php?pid=pcgames"><img border="0" src="/images/nav/nav1.jpg" width="77" height="79" alt=""></a></td>
+		<td>
+			<a href="http://www.thesims3.com/game/about"><img border="0" src="/images/nav/nav2.jpg" width="86" height="79" alt=""></a></td>
+		<td id="nav3" onMouseover="dropdownmenu(this, event, menu3, '135px')" onMouseout="delayhidemenu()">
+			<a href="/exchange/index.php?pid=Exchange"><img border="0" src="/images/nav/nav3.jpg" width="73" height="79" alt=""></a></td>
+		<td>
+			<a target="_blank" href="http://thesims2store.ea.com/index.html?sourceid=ts2_topnav"><img border="0" src="/images/nav/nav4.jpg" width="83" height="79" alt=""></a></td>
+		<td id="nav5" onMouseover="dropdownmenu(this, event, menu5, '135px')" onMouseout="delayhidemenu()">
+			<a href="/getcoolstuff/index.php?pid=GetCoolStuff"><img border="0" src="/images/nav/nav5.jpg" width="74" height="79" alt=""></a></td>
+		<td id="nav6" onMouseover="dropdownmenu(this, event, menu6, '135px')" onMouseout="delayhidemenu()">
+			<a href="/community/index.php?pid=Community"><img border="0" src="/images/nav/nav6.jpg" width="84" height="79" alt=""></a></td>
+		<td id="nav7" onMouseover="dropdownmenu(this, event, menu7, '135px')" onMouseout="delayhidemenu()">
+			<a href="/mysimpage/index.php?pid=MySims"><img border="0" src="/images/nav/nav7.jpg" width="83" height="79" alt=""></a></td>
+
+       <td id="nav8" onMouseover="dropdownmenu(this, event, menu8, '135px')" onMouseout="delayhidemenu()">
+			<a href="/search/index.php?pid=Search"><img border="0" src="/images/nav/nav8.jpg" width="62" height="79" alt=""></a></td> 
+            
+        <td id="nav9" onMouseover="dropdownmenu(this, event, menu9, '135px')" onMouseout="delayhidemenu()">
+			<a href="/help/index.php?pid=Help"><img border="0" src="/images/nav/nav9.jpg" width="76" height="79" alt=""></a></td>   
+                
+        <td id="nav10" onMouseover="dropdownmenu(this, event, menu10, '135px')" onMouseout="delayhidemenu()">
+			<a href="http://www.thesims3.com"><img border="0" src="/images/nav/nav10.jpg" width="72" height="79" alt=""></a></td>
+		<td>
+			<img src="/images/nav/side_right.jpg" width="41" height="79" alt=""></td>
+	</tr>
+</table>
+				<!--
+				<table width="851" height="80" border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td>
+			<img src="/images/nav/side_left.jpg" width="47" height="80" alt=""></td>
+		<td id="nav1" onMouseover="dropdownmenu(this, event, menu1, '135px')" onMouseout="delayhidemenu()">
+
+			<a href="/about/index.php?pid=pcgames" onMouseOver="mouse_ovr(0);return true;" onMouseOut="mouse_out(0);return true;">
+				<img name="img0" src="/images/nav/nav1.jpg" width="85" height="80" border="0" alt=""></a></td>
+		<td id="nav2" onMouseover="dropdownmenu(this, event, menu2, '135px')" onMouseout="delayhidemenu()">
+
+			<a href="/about/platforms_index.php?pid=More_games" onMouseOver="mouse_ovr(1);return true;" onMouseOut="mouse_out(1);return true;">
+				<img name="img1" src="/images/nav/nav2.jpg" width="83" height="80" border="0" alt=""></a></td>
+		<td>
+			<a href="/exchange/index.php?pid=Exchange" onMouseOver="mouse_ovr(2);return true;" onMouseOut="mouse_out(2);return true;">
+				<img name="img2" src="/images/nav/nav3.jpg" width="85" height="80" border="0" alt=""></a></td>
+		<td>
+
+			<a href="/getcoolstuff/index.php?pid=GetCoolStuff" onMouseOver="mouse_ovr(3);return true;" onMouseOut="mouse_out(3);return true;">
+				<img name="img3" src="/images/nav/nav4.jpg" width="85" height="80" border="0" alt=""></a></td>
+
+		<td>
+			<a href="/community/index.php?pid=Community" onMouseOver="mouse_ovr(4);return true;" onMouseOut="mouse_out(4);return true;">
+				<img name="img4" src="/images/nav/nav5.jpg" width="84" height="80" border="0" alt=""></a></td>
+		<td>
+			<a href="/mysimpage/index.php?pid=MySims" onMouseOver="mouse_ovr(5);return true;" onMouseOut="mouse_out(5);return true;">
+				<img name="img5" src="/images/nav/nav6.jpg" width="86" height="80" border="0" alt=""></a></td>
+		<td>
+
+			<a href="/news/index.php?pid=News" onMouseOver="mouse_ovr(6);return true;" onMouseOut="mouse_out(6);return true;">
+
+				<img name="img6" src="/images/nav/nav7.jpg" width="85" height="80" border="0" alt=""></a></td>
+		<td>
+			<a href="/search/index.php?pid=Search" onMouseOver="mouse_ovr(7);return true;" onMouseOut="mouse_out(7);return true;">
+				<img name="img7" src="/images/nav/nav8.jpg" width="85" height="80" border="0" alt=""></a></td>
+		<td>
+			<a href="/help/index.php?pid=Help" onMouseOver="mouse_ovr(8);return true;" onMouseOut="mouse_out(8);return true;">
+				<img name="img8" src="/images/nav/nav9.jpg" width="85" height="80" border="0" alt=""></a></td>
+		<td>
+
+			<img src="/images/nav/side_right.jpg" width="41" height="80" alt=""></td>
+	</tr>
+</table>-->
+				</div>
+			
+			<script language=javascript>
+				if (navigator.userAgent.indexOf("Mozilla/5") != -1)  document.write("<div style=\"padding:1; height:5\"></div>");
+			</script>
+			<!-- start IE 7 Flash Fix -->	
+			<script type="text/javascript" src="/jscript/fixit.js"></script>
+			<!-- end IE 7 Flash Fix -->
+			
+			<table width="983" border="0" cellspacing="0" cellpadding="0">
+				<tr valign="top">
+					<td width="19"></td>
+					<td width="964" align="right" height="91" valign="bottom">
+								</td>
+				</tr>
+				<tr>
+					<td></td>
+					<td>
+									<table width="948" border="0" cellspacing="0" cellpadding="0">
+							<tr>
+								<td width="17"></td>
+								<td width="183" valign="top">
+									<table width="183" border="0" cellspacing="0" cellpadding="0">
+										<tr>
+											<td width="183" height="92" background="http://thesims2.ea.com/images/toolbar_top.gif">
+												<table width="183" border="0" cellspacing="0" cellpadding="0">
+													<tr>
+														<td height="11" colspan="2"><img src="http://thesims2.ea.com/images/pixel.gif" height="11"></td>
+													</tr>
+													<tr>
+														<td><img src="http://thesims2.ea.com/images/pixel.gif" width="115" height="10"></td>
+														<td>
+															<img src=http://thesims2.ea.com/images/logout_face_temp.gif>														</td>
+													</tr>
+																		<tr>
+														<td colspan="2" height="30">
+															<div style="padding-left: 115px;"><b class="link">::</b> <a href="http://thesims2.ea.com/about/ep7_issue10.php?loginForm=true" class="SmallWhite">Log in</a></div>
+															<div style="padding-left: 102px;"><b class="link">::</b> <a href="http://register.ea.com/" target="_blank" class="SmallWhite">Register</a></div>
+														</td>
+													</tr>
+																			</table>
+											</td>
+										</tr>
+										<tr>
+											<td valign="top" background="http://thesims2.ea.com/images/toolbar_bg.gif">
+												<a target="_new" href="http://thesims2store.ea.com/productList.html?scategoryId=11452&categoryId=10658&sourceid=ts2_exch"><img src="/images/advert_aptlife_store2.png" border=0 width=183 height=160 alt="The Sims 2 Store Items"></a>														<table width="100%" border="0" cellspacing="0" cellpadding="0">
+			<tr>
+				<td height="10"></td>
+			</tr>
+			<tr>
+				<td><img src="/images/toolbar_nwsl_top.gif" border=0></td>
+			</tr>
+			<tr>
+				<td height="0" background="http://thesims2.ea.com/images/toolbar_generic_pod_bg.gif"></td>
+			</tr>
+			<tr>
+				<td align="center" background="http://thesims2.ea.com/images/toolbar_generic_pod_bg.gif">
+		
+		<table width="138" border="0" cellspacing="0" cellpadding="0" class="leftcol">
+			<tr>
+				<td width="100%" valign="top">
+					Subscribe to The Sims 2 Scoop where you'll be the first to hear about new games, screens, movies, and the latest community news!<br>
+					<img src="/images/icon_logout.gif"> <a href="http://preferences.fun.ea.com/ea/mf_thesims2.asp" target="_new" class="Link">Sign Up Now!</a><br>
+					<br>
+					For monthly info, and the inside story from developers on all of Maxis' new games, subscribe to the Sim Insider!<br>
+					<img src="/images/icon_logout.gif"> <a href="http://preferences.fun.ea.com/ea/mf_SimInsider.asp" target="_new" class="Link">Sign Up Now!</a><br>
+				</td>
+			</tr>
+		</table>
+						</td>
+			</tr>
+			<tr>
+				<td><img src="http://thesims2.ea.com/images/toolbar_generic_pod_bottom.gif" width="183" height="6"></td>
+			</tr>
+		</table>
+				<table width="100%" border="0" cellspacing="0" cellpadding="0">
+			<tr>
+				<td height="10"></td>
+			</tr>
+			<tr>
+				<td><img src="/images/toolbar_ot_top.gif" border=0></td>
+			</tr>
+			<tr>
+				<td height="0" background="http://thesims2.ea.com/images/toolbar_generic_pod_bg.gif"></td>
+			</tr>
+			<tr>
+				<td align="center" background="http://thesims2.ea.com/images/toolbar_generic_pod_bg.gif">
+		
+		<table width="138" border="0" cellspacing="0" cellpadding="0" class="leftcol">
+			<tr>
+				<td width="100%" valign="top">
+					Order your copy of The Sims 2.<br>
+					<span class="link">::</span> <a href="/about/order.php" class="Link">Order Now!</a><br>
+				</td>
+			</tr>
+		</table>
+						</td>
+			</tr>
+			<tr>
+				<td><img src="http://thesims2.ea.com/images/toolbar_generic_pod_bottom.gif" width="183" height="6"></td>
+			</tr>
+		</table>
+													</td>
+										</tr>
+										<tr>
+											<td background="http://thesims2.ea.com/images/toolbar_bg.gif" style="padding-top: 10px" align="center"></td>
+										</tr>
+										<tr>
+											<td><a href="http://thesims2.ea.com/pets/pets_surprise.php" onClick="window.open('http://thesims2.ea.com/pets/pets_surprise.php', 'pets_surprise', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=no,resizable=no,copyhistory=no,width=730,height=860,top=10,left=10'); return(false)" target="_blank"><img src="http://thesims2.ea.com/images/toolbar_bottom.gif" border="0" width="183" height="97"></a></td>
+										</tr>
+									</table>
+								</td>
+								<td width="748" valign="top">
+									<table width="748"  border="0" cellspacing="0" cellpadding="0">
+										<tr>
+																<td><img src="/images/header_about.jpg" alt="TheSims2.com - About - The Sims&trade; 2 FreeTime Hobby Magazines" width="748" height="102" hspace="0" vspace="0" border="0"></td>
+										</tr>
+										<tr>
+											<td align="center" background="http://thesims2.ea.com/images/content_bg.gif"><img src="http://thesims2.ea.com/images/pixel.gif" width="1" height="10"></td>
+																</tr>
+										<tr>
+											<td align="center" height="433px" valign="top" background="http://thesims2.ea.com/images/content_bg.gif">
+								<div id="breadcrumb" style="padding-left: 30px;"><div class="left"><a href="/index.php">Home</a> &gt; <a href="/about/index.php">About The Sims 2 For PC</a> &gt; <a href="/about/ep7_index.php">The Sims 2 FreeTime</a> &gt; <a href="/about/ep7_issue10.php">Hobby Magazines</a><p></div><div class="right">&lt;&lt; <a href="http://thesims2.ea.com/about/ep7_index.php">Return to previous page</a></div><div style="clear:both;"></div></div>
+			
+		
+
+<table width="685" border="0" cellspacing="0" cellpadding="0">
+	<!---- start main pod----->
+	<tr>
+		<td><img src="/images/about/ep7/pod_big_top.gif" width="685" height="6"></td>
+	</tr>
+	<tr>
+		<td background="/images/about/ep7/pod_big_bg.gif"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+			<tr>
+				<td align="left"><h1 style="color: white;margin-left: 10px;">Hobby Magazines</h1></td>
+				<td align="right"><img style="margin-right: 10px;" src="/images/about/ep7/icon_camera.png" width="41" height="36" vspace="0"></td>
+			</tr>
+		</table>
+		</td>
+	</tr>
+	<tr>
+		<td><img src="/images/about/ep7/pod_big_divider.gif" width="685" height="13"></td>
+	</tr>
+	<tr>
+		<td align="center" background="/images/about/ep7/pod_big_bg.gif"><table width="500" border="0" cellspacing="0" cellpadding="0">
+			<tr>
+				<td>
+				
+				
+				<table width="460" border="0" cellspacing="0" cellpadding="5">
+			
+					<tr>
+						<td width="82">
+							<table width="80" border="0" cellspacing="0" cellpadding="1">
+		                		<tr>
+		                			<td align="center">
+									<a href="ep7_issue1.php"><img style="border: 1px solid #021573;" src="/images/about/ep7/engineering_sm.jpg" hspace="0" vspace="0" border="0"></a>
+									<b><a style="color: white;" href="ep7_issue1.php">Tinkering</a></b>
+									</td>
+		           		 		</tr>
+		                	</table>
+						</td>
+						<td width="82">
+							<table width="80" border="0" cellspacing="0" cellpadding="1">
+		                		<tr>
+		                			<td align="center">
+									<a href="ep7_issue2.php"><img style="border: 1px solid #021573;" src="/images/about/ep7/sports_sm.jpg" hspace="0" vspace="0" border="0"></a>
+									<b><a style="color: white;" href="ep7_issue2.php">Sports</a></b>
+									</td>
+		           		 		</tr>
+		                	</table>
+						</td>
+						<td width="122">
+							<table width="80" border="0" cellspacing="0" cellpadding="1">
+		                		<tr>
+		                			<td align="center">
+									<a href="ep7_issue3.php"><img style="border: 1px solid #021573;" src="/images/about/ep7/games_sm.jpg" hspace="0" vspace="0" border="0"></a>
+									<b><a style="color: white;" href="ep7_issue3.php">Games</a></b>
+									</td>
+		           		 		</tr>
+		                	</table>
+						</td>
+					
+						<td>
+							<table width="80" border="0" cellspacing="0" cellpadding="1">
+		                		<tr>
+		                			<td align="center">
+									<a href="ep7_issue4.php"><img style="border: 1px solid #021573;" src="/images/about/ep7/arts_sm.jpg" hspace="0" vspace="0" border="0"></a>
+									<b><a style="color: white;" href="ep7_issue4.php">Arts &amp; Crafts</a></b>
+									</td>
+		           		 		</tr>
+		                	</table>
+						</td>
+						<td>
+							<table width="80" border="0" cellspacing="0" cellpadding="1">
+		                		<tr>
+		                			<td align="center">
+									<a href="ep7_issue5.php"><img style="border: 1px solid #021573;" src="/images/about/ep7/science_sm.jpg" hspace="0" vspace="0" border="0"></a>
+									<b><a style="color: white;" href="ep7_issue5.php">Science</a></b>
+									</td>
+		           		 		</tr>
+		                	</table>
+					 	</td>
+					</tr>
+					<tr>
+						<td>
+							<table width="80" border="0" cellspacing="0" cellpadding="1">
+		                		<tr>
+		                			<td align="center">
+									<a href="ep7_issue6.php"><img style="border: 1px solid #021573;" src="/images/about/ep7/nature_sm.jpg" hspace="0" vspace="0" border="0"></a>
+									<b><a style="color: white;" href="ep7_issue6.php">Nature</a></b>
+									</td>
+		           		 		</tr>
+		                	</table>
+						</td>
+						<td>
+							<table width="80" border="0" cellspacing="0" cellpadding="1">
+		                		<tr>
+		                			<td align="center">
+									<a href="ep7_issue7.php"><img style="border: 1px solid #021573;" src="/images/about/ep7/music_sm.jpg" hspace="0" vspace="0" border="0"></a>
+									<b><a style="color: white;" href="ep7_issue7.php">Music &amp; Dance</a></b>
+									</td>
+		           		 		</tr>
+		                	</table>
+						</td>
+						
+					
+						<td>
+							<table width="80" border="0" cellspacing="0" cellpadding="1">
+		                		<tr>
+		                			<td align="center">
+									<a href="ep7_issue8.php"><img style="border: 1px solid #021573;" src="/images/about/ep7/fitness_sm.jpg" hspace="0" vspace="0" border="0"></a>
+									<b><a style="color: white;" href="ep7_issue8.php">Fitness</a></b>
+									</td>
+		           		 		</tr>
+		                	</table>
+						</td>
+					
+						<td>
+							<table width="80" border="0" cellspacing="0" cellpadding="1">
+		                		<tr>
+		                			<td align="center">
+									<a href="ep7_issue9.php"><img style="border: 1px solid #021573;" src="/images/about/ep7/cooking_sm.jpg" hspace="0" vspace="0" border="0"></a>
+									<b><a style="color: white;" href="ep7_issue9.php">Cuisine</a></b>
+									</td>
+		           		 		</tr>
+		                	</table>
+						</td>
+						<td>
+							<table width="80" border="0" cellspacing="0" cellpadding="1">
+		                		<tr>
+		                			<td align="center">
+									<a href="ep7_issue10.php"><img style="border: 1px solid #021573;" src="/images/about/ep7/books_sm.jpg" hspace="0" vspace="0" border="0"></a>
+									<b><a style="color: white;" href="ep7_issue10.php">Film &amp; Literature</a></b>
+									</td>
+		           		 		</tr>
+		                	</table>
+						</td>
+						
+					</tr>
+			</table>				
+				
+				
+				</td>
+			</tr>
+		</table>
+		</td>
+	</tr>
+	<tr>
+		<td><img src="/images/about/ep7/pod_big_divider.gif" width="685" height="13"></td>
+	</tr>
+	<tr>
+		<td align="left" background="/images/about/ep7/pod_big_bg.gif">
+		<div style="padding: 0 25px;">
+		<h1 style="padding-left: 0px;color: white;">Issue 8: Modern Media Magazine</h1><br><br>
+		<style>
+		td {
+			vertical-align: top;
+		}
+		
+		</style>
+		<table width="600" border="0" cellspacing="0" cellpadding="0" style="margin-left: 15px;background-color: white;border: 1px solid black;">
+		  <tr>
+		    <td width="60%" style="padding: 7px;border-right: 1px solid black;color: black;">
+			
+			<div style="text-align:center"><h1 style="text-transform:uppercase;">CRITIC'S CORNER</h1></div>
+			<p>
+			Come join avid film fans at Desirable Discourse to discuss several new movies including the hilarious blockbuster comedy Mime Cat and the action-packed nail-biter Weather Control. You've seen them, but what did you think? Did you find the d&eacute;nouement in Weather Control a bit damp? Or maybe the kooky mix-up in Mime Cat left you speechless. Whatever your reaction, drop in at Desirable Discourse and dissect the films scene by scene with movie watchers who are just as exacting in their film fare as you are.
+<br><br><i>Please note, you must be a member of Desirable Discourse or the accompanying guest of a member to attend.</i>
+</p>
+			
+			
+			
+			
+		  </td>
+		    <td colspan="2" style="padding: 7px;color: black;">
+			<div style="text-align:center"><h1 style="text-transform:uppercase;">QUALITY MOVIE MEMORABILIA</h1></div>
+			<p>
+			Show off your fantastic taste in films with authentic memorabilia from a variety of cinematic genres. Whether you're in search of an alien blockbuster movie poster, a horror movie standee, or the timeless hilarity of a Chicken Checkers sculpture, we've got just the right item to let your friends know you're serious about your movie hobby.
+			</p>
+			<p align="center">
+			
+			</p>
+			</td>
+		  </tr>
+		 
+		  <tr>
+		    <td colspan="2" style="padding: 7px;border-top: 1px solid black;color: black;">
+			<div style="text-align:center"><h1 style="text-transform:uppercase;">LITERARY LOUNGE</h1></div>
+			
+			<p>
+			<div style="float: right;">
+			<a target="_blank" href="/images/about/ep7/film1_big.jpg"><img src="/images/about/ep7/film1_sm.jpg" alt="" border="0" /></a>
+			</div>
+			Book worms will love the quiet and comfortable reading areas at Desirable Discourse. With a huge collection of books to browse, from eerie Science Fiction to cheery children's stories, you're sure to find something to suit your literary taste, whatever it is!
+</p><p>
+
+<b>It's in the Stacks!</b><br>
+We pride ourselves on having the most complete collection of books in all of Desiderata Valley. As such we are always looking to acquire the latest works by our local authors. If you've written a custom novel, we've got it!
+</p>
+			</td>
+		  </tr>
+		   <tr>
+		    <td colspan="2" style="padding: 7px;border-top: 1px solid black;color: black;">
+			<div style="float:left;"><a target="_blank" href="/images/about/ep7/film2_big.jpg"><img src="/images/about/ep7/film2_sm.jpg" style="margin-right: 10px; margin-bottom: 10px; margin-left: 5px;margin-top: 5px;" alt="" border="0" /></a></div>
+			
+			<div style="text-align:center"><h1 style="text-transform:uppercase;">HAVE THE LAST LAUGH
+WITH A CAREER IN ENTERTAINMENT
+</h1></div>
+			
+			<p>
+			Do you get your kicks from making other Sims laugh? Do you love being the center of attention? Are you always the life of the party? If you answered yes to any of the above questions, a career in Entertainment might be just your ticket! Start out as a Stand up Comedian and clowning at birthday parties, crooning as a Lounge Singer, keeping the show on track as the Master of Ceremonies, and so much more! Who knows, if you're good enough you might even get your own star. And let's face it, you just can't find work attire that is as eye-catching and fabulous!</p>
+			</td>
+		  </tr>
+		</table>
+		
+		</div>
+		</td>
+	</tr> 
+<tr>
+	<td align="center" background="/images/about/ep7/pod_big_bg.gif">&nbsp;</td>
+</tr>
+<tr>
+	<td><img src="/images/about/ep7/pod_big_bottom.gif" width="685" height="6"></td>
+</tr>
+</table>
+											</td>
+										</tr>
+										<tr>
+											<td><img src="http://thesims2.ea.com/images/content_bottom.jpg" width="748" height="21" hspace="0" vspace="0" border="0"></td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+						</table>
+										</td>
+				</tr>
+			</table>
+			
+			
+			<!--[if lt IE 7]>
+			<script defer type="text/javascript" src="/jscript/pngfix.js"></script>
+			<![endif]-->
+			<!-- Begin copyright and privacy information -->
+			<table width="983" border="0" cellspacing="0" cellpadding="0">
+				<tr>
+					<td align="center">
+					<a href="http://simcitysocieties.ea.com/index.php?sourceid=TS2Footer" target="_new"><img src="/images/footers/footerlogo_scs.png" width="115" height="42" border="0"></a>
+					<a href="http://www.mysims.com/?sourceid=TS2Footer" target="_new"><img src="/images/footers/footerlogo_mysims.png" width="115" height="51" hspace="10" vspace="0" border="0" ></a>
+					<a href="http://www.simanimals.com/?sourceid=TS2Footer" target="_new"><img src="/images/footers/footerlogo_animals.png" hspace="10" vspace="0" border="0" ></a>
+					
+
+					<a href="http://www.thesims3.com" target="_new"><img src="/images/footers/footerlogo_thesims3.png" hspace="10" vspace="0" border="0" alt="The Sims&trade; 3"></a>
+					<a href="http://www.ea.com" target="_new"><img src="http://thesims2.ea.com/images/footers/ea_green.gif" width="60" height="60" hspace="10" vspace="0" border="0" alt="EA&trade;"></a>
+					<a href="http://www.esrb.org" target="_new"><img src="http://thesims2.ea.com/images/footers/esrb.gif" hspace="10" vspace="0" border="0"></a>
+					<a href="/games/ts3_memory/ts3_memory.php" target="_new"><img src="/images/footers/footer_spacer.png" hspace="10" vspace="0" border="0"></a>
+                    </td>
+				</tr>
+				<tr>
+					<td align="center" class="LegalFooter"><br>
+					<a href="http://www.macromedia.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash" target="_new">This site requires Flash 7</a><br>
+						<a href="http://www.ea.com/global/legal/legalnotice.jsp" class="Footer" target="_new">&copy;2012 Electronic Arts Inc. All rights reserved.</a><br>
+						<a href="http://www.ea.com/global/legal/legalnotice.jsp" class="Footer" target="_blank">Legal Notices</a> | <a href="http://www.ea.com/global/legal/tos.jsp" class="Footer" target="_blank" >Terms of Service</a> | <a href="http://www.ea.com/global/legal/privacy.jsp" class="Footer" target="_blank">Privacy Policy</a> | <a href="http://www.ea.com/global/popups/piracy.jsp" class="Footer" target="_new">Piracy</a> | <a href="/help/sitemap.php" class="Footer">Sitemap</a>
+					</td>
+				</tr>
+			</table>
+					</body>
+		</html>
+		

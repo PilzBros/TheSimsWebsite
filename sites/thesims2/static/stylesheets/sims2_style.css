@@ -1,0 +1,425 @@
+/* generic sims2 stylesheet: all static layouts, positioning and styling */
+* {
+	font-size: 11px;
+	}
+	
+/* paragraph & bold */
+p {
+	margin: 8px 4px;
+	padding: 0 4px;
+	text-align: left;
+	width: 95%;
+	}
+
+br.break {
+	line-height: 150%;
+	clear: left;
+	display: block;
+	}
+
+strong, b {
+	font-weight: bold;
+	}
+
+img {
+	border: 0;
+	}
+
+.dots {
+	font-family: verdana,helvetica,arial,sans-serif;
+	font-weight: bold;
+	font-size: 11px;
+	}
+
+.exchangeThumbnail {
+	height: 100px;
+	width: 100px;
+	border: 1px solid #000;
+	margin: 2px;
+}
+
+.error {
+	display: block;
+	text-align: center;
+	font-weight: bold;
+	color: #eee;
+}
+
+.nobr {
+	white-space: nowrap;
+	}
+
+.simpage-error {
+	display: block;
+	text-align: center;
+	color: #006;
+	line-height: 150%;
+	font-size: 15px;
+	}
+	
+.nowrap {
+	white-space: nowrap;
+	font-size: 10px;
+	font-weight: bold;
+	margin-top: 0;
+	margin-bottom: 0;
+	/* must be combined with nobr in html for ie5win */
+	}
+
+.podlink {
+	text-decoration: none;
+	vertical-align: middle;
+	border: 0;
+	}
+
+.productImages {
+	margin: 2px;
+	}
+	
+/* spacer and layout class */
+.clear {
+	clear: both;
+	line-height: 0;
+	height: 0;
+	}
+
+.float-div {
+	float: left;
+	}
+	
+.spacer {
+	margin-left: 44px;
+	}
+
+.divider {
+	background: url(/images/mysimpage/main_divider.gif) no-repeat;
+	}
+
+.MedBlue {
+	font-size: 12px;
+	font-weight: bold;	
+	color: #021573;
+	}
+
+.pod-action {
+	font-weight: bold;
+	text-align: left;
+	font-size: 11px;
+	display: block;
+	}
+
+.show-hide {
+	font-weight: bold;
+	font-size: 14px;
+	margin: 0 0 0 4px;
+	padding: 0;
+	}
+	
+.SmallBoldWhite {
+	font-size: 10px;	
+	color: #F0EC9F;
+	font-weight: bold;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	padding: 2px;
+	}
+
+.SmallWhite {
+	font-size: 10px;	
+	color: #F0EC9F;
+	font-weight: normal;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	padding: 2px;
+	}
+
+.roundbody p, .pod-public p, .pod-private p {
+	line-height: 200%;
+	}
+
+/* formatting the form for account info pod */
+#changetheme {
+	margin: 0;
+	}
+
+#changetheme select {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	}
+
+input.submit-button {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	padding: 0 4px;
+	border-color: #003;
+	border-width: 2px;
+	border-style: solid;
+	}
+	
+/* sims 2 header style */
+#sims2-head {
+	margin-top: -2px;
+	margin-left: 44px;
+	margin-bottom: -8px;
+	padding-bottom: 0;
+	width: 931px;
+	height: 187px;
+	background: url(/images/mysimpage/main_header.gif) no-repeat;
+	}
+
+#sims2-head-territory {
+	margin: 0;
+	line-height: 0;
+	}
+
+#sims2-head-content {
+	margin: 0;
+	}
+
+#header-box {
+	position: absolute;
+	left: 185px;
+	top: 138px;
+	}
+
+#avatar {
+	float: left;
+	}
+
+#screen-name {
+	float: left;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #006;
+	padding-left: 2px;
+	padding-top: 8px;
+	}
+
+#login-box {
+	text-align: right;
+	position: absolute;
+	left: 610px;
+	width: 200px;
+	}
+
+#bread-crumb {
+	position: absolute;
+	left: 87px;
+	top: 276px;
+	float: left;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	}
+
+#bread-crumb a {
+	color: #F0EC9F;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	}
+
+/* sims 2 puck position */
+#puck {
+	position: absolute;
+	left: 20px;
+	top: 41px;
+	height: 149px;
+	width: 149px;
+	border: 0;
+	float: left;
+	z-index: 2;
+	}
+
+#flash-nav {
+	margin-top: 22px;
+	margin-bottom: 0;
+	margin-left: 130px;
+	}
+
+#home-links {
+	font-size: 12px;
+	font-weight: bold;
+}
+
+#rating {
+	border: 1px solid #21286B;
+	padding: 0 10px;
+	position: absolute;
+	background: #949ACE;
+	left: 265px;
+	top: 60px;
+	}
+
+/* sims 2 body style */
+#sims2-body {
+	margin-left: 44px;
+	margin-top: 0;
+	padding: 0 12px;
+	width: 931px;
+	background: url(/images/mysimpage/main_bg.gif) repeat-y;
+	}
+
+/* sims 2 body territory style */
+#sims2-body-territory {
+	margin: 0;
+	}
+
+/* sims 2 footer style */
+#sims2-foot {
+	margin-top: 0;
+	margin-left: 44px;
+	width: 931px;
+	background: url(/images/mysimpage/main_footer_bg.gif) repeat-y;
+	vertical-align: middle;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	}
+
+#sims2-foot-territory {
+	margin: 0;
+	line-height: 0;
+	}
+	
+#sims2-foot #sims2-foot-actions {
+	display: block;
+	float: left;
+	padding-top: 5px;
+	padding-left: 45px;
+	}
+
+#sims2-foot #sims2-foot-actions a,  #sims2-stats-territory a {
+	font-size: 10px;
+	font-weight: bold;
+	color: #F0EC9F;
+	}
+
+#sims2-foot img {
+	vertical-align: middle;
+	}
+
+#sims2-foot #sims2-foot-stats {
+	display: block;
+	float: left;
+	position: relative;
+	top: 10px;
+	left: 300px;
+	}
+
+#sims2-stats-territory {
+	width: 750px;
+	vertical-align: middle;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	}
+
+#sims2-stats-territory img {
+	vertical-align: middle;
+	}
+	
+.MedGreen {
+	color: #184E68;
+	font-weight: bold;
+	}
+
+.SmallBlueBold {
+	font-size: 10px;
+	font-weight: bold;
+	color: #021573;
+	}
+	
+/* privacy footer style */
+#privacy {
+	margin-left: 44px;
+	margin-bottom: 10px;
+	width: 931px;
+	clear: both;
+	text-align: center;
+	}
+	
+#privacy a img {
+	margin: 30px 10px;
+	}
+	
+#privacy span, #privacy span a {
+	color: #369;
+	font-size: 10px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	}
+
+#admin-controls {
+	background: #9EA6E2;
+	padding: 8px;
+	border: 4px solid #747FC4;
+	margin: 8px;
+	font-size: 12px;
+	}
+
+#admin-controls .red {
+	font-weight: bold;
+	color: #bf0606;
+	}
+
+a.admControls {
+	color: #009;
+	font-size: 12px;
+	}
+	
+#content1, #content2, #content1-locked, #content2-locked, #left, #right {
+	position: relative;
+	background: #747FC4;
+	}
+	
+#content1, #content2 {
+	min-height: 400px;
+	}
+
+/* nickname styling */
+#nick-name-form {
+	padding: 0;
+	width: 600px;
+	margin: 0 1em;
+	}
+
+#nick-name-form h1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	color: #eee;
+	background: #545994;
+	}
+		
+#nick-name-form p {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	color: #000066;
+	margin: 0;
+	padding: 1em;
+	}
+
+#postnav-div {
+	text-align: center;
+	background: #9299CD;
+	}
+
+ul.postnav {
+	list-style-type: none;
+	}
+	
+ul.postnav li {
+	list-style-type: none;
+	margin: 1em;
+	float: left;
+	}
+	
+ul.postnav li a {
+	display: block;
+	padding: .5em;
+	width: 15em;
+	background: #9EA6E2;
+	color: #000066;
+    text-decoration: none;
+    text-align:center;
+    font-weight: bold;
+    border: 2px outset;
+    }
+    
+ul.postnav li a:hover {
+	text-decoration: none;
+	background: #003062;
+	color:#FFF;
+	font-weight: bold;
+	 border: 2px inset;
+	}

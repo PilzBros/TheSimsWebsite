@@ -1,0 +1,1863 @@
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="keywords" content="Page Keywords" />
+	<meta name="description" content="The freedom of The Sims will inspire you with endless creative possibilities and amuse you with unexpected moments of surprise and mischief!  Play With Life!" />
+	
+	
+	
+		<meta property="og:title" content="The Sims Game Portal – On PC, MAC, PS3, Xbox, 3DS and Wii"/>
+    	<meta property="og:description" content="The freedom of The Sims will inspire you with endless creative possibilities and amuse you with unexpected moments of surprise and mischief!  Play With Life!"/>
+    	<meta property="og:image" content="http://thesims2.ea.com/en_US/home"/>
+	
+	
+	
+   
+    
+       
+    
+    
+    
+        <title>The Sims Game Portal – On PC, MAC, PS3, Xbox, 3DS and Wii</title>
+    
+	  
+	
+	
+	<link href="thesims2.ea.com/en_US/home" rel="canonical" />
+	
+
+	<link href="/resources/_ui/img/icon/favicon.ico" rel="shortcut icon" />
+	<style type="text/css">
+	/* League Gothic Custom font */
+	@font-face {
+		font-family: 'LeagueGothicRegular';
+		src: url('/resources/_ui/css/fonts/League_Gothic-webfont.eot');
+		src: url('/resources/_ui/css/fonts/League_Gothic-webfont.eot?#iefix') format('embedded-opentype'),
+			 url('/resources/_ui/css/fonts/League_Gothic-webfont.woff') format('woff'),
+			 url('/resources/_ui/css/fonts/League_Gothic-webfont.ttf') format('truetype'),
+			 url('/resources/_ui/css/fonts/League_Gothic-webfont.svg#LeagueGothicRegular') format('svg');
+		font-weight: normal;
+		font-style: normal;
+	}
+	</style>
+	<link href="/resources/_ui/css/main.css" rel="stylesheet" type="text/css" media="all" />
+	<link href="/resources/_ui/css/dev-3.css" rel="stylesheet" type="text/css" media="all" />
+	<link href="/resources/_ui/css/multi-level-dropdown.css" rel="stylesheet" type="text/css" media="all" />	
+ 	<!--[if lte IE 8]><link href="/resources/_ui/css/ie8.css" rel="stylesheet" type="text/css" media="all" /><![endif]-->
+	<!--[if lte IE 7]><link href="/resources/_ui/css/ie7.css" rel="stylesheet" type="text/css" media="all" /><![endif]-->
+	
+	<script src="/resources/_ui/js/lib/jquery-1.6.2.min.js"></script>
+	<script src="/resources/_ui/js/lib/swfobject-2.2.js"></script>
+	<script src="/resources/_ui/js/lib/easing-1.3.js"></script>
+	<script src="/resources/_ui/js/lib/cufon-yui.js"></script>
+	<script src="/resources/_ui/js/main.js"></script>
+	<script src="/resources/_ui/js/multi-level-dropdown.js"></script>
+	
+	 
+		
+		
+			<script src="/resources/_ui/js/lib/league-gothic.cufonfonts.js"></script>
+			<script>var charLength = 25;</script>
+		
+	
+	
+	<!-- Start Visual Website Optimizer Asynchronous Code -->
+<script type='text/javascript'>
+var _vwo_code=(function(){
+var account_id=23399,
+settings_tolerance=2000,
+library_tolerance=1500,
+use_existing_jquery=false,
+// DO NOT EDIT BELOW THIS LINE
+f=false,d=document;return{use_existing_jquery:function(){return use_existing_jquery;},library_tolerance:function(){return library_tolerance;},finish:function(){if(!f){f=true;var a=d.getElementById('_vis_opt_path_hides');if(a)a.parentNode.removeChild(a);}},finished:function(){return f;},load:function(a){var b=d.createElement('script');b.src=a;b.type='text/javascript';b.innerText;b.onerror=function(){_vwo_code.finish();};d.getElementsByTagName('head')[0].appendChild(b);},init:function(){settings_timer=setTimeout('_vwo_code.finish()',settings_tolerance);this.load('//dev.visualwebsiteoptimizer.com/j.php?a='+account_id+'&u='+encodeURIComponent(d.URL)+'&r='+Math.random());var a=d.createElement('style'),b='body{opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important;}',h=d.getElementsByTagName('head')[0];a.setAttribute('id','_vis_opt_path_hides');a.setAttribute('type','text/css');if(a.styleSheet)a.styleSheet.cssText=b;else a.appendChild(d.createTextNode(b));h.appendChild(a);return settings_timer;}};}());_vwo_settings_timer=_vwo_code.init();
+</script>
+<!-- End Visual Website Optimizer Asynchronous Code -->
+
+		
+	<script type="text/javascript"> 
+var _gaq = _gaq || [];
+_gaq.push(['_setAccount', 'UA-26303433-1']);
+_gaq.push(['_setDomainName', 'thesims.com']);
+_gaq.push(['_setAllowLinker', true]);
+_gaq.push(['_trackPageview']);
+_gaq.push(['_setAccount', 'UA-25603968-2']);
+_gaq.push(['_setDomainName', 'thesims.com']);
+_gaq.push(['_setAllowLinker', true]);
+_gaq.push(['_trackPageview']);
+ 
+(function() {
+var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+})(); 
+</script> 
+	
+	
+
+	
+
+		
+			
+			<script type="text/javascript">
+				
+			</script>
+		
+	
+	
+	
+
+		
+	
+		<script type="text/javascript">
+			adroll_adv_id = "MVRI64COKZDFBOHQHXZNOL";
+			adroll_pix_id = "B67IKVM7D5HZ7FJQZFGYCB";
+			(function () {
+			var oldonload = window.onload;
+			window.onload = function(){
+			   __adroll_loaded=true;
+			   var scr = document.createElement("script");
+			   var host = (("https:" == document.location.protocol) ? "https://s.adroll.com" : "http://a.adroll.com");
+			   scr.setAttribute('async', 'true');
+			   scr.type = "text/javascript";
+			   scr.src = host + "/j/roundtrip.js";
+			   ((document.getElementsByTagName('head') || [null])[0] ||
+			    document.getElementsByTagName('script')[0].parentNode).appendChild(scr);
+			   if(oldonload){oldonload()}};
+			}());
+		</script>
+		
+			
+	
+<script type="text/javascript">
+var utag_data = {   userid: "",// Nucleus User ID (e.g. 2312930048)
+  intcmp: "",// Internal Campaign (e.g. originfree_banner_jun-25)
+  mvt_experiment: "", // MVT experiment name - leave blank for no experiment (e.g. nfsw_topup_1)
+  mvt_variation: "",// MVT experiment name - leave blank for no experiment (e.g. discount20)
+
+  locale: "",// Current locale the website is being displayed in (e.g. pt_BR)
+
+  country: ""// Country as determined by GeoIP (e.g. DE)
+
+}
+
+</script>
+
+<script type="text/javascript">
+    (function(a,b,c,d){     a='//tealium.hs.llnwd.net/o43/utag/ea/sims/prod/utag.js';
+    b=document;c='script';d=b.createElement(c);d.src=a;d.type='text/java'+c;d.async=true;     a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a);     })(); </script>
+</head>
+<body id="home" class="no-js en_US">
+	
+<h1 class="offscreen">The Sims Game Portal – On PC, MAC, PS3, Xbox, 3DS and Wii</h1>
+<div id="wrapper">	
+	<div id="header">
+        <h1 id="logo"><a href="/home"><img src="/images/en_US/pagetrim/sims-logo.png" alt="The Sims"/></a></h1>
+        <h2 id="tagline"><span><img src="/images/en_US/pagetrim/tagline.png" alt="Play With Life" /></span></h2>
+		<h4 class="offscreen">Site-wide Navigation</h4>
+		<div id="multidropdownmenu-container">
+            <ul id="multidropdownmenu">
+				
+            	<!-- ON class will need to be added to anchor when on that page, copy is going to need language labels -->
+					
+					<li class="top">
+					
+						 
+						 	
+						 	
+						 																							
+								
+									
+								
+						 		<a class="top_link texteffect" href="/what-is-the-sims">WHAT IS THE SIMS?</a>
+						 	
+						 						
+						 		 
+						<ul class="sub slist1">
+							
+						</ul>
+						
+					</li>		
+				
+            	<!-- ON class will need to be added to anchor when on that page, copy is going to need language labels -->
+					
+					<li class="top">
+					
+						 
+						 	
+						 		<a class="top_link texteffect" href="javascript:void(0);">Games</a>
+						 	
+						 	
+						 						
+						 		 
+						<ul class="sub slist2">
+							
+								<li>
+									
+										
+											<a class="fly" href="javascript:void(0);">The Sims 3</a>
+											
+											
+									
+									
+										<ul class="firstlevel_0">
+											<li><b>The Sims 3</b></li>
+											
+												<li>
+													
+														
+														
+																																				
+															
+																
+															
+															<a class="fly" href="/the-sims-3">The Sims 3</a>
+														
+																
+																										
+												</li>
+											
+												<li>
+													
+														
+															<a class="fly" href="javascript:void(0);">
+																Expansion Packs
+															</a>
+														
+														
+																
+													
+														<ul class="secondlevel_1">
+												          <li><b>Expansion Packs</b></li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																				
+																			
+																			
+																			<a href="/the-sims-3-university-life">The Sims™ 3 University Life
+	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																				
+																			
+																			
+																			<a href="/the-sims-3-seasons">The Sims™ 3 Seasons	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																				
+																			
+																			
+																			<a href="/the-sims-3-supernatural">The Sims™ 3 Supernatural	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																				
+																			
+																			
+																			<a href="/the-sims-3-showtime-katy-perry-collectors-edition">Showtime 	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																				
+																			
+																			
+																			<a href="/the-sims-3-Pets">Pets	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																				
+																			
+																			
+																			<a href="/v1/The-Sims-3-generations">Generations	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																				
+																			
+																			
+																			<a href="/v1/the-sims-3-late-night">Late Night	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																				
+																			
+																			
+																			<a href="/v1/the-sims-3-ambitions">Ambitions	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																				
+																			
+																			
+																			<a href="/v1/The-Sims-3-world-adventures-pcmac">World Adventures	</a>
+																		
+																		
+																</li>
+															
+														</ul>
+																										
+												</li>
+											
+												<li>
+													
+														
+															<a class="fly" href="javascript:void(0);">
+																Stuff Packs
+															</a>
+														
+														
+																
+													
+														<ul class="secondlevel_2">
+												          <li><b>Stuff Packs</b></li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																				
+																			
+																			
+																			<a href="/the-sims-3-70s-80s-90s-stuff">The Sims™ 3 70's, 80's & 90's	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																				
+																			
+																			
+																			<a href="/the-sims-3-diesel-stuff">Diesel
+	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																				
+																			
+																			
+																			<a href="/v1/The-Sims-3-katy-perrys-sweet-treats">Katy Perry's Sweet Treats
+	</a>
+																		
+																		
+																</li>
+															
+														</ul>
+																										
+												</li>
+											
+												<li>
+													
+														
+															<a class="fly" href="javascript:void(0);">
+																Worlds
+															</a>
+														
+														
+																
+													
+														<ul class="secondlevel_3">
+												          <li><b>Worlds</b></li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																			
+																			<a href="http://store.thesims3.com/sunlittides.html?categoryId=12642">Sunlit Tides	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																			
+																			<a href="http://store.thesims3.com/luckypalms.html?categoryId=12642">Lucky Palms	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																			
+																			<a href="http://store.thesims3.com/lunarlakes.html?categoryId=12642">Lunar Lakes	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																			
+																			<a href="http://store.thesims3.com/hiddenSprings.html?categoryId=12642">Hidden Springs	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																			
+																			<a href="http://store.thesims3.com/barnacleBay.html?categoryId=12642">Barnacle Bay	</a>
+																		
+																		
+																</li>
+															
+																<li>
+																	
+																		
+																		
+																																								
+																			
+																			
+																			<a href="http://store.thesims3.com/riverview.html?categoryId=12642">Riverview	</a>
+																		
+																		
+																</li>
+															
+														</ul>
+																										
+												</li>
+											
+										</ul>
+									
+								</li>
+							
+								<li>
+									
+										
+											
+												
+												
+																																	
+												
+													
+												
+													<a class="fly" target="_self" onclick="" href="/v1/the-sims-social">The Sims Social</a>
+											
+									
+									
+								</li>
+							
+								<li>
+									
+										
+											
+												
+												
+																																	
+												
+													
+												
+													<a class="fly" target="_self" onclick="" href="/v1/the-sims-mobile">The Sims Mobile</a>
+											
+									
+									
+								</li>
+							
+						</ul>
+						
+					</li>		
+				
+            	<!-- ON class will need to be added to anchor when on that page, copy is going to need language labels -->
+					
+					<li class="top">
+					
+						 
+						 	
+						 		<a class="top_link texteffect" href="javascript:void(0);">Community</a>
+						 	
+						 	
+						 						
+						 		 
+						<ul class="sub slist3">
+							
+								<li>
+									
+										
+											
+												
+												
+																																	
+												
+													
+												
+													<a class="fly" target="_self" onclick="" href="/news">The Sims News</a>
+											
+									
+									
+								</li>
+							
+								<li>
+									
+										
+											
+												
+												
+													
+												
+																																	
+												
+													<a class="fly" target="_blank" onclick="" href="http://www.youtube.com/user/thesims?feature=results_main">YouTube</a>
+											
+									
+									
+								</li>
+							
+								<li>
+									
+										
+											
+												
+												
+													
+												
+																																	
+												
+													<a class="fly" target="_blank" onclick="" href="http://www.facebook.com/TheSims3">Facebook</a>
+											
+									
+									
+								</li>
+							
+						</ul>
+						
+					</li>		
+				
+            	<!-- ON class will need to be added to anchor when on that page, copy is going to need language labels -->
+					
+					<li class="top">
+					
+						 
+						 	
+						 		<a class="top_link texteffect" href="javascript:void(0);">Hints & Tips</a>
+						 	
+						 	
+						 						
+						 		 
+						<ul class="sub slist4">
+							
+								<li>
+									
+										
+											
+												
+												
+																																	
+												
+													
+												
+													<a class="fly" target="_self" onclick="" href="/hints-tips/theSims3PCMAC">The Sims 3</a>
+											
+									
+									
+								</li>
+							
+								<li>
+									
+										
+											
+												
+												
+																																	
+												
+													
+												
+													<a class="fly" target="_self" onclick="" href="/hints-tips/theSims3PetsXbox360">The Sims 3 Pets</a>
+											
+									
+									
+								</li>
+							
+								<li>
+									
+										
+											
+												
+												
+																																	
+												
+													
+												
+													<a class="fly" target="_self" onclick="" href="/hints-tips/theSimsMedieval">The Sims Medieval</a>
+											
+									
+									
+								</li>
+							
+						</ul>
+						
+					</li>		
+				
+            	<!-- ON class will need to be added to anchor when on that page, copy is going to need language labels -->
+					
+					<li class="top">
+					
+						 
+						 	
+						 		<a class="top_link texteffect" href="javascript:void(0);">Shop</a>
+						 	
+						 	
+						 						
+						 															
+								
+								 
+						<ul class="sub slist5">
+							
+								<li>
+									
+										
+											
+												
+												
+													
+												
+																																	
+												
+													<a class="fly" target="_blank" onclick="_gaq.push(['_link', this.href]); return false;" href="http://store.origin.com/store/ea/en_US/custom/pbPage.FP_Sims3_en_NA#all">Shop</a>
+											
+									
+									
+								</li>
+							
+								<li>
+									
+										
+											
+												
+												
+																																	
+												
+													<a class="fly" target="_self" onclick="_gaq.push(['_link', this.href]); return false;" href="http://store.thesims3.com">The Sims 3 Store</a>
+											
+									
+									
+								</li>
+							
+						</ul>
+						
+					</li>		
+				 
+				<li class="top">&nbsp;</li> 
+ 			</ul> 
+		</div>
+		 <ul class="nav-utility">
+            <li><a class="flag" id="en_US" href="/language?page=home">Language Selector</a></li>
+            <!-- <li id="shop"><a href="http://store.origin.com/store/ea/search/?keywords=sims" target="_blank">Shop</a></li> -->
+		</ul>
+	</div>
+
+	
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+
+
+<div id="fb-root"></div>
+<script>
+	(function(d, s, id) {
+	  var js, fjs = d.getElementsByTagName(s)[0];
+	  if (d.getElementById(id)) {return;}
+	  js = d.createElement(s); js.id = id;
+	  js.src = "//connect.facebook.net/en_US/all.js#xfbml=1";
+	  fjs.parentNode.insertBefore(js, fjs);
+	}(document, 'script', 'facebook-jssdk'));
+</script>
+<!--
+Start of DoubleClick Floodlight Tag: Please do not remove
+Activity name of this tag: EA_FY12_TheSims_NewHomepage
+URL of the webpage where the tag is expected to be placed: http://thesims.com/en_gb/home
+This tag must be placed between the <body> and </body> tags, as close as possible to the opening tag.
+Creation Date: 12/12/2011
+-->
+<script type="text/javascript">
+	var axel = Math.random() + "";
+	var a = axel * 10000000000000;
+	document.write('<iframe src="http://fls.doubleclick.net/activityi;src=3440921;type=thesi500;cat=ea_fy523;ord=1;num=' + a + '?" width="1" height="1" frameborder="0" style="display:none"></iframe>');
+</script>
+<noscript>
+	<iframe src="http://fls.doubleclick.net/activityi;src=3440921;type=thesi500;cat=ea_fy523;ord=1;num=1?" width="1" height="1" frameborder="0" style="display:none"></iframe>
+</noscript>
+
+
+	
+	
+		<!--
+		Start of DoubleClick Floodlight Tag: Please do not remove
+		Activity name of this tag: Sims Home Page
+		URL of the webpage where the tag is expected to be placed: http://thesims.com/en_us/home
+		This tag must be placed between the <body> and </body> tags, as close as possible to the opening tag.
+		Creation Date: 09/07/2012
+		-->
+	<script type="text/javascript">
+		var axel = Math.random() +'';
+		var a = axel * 10000000000000;
+		document.write('<iframe src="https://fls.doubleclick.net/activityi;src=3807028;type=simsr269;cat=simsh844;u1=;ord=1;num=' + a + '?" width="1" height="1" frameborder="0" style="display:none"></iframe>');
+	</script>
+	<noscript>
+		<iframe src="https://fls.doubleclick.net/activityi;src=3807028;type=simsr269;cat=simsh844;u1=;ord=1;num=1?" width="1" height="1" frameborder="0" style="display:none"></iframe>
+	</noscript>
+	<!-- End of DoubleClick Floodlight Tag: Please do not remove -->
+	
+	
+
+	
+
+	
+	
+		
+	
+
+
+<script>
+	$(function(){
+		
+		// instantiate carousel
+		
+		homeCarousel = new SIMS.contentSwitcher($('ul#feature-switcher > li'), {
+			elWrapper: $('div#hero'),
+			panelTitleSelector: 'h2',
+			contentSelector: '.content',
+			maxItems: 9,
+			autoCycle: true,
+			pagination: true,
+			showNextText: 'Next: ',  
+			itemCountSeparator: ' of ',
+			callback: function(){
+				$('ul.nav-panels-pagi li').addClass('tooltip-trigger');
+
+				$('ul#feature-switcher > li').each(function(i){
+					var dataImg = $(this).attr('data-img-src');
+
+					$('ul.nav-panels-pagi li').eq(i).append($('<div data-img-src="' + dataImg + '"></div>').addClass('tooltip-target'));
+				});
+
+				// set fade speed to 0 for IE8 and below
+				var fadeSpeedNum = (SIMS.Config.isIE && !SIMS.Config.isIE9) ? 0 : 200;
+				
+				var homeHeroTooltip = new SIMS.tooltip($('ul.nav-panels-pagi .tooltip-trigger'), $('ul.nav-panels-pagi .tooltip-target'), {detectEdges: false, animateIn: tooltipShow, buildContent: buildTooltipContent, fadeSpeed: fadeSpeedNum});
+				
+				if(fadeSpeedNum) fadeSpeedNum = 300;
+				
+				function tooltipShow(target){
+					target.css('bottom','30px');
+					target.animate({
+						bottom: '20px',
+						opacity: 'toggle'
+					}, fadeSpeedNum, 'easeOutCubic');
+				}
+
+				function buildTooltipContent(){
+					var featurePanelHeaders = $('ul#feature-switcher h2'),
+						tooltips = $('ul.nav-panels-pagi .tooltip-target'),
+						tooltipImage = '';
+
+					for(var i = 0, len = tooltips.length; i < len; i++){
+						tooltipImage = '<img src="' + $(tooltips[i]).attr('data-img-src') + '" class="nav-panel-tooltip-img" alt="" width="230" height="132" />';
+						$(tooltips[i]).append(tooltipImage, featurePanelHeaders.clone()[i]);
+					}
+				}
+			}
+		});
+
+		$('div#hero ul.nav-panels-pagi li div.tooltip-target h2').each(function(){  
+			// Remove br and strong tags
+			var htmlStr = $(this).html();
+			htmlStr = htmlStr.replace(/<br[ \/]*>/gi, ' ');
+			htmlStr = htmlStr.replace(/<strong>/gi, '');
+			htmlStr = htmlStr.replace(/<\/strong>/gi, '');
+			$(this).text(htmlStr);
+			
+			//Truncates Tooltip Title
+			var length = $(this).text().length;  
+		    if (length > charLength) {
+				$this = $(this);
+				$this.text( $this.text().slice(0,charLength) ).append("...");
+			};
+		});
+
+		//	Modal Embed
+		var heroModal = new SIMS.modalWindow($('a.modal-hero-video'), {
+			onModelOpen: function(source, target, link){
+				// [Omniture] track video clicks
+				 var s_account=omniCheckHost("eaeacom,eaeacomna,eacasualbrandna,eaproductthesimsportalglobal,eaproductthesimsportalna"); var s_imageDisableFlag=0; // 
+
+
+
+s_ea.pageName="NA:US:PLAY:SIMS:PORTAL:SIMS:SIMSPORTAL:NONE:COMM_YOUTUBEVIDEO";
+s_ea.server="";
+s_ea.channel="";
+s_ea.pageType="";
+s_ea.hier1='D=pageName';
+s_ea.prop1=s_ea.setUserState('No ID');
+s_ea.prop2="NONE";
+s_ea.prop3="PLAY"
+s_ea.prop4="SIMS";
+s_ea.prop5="SIMSPORTAL";
+s_ea.prop6="";
+s_ea.prop7="SIMS";
+s_ea.prop9="PORTAL";
+s_ea.prop10="[Title of YouTube Video]";
+s_ea.prop11="NA";
+s_ea.prop12="en_US";
+s_ea.prop15="Community";
+s_ea.prop17="US";
+s_ea.prop18='D=c17+":"+c5';
+s_ea.prop35="";
+
+/* E-commerce Variables */
+s_ea.eVar1='D=c1';
+s_ea.eVar3='D=c5';
+s_ea.eVar17='D=c17';
+s_ea.eVar18='D=c11';
+s_ea.eVar21='D=c5';
+s_ea.eVar29=s_ea.setInitValOnce('US:SIMSPORTAL:NONE');
+s_ea.eVar30='D=c17+":"+c5+":"+c2';
+s_ea.eVar34='D=c3';
+
+
+
+				var videoId = $(link).attr("data-video-id");
+				
+				s_ea.prop10 = videoId;
+				s_ea.t();
+				
+				// Video Player Embed
+				var modalVideo = new SIMS.embedVideo($(link), target, {
+					flashPath: '/resources/_ui/swf/SimsVideoPlayer.swf',
+					flashHeight: 338,
+					flashWidth: 600,
+					callback: function(){
+						Cufon.refresh();
+					}
+				});
+				heroModal.positionModal();
+			}
+		}); 
+		// Remove noscript content
+    	$("ul#feature-switcher > li noscript").remove();
+	});
+
+</script>
+
+    <div id="hero">
+        <ul class="content-switcher" id="feature-switcher">
+	 		
+				
+					
+			        	<li data-img-src='/images/en_US/home/Homepagebanners/sims_contest_banner/Teaser_University_Contest.png'>
+			        		<div class="content">
+			        			
+			        			
+				        		<h2 class="h1">INSPIRING CREATIVITY CONTESTS <strong></strong></h2>
+				        		
+				        		<p>Submit your Sims-inspired creations for a chance to win great prizes!</p>
+				        		
+						         					        
+					        		<ul class="link-list clearfix">
+					        			<li><a class="cta iGaTrack cta-green" data-video-id="/inspiringcreativity" href="http://thesims2.ea.com/inspiringcreativity"  gaTitle="INSPIRING CREATIVITY CONTESTS" gaAction="Hero- Home">Enter Now!<span>&nbsp;</span></a></li>
+					        			<li class="tweet">
+										    <script src="//platform.twitter.com/widgets.js" type="text/javascript"></script>
+										    
+					        				<a onclick="" href="http://twitter.com/share" class="twitter-share-button" 
+					        					data-url="http://thesims2.ea.com/inspiringcreativity" 
+					        					data-counturl="http://thesims2.ea.com/inspiringcreativity" 
+					        					data-text="" 
+					        					data-count="horizontal">Tweet
+					        				</a>
+										</li>
+					        			<li class="fb"><iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21&amp;href=http://thesims2.ea.com/inspiringcreativity" scrolling="no" frameborder="0" style="width:450px;" allowTransparency="true"></iframe></li>
+					        		</ul>
+					        		
+				        			<noscript>
+				        				<a class="cta iGaTrack cta-green" href="http://thesims2.ea.com/inspiringcreativity"  gaTitle="INSPIRING CREATIVITY CONTESTS" gaAction="Hero- Home">Enter Now!<span>&nbsp;</span></a>
+				        			</noscript>
+				        		
+						        
+				        	</div>
+				        	
+				        	<noscript>
+				        	<div class="content">
+				        		<h2 class="h1">Inspiring Creativity Contests  </h2>
+				        		
+				        		<p>Submit your Sims-inspired creations for a chance to win great prizes!</p>
+				        		
+						        					        
+					        		<ul class="link-list">
+					        			<li><a class="cta iGaTrack cta-green" href="http://thesims2.ea.com/inspiringcreativity"  gaTitle="Inspiring Creativity Contests" gaAction="Hero- Home">Enter Now!<span>&nbsp;</span></a></li>
+										<!-- Share functionality removed for nojs, not functional without -->
+					        		</ul>
+				        		
+						        
+				        	</div>
+				        	</noscript>
+				        	
+			        		<img class="key-art" src="/images/en_US/home/Homepagebanners/sims_contest_banner/SIMS_University_contest.png" alt=""/>
+			        	</li>
+			        	
+					
+			        	<li data-img-src='/images/en_US/home/Homepagebanners/university_life/Teaser_University.png'>
+			        		<div class="content">
+			        			
+			        			
+				        		<h2 class="h1">THE SIMS 3 UNIVERSITY LIFE <strong></strong></h2>
+				        		
+				        		<p>Are your Sims ready for university?</p>
+				        		
+						         					        
+					        		<ul class="link-list clearfix">
+					        			<li><a class="cta iGaTrack cta-green" data-video-id="/the-sims-3-university-life" href="http://thesims2.ea.com/the-sims-3-university-life"  gaTitle="THE SIMS 3 UNIVERSITY LIFE" gaAction="Hero- Home">Learn More!<span>&nbsp;</span></a></li>
+					        			<li class="tweet">
+										    <script src="//platform.twitter.com/widgets.js" type="text/javascript"></script>
+										    
+					        				<a onclick="" href="http://twitter.com/share" class="twitter-share-button" 
+					        					data-url="http://thesims2.ea.com/the-sims-3-university-life" 
+					        					data-counturl="http://thesims2.ea.com/the-sims-3-university-life" 
+					        					data-text="" 
+					        					data-count="horizontal">Tweet
+					        				</a>
+										</li>
+					        			<li class="fb"><iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21&amp;href=http://thesims2.ea.com/the-sims-3-university-life" scrolling="no" frameborder="0" style="width:450px;" allowTransparency="true"></iframe></li>
+					        		</ul>
+					        		
+				        			<noscript>
+				        				<a class="cta iGaTrack cta-green" href="http://thesims2.ea.com/the-sims-3-university-life"  gaTitle="THE SIMS 3 UNIVERSITY LIFE" gaAction="Hero- Home">Learn More!<span>&nbsp;</span></a>
+				        			</noscript>
+				        		
+						        
+				        	</div>
+				        	
+				        	<noscript>
+				        	<div class="content">
+				        		<h2 class="h1">The Sims 3 University Life </h2>
+				        		
+				        		<p>Are your Sims ready for university?</p>
+				        		
+						        					        
+					        		<ul class="link-list">
+					        			<li><a class="cta iGaTrack cta-green" href="http://thesims2.ea.com/the-sims-3-university-life"  gaTitle="The Sims 3 University Life" gaAction="Hero- Home">Learn More!<span>&nbsp;</span></a></li>
+										<!-- Share functionality removed for nojs, not functional without -->
+					        		</ul>
+				        		
+						        
+				        	</div>
+				        	</noscript>
+				        	
+			        		<img class="key-art" src="/images/en_US/home/Homepagebanners/university_life/SIMS_University.png" alt=""/>
+			        	</li>
+			        	
+					
+			        	<li data-img-src='/images/en_US/home/seasons/MainImage_Teaser_thumb.png'>
+			        		<div class="content">
+			        			
+			        			
+				        		<h2 class="h1">THE SIMS™ 3 SEASONS <strong></strong></h2>
+				        		
+				        		<p>Play with the change of seasons! Delight your Sims with new activities for every season.</p>
+				        		
+						         					        
+					        		<ul class="link-list clearfix">
+					        			<li><a class="cta iGaTrack cta-green" data-video-id="/the-sims-3-seasons" href="http://thesims2.ea.com/the-sims-3-seasons"  gaTitle="THE SIMS™ 3 SEASONS" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a></li>
+					        			<li class="tweet">
+										    <script src="//platform.twitter.com/widgets.js" type="text/javascript"></script>
+										    
+					        				<a onclick="" href="http://twitter.com/share" class="twitter-share-button" 
+					        					data-url="http://thesims2.ea.com/the-sims-3-seasons" 
+					        					data-counturl="http://thesims2.ea.com/the-sims-3-seasons" 
+					        					data-text="" 
+					        					data-count="horizontal">Tweet
+					        				</a>
+										</li>
+					        			<li class="fb"><iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21&amp;href=http://thesims2.ea.com/the-sims-3-seasons" scrolling="no" frameborder="0" style="width:450px;" allowTransparency="true"></iframe></li>
+					        		</ul>
+					        		
+				        			<noscript>
+				        				<a class="cta iGaTrack cta-green" href="http://thesims2.ea.com/the-sims-3-seasons"  gaTitle="THE SIMS™ 3 SEASONS" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a>
+				        			</noscript>
+				        		
+						        
+				        	</div>
+				        	
+				        	<noscript>
+				        	<div class="content">
+				        		<h2 class="h1">The Sims™ 3 Seasons  </h2>
+				        		
+				        		<p>Play with the change of seasons! Delight your Sims with new activities for every season.</p>
+				        		
+						        					        
+					        		<ul class="link-list">
+					        			<li><a class="cta iGaTrack cta-green" href="http://thesims2.ea.com/the-sims-3-seasons"  gaTitle="The Sims™ 3 Seasons" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a></li>
+										<!-- Share functionality removed for nojs, not functional without -->
+					        		</ul>
+				        		
+						        
+				        	</div>
+				        	</noscript>
+				        	
+			        		<img class="key-art" src="/images/en_US/home/seasons/SIMS3STM_Seasons.png" alt=""/>
+			        	</li>
+			        	
+					
+			        	<li data-img-src='/images/en_US/home/Homepagebanners/decades_announce_banners/MainImage_Teaser_Decades.png'>
+			        		<div class="content">
+			        			
+			        			
+				        		<h2 class="h1">THE SIMS 3 70S, 80S & 90S STUFF <strong></strong></h2>
+				        		
+				        		<p>Get fashion essentials and on-trend décor to outfit your Sims and their homes in stylish looks of decades past.</p>
+				        		
+						         					        
+					        		<ul class="link-list clearfix">
+					        			<li><a class="cta iGaTrack cta-green" data-video-id="/the-sims-3-70s-80s-90s-stuff" href="http://thesims2.ea.com/the-sims-3-70s-80s-90s-stuff"  gaTitle="THE SIMS 3 70S, 80S & 90S STUFF" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a></li>
+					        			<li class="tweet">
+										    <script src="//platform.twitter.com/widgets.js" type="text/javascript"></script>
+										    
+					        				<a onclick="" href="http://twitter.com/share" class="twitter-share-button" 
+					        					data-url="http://thesims2.ea.com/the-sims-3-70s-80s-90s-stuff" 
+					        					data-counturl="http://thesims2.ea.com/the-sims-3-70s-80s-90s-stuff" 
+					        					data-text="" 
+					        					data-count="horizontal">Tweet
+					        				</a>
+										</li>
+					        			<li class="fb"><iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21&amp;href=http://thesims2.ea.com/the-sims-3-70s-80s-90s-stuff" scrolling="no" frameborder="0" style="width:450px;" allowTransparency="true"></iframe></li>
+					        		</ul>
+					        		
+				        			<noscript>
+				        				<a class="cta iGaTrack cta-green" href="http://thesims2.ea.com/the-sims-3-70s-80s-90s-stuff"  gaTitle="THE SIMS 3 70S, 80S & 90S STUFF" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a>
+				        			</noscript>
+				        		
+						        
+				        	</div>
+				        	
+				        	<noscript>
+				        	<div class="content">
+				        		<h2 class="h1">The Sims 3 70s, 80s & 90s Stuff </h2>
+				        		
+				        		<p>Get fashion essentials and on-trend décor to outfit your Sims and their homes in stylish looks of decades past.</p>
+				        		
+						        					        
+					        		<ul class="link-list">
+					        			<li><a class="cta iGaTrack cta-green" href="http://thesims2.ea.com/the-sims-3-70s-80s-90s-stuff"  gaTitle="The Sims 3 70s, 80s & 90s Stuff" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a></li>
+										<!-- Share functionality removed for nojs, not functional without -->
+					        		</ul>
+				        		
+						        
+				        	</div>
+				        	</noscript>
+				        	
+			        		<img class="key-art" src="/images/en_US/home/Homepagebanners/decades_announce_banners/SIMS_Decades.png" alt=""/>
+			        	</li>
+			        	
+					
+			        	<li data-img-src='/images/en_US/home/Homepagebanners/sims-magazine/HP_TS_magazine_thumb.png'>
+			        		<div class="content">
+			        			
+			        			
+				        		<h2 class="h1">THE SIMS OFFICIAL MAGAZINE <strong></strong></h2>
+				        		
+				        		<p>Get the scoop with exclusive articles, blogs, and videos in The Sims Official Magazine, now available for FREE on iTunes and Android.</p>
+				        		
+						         					        
+					        		<ul class="link-list clearfix">
+					        			<li><a class="cta iGaTrack cta-green" data-video-id="http://thesimsofficialmag.com" href="http://thesimsofficialmag.com" target='_blank' gaTitle="THE SIMS OFFICIAL MAGAZINE" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a></li>
+					        			<li class="tweet">
+										    <script src="//platform.twitter.com/widgets.js" type="text/javascript"></script>
+										    
+					        				<a onclick="" href="http://twitter.com/share" class="twitter-share-button" 
+					        					data-url="http://thesimsofficialmag.com" 
+					        					data-counturl="http://thesimsofficialmag.com" 
+					        					data-text="" 
+					        					data-count="horizontal">Tweet
+					        				</a>
+										</li>
+					        			<li class="fb"><iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21&amp;href=http://thesimsofficialmag.com" scrolling="no" frameborder="0" style="width:450px;" allowTransparency="true"></iframe></li>
+					        		</ul>
+					        		
+				        			<noscript>
+				        				<a class="cta iGaTrack cta-green" href="http://thesimsofficialmag.com" target='_blank' gaTitle="THE SIMS OFFICIAL MAGAZINE" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a>
+				        			</noscript>
+				        		
+						        
+				        	</div>
+				        	
+				        	<noscript>
+				        	<div class="content">
+				        		<h2 class="h1">The Sims Official Magazine </h2>
+				        		
+				        		<p>Get the scoop with exclusive articles, blogs, and videos in The Sims Official Magazine, now available for FREE on iTunes and Android. </p>
+				        		
+						        					        
+					        		<ul class="link-list">
+					        			<li><a class="cta iGaTrack cta-green" href="http://thesimsofficialmag.com" target='_blank' gaTitle="The Sims Official Magazine" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a></li>
+										<!-- Share functionality removed for nojs, not functional without -->
+					        		</ul>
+				        		
+						        
+				        	</div>
+				        	</noscript>
+				        	
+			        		<img class="key-art" src="/images/en_US/home/Homepagebanners/sims-magazine/Hero-sims-magazine.PNG" alt=""/>
+			        	</li>
+			        	
+					
+			        	<li data-img-src='/images/en_US/proddetails/ts3-base-pcmac/thesims3HeroImage-1thumb.jpg'>
+			        		<div class="content">
+			        			
+			        			
+				        		<h2 class="h1">THE SIMS 3 STORE <strong></strong></h2>
+				        		
+				        		<p>Get inspired by the endless creative possibilities and the unexpected moments of surprise and mischief of The Sims 3!</p>
+				        		
+						         					        
+					        		<ul class="link-list clearfix">
+					        			<li><a class="cta iGaTrack cta-green" data-video-id="http://store.thesims3.com/" href="http://store.thesims3.com/" target='_blank' gaTitle="THE SIMS 3 STORE" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a></li>
+					        			<li class="tweet">
+										    <script src="//platform.twitter.com/widgets.js" type="text/javascript"></script>
+										    
+					        				<a onclick="" href="http://twitter.com/share" class="twitter-share-button" 
+					        					data-url="http://store.thesims3.com/" 
+					        					data-counturl="http://store.thesims3.com/" 
+					        					data-text="" 
+					        					data-count="horizontal">Tweet
+					        				</a>
+										</li>
+					        			<li class="fb"><iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21&amp;href=http://store.thesims3.com/" scrolling="no" frameborder="0" style="width:450px;" allowTransparency="true"></iframe></li>
+					        		</ul>
+					        		
+				        			<noscript>
+				        				<a class="cta iGaTrack cta-green" href="http://store.thesims3.com/" target='_blank' gaTitle="THE SIMS 3 STORE" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a>
+				        			</noscript>
+				        		
+						        
+				        	</div>
+				        	
+				        	<noscript>
+				        	<div class="content">
+				        		<h2 class="h1">The Sims 3 Store  </h2>
+				        		
+				        		<p>Get inspired by the endless creative possibilities and the unexpected moments of surprise and mischief of The Sims 3!</p>
+				        		
+						        					        
+					        		<ul class="link-list">
+					        			<li><a class="cta iGaTrack cta-green" href="http://store.thesims3.com/" target='_blank' gaTitle="The Sims 3 Store" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a></li>
+										<!-- Share functionality removed for nojs, not functional without -->
+					        		</ul>
+				        		
+						        
+				        	</div>
+				        	</noscript>
+				        	
+			        		<img class="key-art" src="/images/en_US/proddetails/ts3-base-pcmac/HeroImage-1.jpg" alt=""/>
+			        	</li>
+			        	
+					
+			        	<li data-img-src='/images/en_US/home/Homepagebanners/tss_pets/12-11-21-TSS_Banner_TSwebsite-230x132.png'>
+			        		<div class="content">
+			        			
+			        			
+				        		<h2 class="h1">PLAY WITH FRIENDS PLAY WITH LIFE <strong></strong></h2>
+				        		
+				        		<p>The Sims Social brings the fun and creativity of The Sims to Facebook. Play with life in a whole new way—with your real friends, for free!</p>
+				        		
+						         					        
+					        		<ul class="link-list clearfix">
+					        			<li><a class="cta iGaTrack cta-green" data-video-id="http://www.facebook.com/TheSimsSocial" href="http://www.facebook.com/TheSimsSocial" target='_blank' gaTitle="PLAY WITH FRIENDS PLAY WITH LIFE" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a></li>
+					        			<li class="tweet">
+										    <script src="//platform.twitter.com/widgets.js" type="text/javascript"></script>
+										    
+					        				<a onclick="" href="http://twitter.com/share" class="twitter-share-button" 
+					        					data-url="http://www.facebook.com/TheSimsSocial" 
+					        					data-counturl="http://www.facebook.com/TheSimsSocial" 
+					        					data-text="" 
+					        					data-count="horizontal">Tweet
+					        				</a>
+										</li>
+					        			<li class="fb"><iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21&amp;href=http://www.facebook.com/TheSimsSocial" scrolling="no" frameborder="0" style="width:450px;" allowTransparency="true"></iframe></li>
+					        		</ul>
+					        		
+				        			<noscript>
+				        				<a class="cta iGaTrack cta-green" href="http://www.facebook.com/TheSimsSocial" target='_blank' gaTitle="PLAY WITH FRIENDS PLAY WITH LIFE" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a>
+				        			</noscript>
+				        		
+						        
+				        	</div>
+				        	
+				        	<noscript>
+				        	<div class="content">
+				        		<h2 class="h1">Play With Friends Play With Life </h2>
+				        		
+				        		<p>The Sims Social brings the fun and creativity of The Sims to Facebook. Play with life in a whole new way—with your real friends, for free!</p>
+				        		
+						        					        
+					        		<ul class="link-list">
+					        			<li><a class="cta iGaTrack cta-green" href="http://www.facebook.com/TheSimsSocial" target='_blank' gaTitle="Play With Friends Play With Life" gaAction="Hero- Home">Learn More<span>&nbsp;</span></a></li>
+										<!-- Share functionality removed for nojs, not functional without -->
+					        		</ul>
+				        		
+						        
+				        	</div>
+				        	</noscript>
+				        	
+			        		<img class="key-art" src="/images/en_US/home/Homepagebanners/tss_pets/12-11-21-TSS_Banner_TSwebsite-1165x570.png" alt=""/>
+			        	</li>
+			        	
+					
+			        	<li data-img-src='/images/en_US/home/Homepagebanners/anniversity_freeplay/TSFP_Anniversary_thumb.png'>
+			        		<div class="content">
+			        			
+			        			
+				        		<h2 class="h1">HAPPY ANNIVERSARY! <strong></strong></h2>
+				        		
+				        		<p>It’s a Sims celebration! Come celebrate our one-year anniversary with FREE birthday balloons, banners, and special disco balls.</p>
+				        		
+						         					        
+					        		<ul class="link-list clearfix">
+					        			<li><a class="cta iGaTrack cta-green" data-video-id="http://thesimsfreeplay.eamobile.com/" href="http://thesimsfreeplay.eamobile.com/" target='_blank' gaTitle="HAPPY ANNIVERSARY!" gaAction="Hero- Home">Join the party!<span>&nbsp;</span></a></li>
+					        			<li class="tweet">
+										    <script src="//platform.twitter.com/widgets.js" type="text/javascript"></script>
+										    
+					        				<a onclick="" href="http://twitter.com/share" class="twitter-share-button" 
+					        					data-url="http://thesimsfreeplay.eamobile.com/" 
+					        					data-counturl="http://thesimsfreeplay.eamobile.com/" 
+					        					data-text="" 
+					        					data-count="horizontal">Tweet
+					        				</a>
+										</li>
+					        			<li class="fb"><iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21&amp;href=http://thesimsfreeplay.eamobile.com/" scrolling="no" frameborder="0" style="width:450px;" allowTransparency="true"></iframe></li>
+					        		</ul>
+					        		
+				        			<noscript>
+				        				<a class="cta iGaTrack cta-green" href="http://thesimsfreeplay.eamobile.com/" target='_blank' gaTitle="HAPPY ANNIVERSARY!" gaAction="Hero- Home">Join the party!<span>&nbsp;</span></a>
+				        			</noscript>
+				        		
+						        
+				        	</div>
+				        	
+				        	<noscript>
+				        	<div class="content">
+				        		<h2 class="h1">Happy Anniversary! </h2>
+				        		
+				        		<p>It’s a Sims celebration! Come celebrate our one-year anniversary with FREE birthday balloons, banners, and special disco balls.</p>
+				        		
+						        					        
+					        		<ul class="link-list">
+					        			<li><a class="cta iGaTrack cta-green" href="http://thesimsfreeplay.eamobile.com/" target='_blank' gaTitle="Happy Anniversary!" gaAction="Hero- Home">Join the party!<span>&nbsp;</span></a></li>
+										<!-- Share functionality removed for nojs, not functional without -->
+					        		</ul>
+				        		
+						        
+				        	</div>
+				        	</noscript>
+				        	
+			        		<img class="key-art" src="/images/en_US/home/Homepagebanners/anniversity_freeplay/TSFP_Anniversary_1165x570.png" alt=""/>
+			        	</li>
+			        	
+					
+				
+				
+			
+        </ul>
+    </div>
+
+	<!-- Modal box, offscreen until called -->
+	<div class="offscreen" id="hero-video" data-height="338" data-width="600">
+		<div class="content-box"></div>
+		<div class="flash-target">
+				<h4>You need Flash Player to view this content.</h4>
+				<a class="flashBadge" href="http://www.adobe.com/go/getflashplayer" target="_blank" border="0"><img src="http://www.adobe.com/macromedia/style_guide/images/160x41_Get_Flash_Player.jpg" width="160" height="41" alt="Get Adobe Flash Player" border="0"></a>
+				<p><a class="youTubeBadge" href="http://www.youtube.com/thesims">or view this content on <span class="offscreen">YouTube</span><img src="http://s.ytimg.com/yt/img/creators_corner/YouTube/youtube_32x32.png" alt="YouTube"/></a><img src="http://www.youtube-nocookie.com/gen_204?feature=creators_cornier-http%3A//s.ytimg.com/yt/img/creators_corner/YouTube/youtube_32x32.png" style="display: none"/></p>
+			</div>
+	</div>
+	<div id="main-content">
+		<div class="callouts-container">
+			<div class="callouts-top">
+				
+					
+						
+							<!-- 
+								Width defined by either "one-third" or "two-thirds" class, should come from cms  
+							-->
+							<div class="callout one-third">
+								<img src="/images/en_US/home/TS_CALLOUT_Decades.png" alt="">
+								
+								
+								
+									<span class="blue">
+										<a class="drawer-link iGaTrack" href="http://store.origin.com/store/ea/en_US/custom/pbPage.FP_Sims3_en_NA#all" target='_blank' gaTitle="" gaAction="Promo - Home">Shop Now!</a>
+									</span>
+								
+								
+							</div>
+						
+							<!-- 
+								Width defined by either "one-third" or "two-thirds" class, should come from cms  
+							-->
+							<div class="callout one-third">
+								<img src="/images/en_US/home/TS_CALLOUT_SimCityPromo.png" alt="">
+								
+								
+								
+									<span class="blue">
+										<a class="drawer-link iGaTrack" href="http://www.simcity.com/en_US/buy/simcity" target='_blank' gaTitle="" gaAction="Promo - Home">Pre-order Now!</a>
+									</span>
+								
+								
+							</div>
+						
+							<!-- 
+								Width defined by either "one-third" or "two-thirds" class, should come from cms  
+							-->
+							<div class="callout one-third">
+								<img src="/images/en_US/home/Homepagebanners/tss_pets/12-11-21-TSS_Banner_TSwebsite-333x244.png" alt="">
+								
+								<!--  && callout.content.value.trim()!=''}">-->
+									<div class="content-drawer">
+										Play with life in a whole new way—with your real friends, for free!
+									</div>
+									<span class="blue showhidden">
+										<a class="drawer-link iGaTrack" href="http://bit.ly/pdXTHS" target='_blank' gaTitle="" gaAction="Promo - Home">Play Now</a>
+									</span>
+								
+								
+								
+							</div>
+						
+					
+					
+				
+				
+					
+				
+				
+				
+					
+				
+		        <div class="clear"></div>
+			</div><!-- /callouts-top -->
+		</div><!-- /callouts-container -->
+
+		<div class="inner-wrapper">
+			<div class="separator"></div>
+   	    	<div class="inner">
+				<div class="content-two-thirds">
+					<h2 class="h2">WHAT IS THE SIMS?</h2>
+					
+					<div class="img-content-block">
+					
+						<div class="img-left-edge-shadow clearfix">
+							<!-- Need if ctaurl != empty then wrap in a href=ctaurl -->
+							
+								
+							
+										<img src="/images/en_US/imagerefresh/homepagewits/WITSupdate_Gym.jpg" alt="" />
+							
+								
+							
+						</div>
+					
+						<div class="img-left-edge-shadow clearfix">
+							<!-- Need if ctaurl != empty then wrap in a href=ctaurl -->
+							
+								
+							
+										<img src="/images/en_US/imagerefresh/homepagewits/WITSupdate_Band.jpg" alt="" />
+							
+								
+							
+						</div>
+					
+						
+					</div> <!-- /img-content-block -->
+
+					<div class="main-content-block">
+						<!-- Need to grab WhatIsTheSimsContent.SectionIntro -->
+						<p><strong>The Sims is the best-selling strategic life-simulation game series that lets you create and control your very own on-screen character – a Sim!</strong></p>
+						
+							<p>But The Sims 3 isn't about just living life – it's about playing with it! Play with the highs, the lows, the pretty, ugly, and everything in-between. Moments that let you know you're alive. Play with who you are! Act out every detail of your most vivid fantasies, from righteously respectable to massively mischievous and even totally bizarre. The possibilities are endless! Make your Sims' lifetime wishes come true!</p>	
+						
+					</div> 
+
+				</div>   	        
+				<div class="content-one-third">
+					
+												
+							<!-- if store content pod xml file is present -->
+							<h2 class="h2">The Sims 3 Store</h2>
+							<div class="store-content-block clearfix">
+								
+									<h3 class="brow brow-green"><a href="http://store.thesims3.com/" onclick="_gaq.push(['_trackEvent', 'The Sims 3 Store', 'click']);">The Sims 3 Store</a><span class="arrow"></span></h3>
+									<div class="store-content-block clearfix">									
+										<div class="img-left-edge-store video-thumb clearfix">
+		                            		<img src="/images/en_US/home/storepod/fr_FR_shoppingbag.jpg" alt="" />
+		                            		<!-- <img src="http://ws.sims3web01.sig.max.ad.ea.com:8000/images/en_US/home/fr_FR_shoppingbag.jpg" alt="" />
+											 -->
+		                            	</div>
+		                            	<div class="store-pod-content-info-right">
+		                                	 <p>The Sims 3 Store offers hundreds of exclusive items for you to customize your Sims worlds in all new ways.</p>	
+		                             	</div>
+									</div>
+								
+									<h3 class="brow brow-green"><a href="http://store.thesims3.com/dailyDeal.html" onclick="_gaq.push(['_trackEvent', 'The Sims 3 Store', 'click']);">The Sims 3 Daily Deal</a><span class="arrow"></span></h3>
+									<div class="store-content-block clearfix">									
+										<div class="img-right-edge-store video-thumb clearfix">
+		                            		<img src="/images/en_US/home/storepod/dailydeal_box.png" alt="" />
+		                            		<!-- <img src="http://ws.sims3web01.sig.max.ad.ea.com:8000/images/en_US/home/dailydeal_box.png" alt="" />
+											 -->
+		                            	</div>
+		                            	<div class="store-pod-content-info-left">
+		                                	 <p>Get items at deep discounts! Be sure to check back often as unbelievable prices are available for a limited time only.</p>	
+		                             	</div>
+									</div>
+								
+							</div> <!-- /content-block clearfix-->
+						
+						
+					
+					
+						<!-- 
+						<p>Join the conversation and explore with fellow fans.</p>
+						
+							<div><img id="youtube-icon" src="/images/en_US/home/youtube-icons.png" alt="YouTube" /> <a class="brow brow-green" href="http://www.youtube.com/user/TheSims" target="_blank">Visit The Sims on YouTube <span> </span></a> <img id="facebook-icon" src="/images/en_US/home/facebook-icon.png" alt="" /> <a class="brow brow-green" href="http://www.facebook.com/TheSims3" target="_blank">Visit The Sims on Facebook <span> </span></a></div>			
+						
+						 -->
+						 <!-- 
+						
+							<h3 class="brow brow-green"><a href="#">The Sims 3 Store</a><span class="arrow"></span></h3>
+							<div class="content-block clearfix">
+								<div class="img-right-edge-store video-thumb clearfix">
+                            	
+                            		<div><img src="/images/en_US/home/storepod/fr_FR_shoppingbag.jpg" alt="" /></div>
+                            	</div>
+                            	<div class="content-info">
+                                	 <p>The Sims 3 Store offers hundreds of exclusive items for you to customize your Sims worlds in all new ways.</p>	
+                             	</div>
+							</div>
+						
+							<h3 class="brow brow-green"><a href="#">The Sims 3 Daily Deal</a><span class="arrow"></span></h3>
+							<div class="content-block clearfix">
+								<div class="img-right-edge-store video-thumb clearfix">
+                            	
+                            		<div><img src="/images/en_US/home/storepod/dailydeal_box.png" alt="" /></div>
+                            	</div>
+                            	<div class="content-info">
+                                	 <p>Get items at deep discounts! Be sure to check back often as unbelievable prices are available for a limited time only.</p>	
+                             	</div>
+							</div>
+						
+						 -->
+					
+				</div>
+				<div class="clear"></div>
+   	       	</div>
+
+			<div class="community-footer-wrapper">
+	
+				<div class="content-two-thirds">				
+					<h2 class="h2 header">The Sims News</h2>
+					
+						
+							
+								<div class="content-block clearfix" >
+									
+										
+											<div class="img-left-edge-shadow clearfix">
+												<img src="/images/en_US/news/TS3UNIannounceNEWS.jpg" alt="" />
+											</div>
+											<div class="content-info">
+												<h3>The Sims™ 3 University Life – Coming Soon!</h3>
+												<ul class="data">
+													<li>January 8, 2013</li>
+													<li><a href="/news/the-sims-3-university-life-coming-soon"> </a></li>
+												</ul>
+												<p>
+													Party with class in The Sims 3 University Life.
+													<a href="/news/the-sims-3-university-life-coming-soon">Learn More</a>
+												</p>
+												<ul class="link-list clearfix">
+								        			<li class="tweet">
+														<a href="http://twitter.com/share?url=http://thesims2.ea.com/en_US/home" class="twitter-share-button" data-count="horizontal">Tweet</a>
+														<script type="text/javascript" src="http://platform.twitter.com/widgets.js"></script>
+													</li>
+								        			<li class="fb">
+									        			
+																<iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;href=http://thesims2.ea.com/newslisting/the-sims-3-university-life-coming-soon&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21" scrolling="no" frameborder="0" allowTransparency="true"></iframe>
+													</li>
+								        		</ul>
+											</div>
+										
+									
+									<div class="clear"></div>
+								</div>
+							
+								<div class="content-block clearfix blue" >
+									
+										
+											<div class="img-right-edge-shadow clearfix">
+												<img src="/images/en_US/news/12-12-14-TS3_Feed_Xmas3-180x170.jpg" alt="" />
+											</div>
+											<div class="content-info">
+												<h3>Holiday Season Fever! Get ready for a grand celebration in The Sims Social</h3>
+												<ul class="data">
+													<li>December 21, 2012</li>
+													<li><a href="/news/xmas-week-3"> </a></li>
+												</ul>
+												<p>
+													 
+													<a href="/news/xmas-week-3">Learn More</a>
+												</p>
+												<ul class="link-list clearfix">
+								        			<li class="tweet">
+														<a href="http://twitter.com/share?url=http://thesims2.ea.com/newslisting/the-sims-3-university-life-coming-soon" class="twitter-share-button" data-count="horizontal">Tweet</a>
+														<script type="text/javascript" src="http://platform.twitter.com/widgets.js"></script>
+													</li>
+								        			<li class="fb">
+									        			
+																<iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;href=http://thesims2.ea.com/newslisting/xmas-week-3&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21" scrolling="no" frameborder="0" allowTransparency="true"></iframe>
+													</li>
+								        		</ul>
+											</div>
+										
+									
+									<div class="clear"></div>
+								</div>
+							
+								<div class="content-block clearfix" >
+									
+										
+											<div class="img-left-edge-shadow clearfix">
+												<img src="/images/en_US/news/12-12-14-TS3_Feed_WinPets1-180x170.jpg" alt="" />
+											</div>
+											<div class="content-info">
+												<h3>Pet Rescue! Give a polar bear and a deer a loving home!</h3>
+												<ul class="data">
+													<li>December 21, 2012</li>
+													<li><a href="/news/xmas-week-pets"> </a></li>
+												</ul>
+												<p>
+													 
+													<a href="/news/xmas-week-pets">Learn More</a>
+												</p>
+												<ul class="link-list clearfix">
+								        			<li class="tweet">
+														<a href="http://twitter.com/share?url=http://thesims2.ea.com/newslisting/xmas-week-3" class="twitter-share-button" data-count="horizontal">Tweet</a>
+														<script type="text/javascript" src="http://platform.twitter.com/widgets.js"></script>
+													</li>
+								        			<li class="fb">
+									        			
+																<iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;href=http://thesims2.ea.com/newslisting/xmas-week-pets&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21" scrolling="no" frameborder="0" allowTransparency="true"></iframe>
+													</li>
+								        		</ul>
+											</div>
+										
+									
+									<div class="clear"></div>
+								</div>
+							
+						
+					
+					<div class="community-cta clearfix">
+						<h2 class="h2"><a href="/newslisting">More News</a></h2>
+					</div>
+				</div> 
+	
+				<div class="content-one-third">
+					<h2 class="h2 header">Videos </h2>
+					<h3 class="brow brow-green youtube"><a href="/videos"><span></span>Videos</a><span class="arrow"></span></h3>
+					
+						
+							
+								<div class="content-block clearfix">
+									
+										
+											<div class="img-right-edge-shadow video-thumb clearfix">
+												<a class="modal-hero-video" href="#hero-video" data-video-id="http://www.youtube.com/watch?v=72zSGVvZFPI&feature=youtu.be">
+													<div><img src="/images/en_US/prodvideo/newsupernatural_videocover.png" alt="" /></div>
+													<span></span>
+												</a>
+											</div>
+											<div class="content-info">
+												<h3> Supernatural Launch Video </h3>
+												<p class="data">Posted : August 31, 2012</p>
+												<p>
+													The Sims 3 Supernatural is now available! Get a fresh look at the world of Moonlight falls and the adventures that await you there! How will you play with the supernatural? Cast spells as a witch, play tricks as a fairy, hunt as a werewolf or bite other sims as a vampire or zombie!
+													<a href="/videos/supernatural-launch-trailer">Learn More</a>
+												</p>
+											</div>
+											<ul class="link-list clearfix">
+							        			<li class="tweet">
+													<a href="http://twitter.com/share?url=http://thesims2.ea.com/en_US/home" class="twitter-share-button" data-count="horizontal">Tweet</a>
+													<script type="text/javascript" src="http://platform.twitter.com/widgets.js"></script>
+												</li>
+							        			<li class="fb">
+								        			
+													<iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;href=http://thesims2.ea.com/videos/supernatural-launch-trailer&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21" scrolling="no" frameborder="0" allowTransparency="true"></iframe>
+												</li>
+							        		</ul>
+										
+									
+								</div>
+								<div class="hr-dotted"></div>
+							
+								<div class="content-block clearfix">
+									
+										
+											<div class="img-right-edge-shadow video-thumb clearfix">
+												<a class="modal-hero-video" href="#hero-video" data-video-id="http://www.youtube.com/watch?v=yB5nTGm0j3Q">
+													<div><img src="/images/en_US/prodimages/seasonsimages/videocover/seasonsvideo.jpg" alt="" /></div>
+													<span></span>
+												</a>
+											</div>
+											<div class="content-info">
+												<h3>Seasons Announce Trailer</h3>
+												<p class="data">Posted : August 3, 2012</p>
+												<p>
+													Play with the change of seasons!
+													<a href="/videos/seasons-video-1">Learn More</a>
+												</p>
+											</div>
+											<ul class="link-list clearfix">
+							        			<li class="tweet">
+													<a href="http://twitter.com/share?url=http://thesims2.ea.com/videos/supernatural-launch-trailer" class="twitter-share-button" data-count="horizontal">Tweet</a>
+													<script type="text/javascript" src="http://platform.twitter.com/widgets.js"></script>
+												</li>
+							        			<li class="fb">
+								        			
+													<iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;href=http://thesims2.ea.com/videos/seasons-video-1&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21" scrolling="no" frameborder="0" allowTransparency="true"></iframe>
+												</li>
+							        		</ul>
+										
+									
+								</div>
+								<div class="hr-dotted"></div>
+							
+								<div class="content-block clearfix">
+									
+										
+											<div class="img-right-edge-shadow video-thumb clearfix">
+												<a class="modal-hero-video" href="#hero-video" data-video-id="http://www.youtube.com/watch?v=DIff0Q65RXo">
+													<div><img src="/images/en_US/prodimages/thumbs/SP7TrailerThumb.jpg" alt="" /></div>
+													<span></span>
+												</a>
+											</div>
+											<div class="content-info">
+												<h3>The Sims 3 Diesel Stuff Official Trailer</h3>
+												<p class="data">Posted : June 26, 2012</p>
+												<p>
+													It's time for successful living with The Sims 3 Diesel Stuff! Dress to impress! The Sims 3 Diesel Stuff contains the hottest fashions and home furnishings for your Sims from one of the world's most popular fashion brands. Style your Sims with the latest looks, straight from the Diesel runway. 
+													<a href="/videos/Diesel-Trailer">Learn More</a>
+												</p>
+											</div>
+											<ul class="link-list clearfix">
+							        			<li class="tweet">
+													<a href="http://twitter.com/share?url=http://thesims2.ea.com/videos/seasons-video-1" class="twitter-share-button" data-count="horizontal">Tweet</a>
+													<script type="text/javascript" src="http://platform.twitter.com/widgets.js"></script>
+												</li>
+							        			<li class="fb">
+								        			
+													<iframe src="http://www.facebook.com/plugins/like.php?app_id=144340074495&amp;href=http://thesims2.ea.com/videos/Diesel-Trailer&amp;locale=en_US&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21" scrolling="no" frameborder="0" allowTransparency="true"></iframe>
+												</li>
+							        		</ul>
+										
+									
+								</div>
+								<div class="hr-dotted"></div>
+							
+						
+					
+					
+					<div class="content-block clearfix facebook">
+						<h3 class="brow brow-green facebook"><a href="/facebook"><span></span>Facebook</a><span class="arrow"></span></h3>
+						<div class="widget">
+							<div class="fb-like-box" data-href="http://www.facebook.com/TheSims" data-width="269" data-height="160" data-show-faces="true" data-border-color="#ffffff" data-stream="false" data-header="false"></div>
+						</div>
+					</div>
+				</div>
+	
+				<div class="clearfix"></div>
+			</div>
+			
+			<div class="clear"></div>
+        </div><!-- /inner-wrapper -->
+
+ 	</div><!-- end #main-content -->
+ 
+	
+        	<div class="clear"></div>
+
+	<div id="footer-bottom">
+        <div class="footer-separator">
+            <!-- This is going need a spring:message label -->
+            <h2><span class="offscreen">EA</span></h2>  
+        </div>
+        <div class="footer-logos">       
+            <div class="inner">
+                <ul>
+                    <!-- These are going need spring:message labels -->
+                    <li id="sims-3"><span class="sep"></span><a href="http://www.thesims3.com/" target="_blank"><img src="/images/en_US/pagetrim/footer-sims3.png" alt="The Sims 3" /></a></li>
+                    <li id="sims-social"><span class="sep"></span><a href="http://bit.ly/pdXTHS" target="_blank"><img src="/images/en_US/pagetrim/footer-sims-social.png" alt="The Sims Social" /></a></li>
+                    <li id="sims-medieval"><a href="http://www.thesimsmedieval.com/" target="_blank"><img src="/images/en_US/pagetrim/footer-sims-medieval.png" alt="The Sims Medieval" /></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-legal">
+            <div class="inner">
+                <p>©2011 Electronic Arts, Inc. All rights reserved.<br />
+                All trademarks are property of their respective owners.</p>
+                <ul>
+                    <li><a href="http://www.ea.com/global/legal/legalnotice.jsp" target="_blank">Legal Notices</a><span></span></li>
+                    <li><a href="http://tos.ea.com/legalapp/WEBTERMS/US/en/PC/" target="_blank">Terms of Service</a><span></span></li>
+                    <li><a href="http://tos.ea.com/legalapp/WEBPRIVACY/US/en/PC/" target="_blank">Privacy Policy - Updated</a><span></span></li>
+                    <li><a href="http://www.ea.com/custom/product-eulas" target="_blank">Product EULAs and Other Disclosures</a><span></span></li>
+                    <li><a href="http://support.ea.com/app/home/a_id/19300" target="_blank">Contact Us</a></li>
+                    
+											        
+                    		<li id="privacy"><a href="http://tos.ea.com/legalapp/WEBPRIVACY/US/en/PC/" target="_blank"><img src="/resources/_ui/img/misc/footer-privacy.gif" alt="TRUSTe Certified Privacy"/></a></li>
+						
+					
+                    
+											        
+		                    <li id="esrb"><a href="http://www.esrb.org/" target="_blank"><img src="/images/en_US/common/ESRB_updated.png" alt="Rated T for Teen: Crude Humor, Sexual Themes, Violence"/></a></li>
+						
+					
+                </ul>
+            <div class="clear"></div>
+            </div>
+        </div><!-- #footer-bottom -->
+	</div>
+</div>
+
+<script type="text/javascript" src="http://platform.twitter.com/widgets.js"></script>
+<script language="javascript">
+//added for capturing clicks that need floodlight tags
+//add an additional one for every link added in the CMS that must be tracked with Floodlight tags
+	$('a[href$="http://store.origin.com/store/ea/en_US/pd/productID.243652900?intcmp=eaint694"]').click(function(){
+		// fire function
+		//alert("Pre-order!");
+	});
+
+</script>
+
+
+</body>
+</html>

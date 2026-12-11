@@ -1,0 +1,179 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<title>The Sims 2 Glamour Life Stuff</title>    
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<link href="/stylesheets/main.css" rel="stylesheet" type="text/css">
+	<SCRIPT LANGUAGE="JavaScript">
+		<!-- Original:  Brian Gosselin (bgaudiodr@aol.com) -->
+		<!-- Web Site:  http://www.bgaudiodr.iwarp.com -->
+		
+		<!-- This script and many more are available free online at -->
+		<!-- The JavaScript Source!! http://javascript.internet.com -->
+		
+		<!-- Begin
+		var pics = new Array();
+		for (i = 0; i <= 18; i++) {
+		pics[i] = new Image();
+		pics[i].src = 'image' + i + '.gif';
+		}
+		var map=new Array(1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 14, 14, 15, 15, 16, 16, 17, 17, 18, 18);
+		var user = new Array();
+		var temparray = new Array();
+		var clickarray = new Array(0, 0);
+		var ticker, sec, min, ctr, id, oktoclick, finished;
+		function init() {
+		clearTimeout(id);
+		for (i = 0; i <= 35 ;i++) {
+		user[i] = 0;
+		}
+		ticker = 0;
+		min = 0;
+		sec = 0;
+		ctr = 0;
+		oktoclick = true;
+		finished = 0;
+		document.f.b.value = "";
+		scramble();
+		runclk();
+		for (i = 0; i <= 35; i++) {
+		document.f[('img'+i)].src = "image0.gif";
+		   }
+		}
+		function runclk() {
+		min = Math.floor(ticker/60);
+		sec = (ticker-(min*60))+'';
+		if(sec.length == 1) {sec = "0"+sec};
+		ticker++;
+		document.f.b.value = min+":"+sec;
+		id = setTimeout('runclk()', 1000);
+		}
+		function scramble() {
+		for (z = 0; z < 5; z++) {
+		for (x = 0; x <= 35; x++) {
+		temparray[0] = Math.floor(Math.random()*36);
+		temparray[1] = map[temparray[0]];
+		temparray[2] = map[x];
+		map[x] = temparray[1];
+		map[temparray[0]] = temparray[2];
+			  }
+		   }
+		}
+		function showimage(but) {
+		if (oktoclick) {
+		oktoclick = false; 
+		document.f[('img'+but)].src = 'image'+map[but]+'.gif';
+		if (ctr == 0) {
+		ctr++;
+		clickarray[0] = but;
+		oktoclick = true;
+		} else {
+		clickarray[1] = but;
+		ctr = 0;
+		setTimeout('returntoold()', 600);
+			  }
+		   }
+		}
+		function returntoold() {
+		if ((clickarray[0] == clickarray[1]) && (!user[clickarray[0]])) {
+		document.f[('img'+clickarray[0])].src = "image0.gif";
+		oktoclick = true;
+		} else {
+		if (map[clickarray[0]] != map[clickarray[1]]) {
+		if (user[clickarray[0]] == 0) {
+		document.f[('img'+clickarray[0])].src = "image0.gif";
+		}
+		if (user[clickarray[1]] == 0) {
+		document.f[('img'+clickarray[1])].src = "image0.gif";
+		   }
+		}
+		if (map[clickarray[0]] == map[clickarray[1]]) {
+		if (user[clickarray[0]] == 0&&user[clickarray[1]] == 0) { finished++; }
+		user[clickarray[0]] = 1;
+		user[clickarray[1]] = 1;
+		}
+		if (finished >= 18) {
+		alert(' '+document.f.b.value+' ');
+		init();
+		} else {
+		oktoclick = true;
+			  }
+		   }
+		}
+		//  End -->
+		</script>
+		</head>
+
+<body OnLoad="init()" bgcolor="#737ec4">
+		<div style="position:absolute; visibility:hidden;"><!-- SiteCatalyst code version: H.2.
+		Copyright 1997-2005 Omniture, Inc. More info available at
+		http://www.omniture.com -->
+		<script language="JavaScript" src="/jscript/s_code.js"></script>
+		<script language="JavaScript"><!--
+		/* You may give each page an identifying name, server, and channel on
+		the next lines. */
+		var s_pageName="/games/memory/glamour_memory_intl.php";
+		s.pageName="/games/memory/glamour_memory_intl.php";
+		var s_pageURL="http://thesims2.ea.com/games/memory/glamour_memory_intl.php";
+		s.pageURL="http://thesims2.ea.com/games/memory/glamour_memory_intl.php";
+		s.server="";
+		s.channel="Glamour Memory Intl";
+		s.pageType="Fun";
+		//-->
+		/************* DO NOT ALTER ANYTHING BELOW THIS LINE ! **************/
+		var s_code=s.t();if(s_code)document.write(s_code)//--></script>
+		<script language="JavaScript"><!--
+		if(navigator.appVersion.indexOf('MSIE')>=0)document.write(unescape('%3C')+'\!-'+'-')
+		//--></script><!--/DO NOT REMOVE/-->
+		<!-- End SiteCatalyst code version: H.2. --></div>	
+<table width="685" border="0" cellspacing="0" cellpadding="0">
+	<tr><td><img src="/images/pod_big_top.gif" width="685ps" height="6px" alt="" border="0" /></td></tr>
+	<tr>
+		<td background="/images/pod_big_bg.gif" valign="top"><br></td>
+	</tr>
+	<tr>
+		<td width="685" background="/images/pod_big_bg.gif">
+			<table width="100%"  border="0" cellspacing="0" cellpadding="10">
+					<tr>
+						<td align="left">
+						<center>
+						<form name="f"> 
+						<input type="button" value="         " name="b" onClick="init()">
+						<P>
+						<table cellpadding="0" cellspacing="0" border="0">
+						<script language="javascript">
+						<!-- Begin
+						for (r = 0; r <= 5; r++) {
+						document.write('<tr>');
+						for (c = 0; c <= 5; c++) {
+						document.write('<td align="center">');
+						document.write('<a href="javascript:showimage('+((6*r)+c)+')" onClick="document.f.b.focus()">');
+						document.write('<img src="image0.gif" name="img'+((6*r)+c)+'" border="0">');
+						document.write('</a></td>');
+						}
+						document.write('</tr>');
+						}
+						// End -->
+						</script>
+						</table>
+						<br><br>
+						</form>
+						
+						<p>
+						<span class="Legal">Free JavaScripts provided by javascriptsource.com</span>
+						</center>
+ 						</td>
+					</tr>
+				</table>
+		
+		</td>
+	</tr>
+	<tr>
+		<td><img src="/images/pod_big_bottom.gif" border=0 alt="" width="685"></td>
+	</tr>
+</table>
+
+
+ 
+ </body>
+ </html>
