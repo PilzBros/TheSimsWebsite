@@ -32,10 +32,11 @@ DEFAULTS = {
         "host_prefix": {},
         "host_origin": {},
         "path_alias": [],
+        "url_map": [],
         "moved_hosts": [],
         "origin": "",
     },
-    "official": {"start": "19900101", "end": "20991231"},
+    "official": {"start": "19900101", "end": "20991231", "sections": []},
     "paths": {
         "versions": "versions.json",
         "captures": "captures",
@@ -90,6 +91,7 @@ DEFAULTS = {
         "history_index": True,
         "index_to_dir": "if-page",
         "query_pages": [],
+        "query_pages_missing": "page",
         "show": {},
     },
     "placeholders": {"enabled": False, "flash": False, "fill": "", "border": "", "text": "",
@@ -99,7 +101,8 @@ DEFAULTS = {
         "autoplay": "auto",
         "unmute_overlay": "visible",
     },
-    "localize": {"wayback_hosts": [], "popups": "keep"},
+    "localize": {"wayback_hosts": [], "popups": "keep", "not_own": []},
+    "unlink": {"prefixes": []},
     "frames": {"enabled": True, "height": 26, "fill": "#000000", "fixed": []},
     "charset": {"default": "cp1252", "prefixes": {}},
     "compat": [],
@@ -120,6 +123,8 @@ DEFAULTS = {
         "match_type": "domain",
         "exclude": [],
         "store_only": [],
+        "more_stores": [],
+        "store": "",
     },
 }
 
@@ -158,6 +163,23 @@ class Site:
         for key, pad in (("start", "00000101000000"), ("end", "99991231235959")):
             v = str(self.cfg["official"][key]).replace("-", "")
             self.cfg["official"][key] = (v + pad[len(v):])[:14]
+        # [[official.sections]]: a folder with its own official dates, for
+        # example the pages of a second host in a [site] host_prefix folder.
+        for sec in self.cfg["official"]["sections"]:
+            for key, pad in (("start", "00000101000000"), ("end", "99991231235959")):
+                v = str(sec.get(key) or self.cfg["official"][key]).replace("-", "")
+                sec[key] = (v + pad[len(v):])[:14]
+
+    def official_for(self, path=None):
+        """(start, end) of the official dates for a path on our site. The
+        [[official.sections]] entry with the longest matching prefix wins."""
+        off = self.cfg["official"]
+        best = None
+        for sec in off["sections"] if path else ():
+            if path.startswith(sec["prefix"]) and (
+                    best is None or len(sec["prefix"]) > len(best["prefix"])):
+                best = sec
+        return (best["start"], best["end"]) if best else (off["start"], off["end"])
 
     def __getitem__(self, key):
         return self.cfg[key]
@@ -168,6 +190,13 @@ class Site:
     @property
     def id(self):
         return self.cfg["site"]["id"]
+
+    @property
+    def store_name(self):
+        """The folder of the site in the raw store: [download] store, else the
+        site ID. A second site of the same original site (for example a second
+        phase on a second host) can add to the folder of the first one."""
+        return self.cfg["download"]["store"] or self.cfg["site"]["id"]
 
     @property
     def public(self):
