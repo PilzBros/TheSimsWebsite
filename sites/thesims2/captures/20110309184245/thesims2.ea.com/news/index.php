@@ -237,7 +237,90 @@
 			<tr>
 				<td align="center" background="http://thesims2.ea.com/images/toolbar_generic_pod_bg.gif">
 		<div style="padding-left:30" align=left>
-<a href=/news/index.php?>Current</a> 
+<a href=/news/index.php?>Current</a> 1
+<br><a href=/news/index.php?dt1=2011-02>2011-02</a> 6
+<br><a href=/news/index.php?dt1=2011-01>2011-01</a> 14
+<br><a href=/news/index.php?dt1=2010-12>2010-12</a> 3
+<br><a href=/news/index.php?dt1=2010-11>2010-11</a> 7
+<br><a href=/news/index.php?dt1=2010-10>2010-10</a> 18
+<br><a href=/news/index.php?dt1=2010-09>2010-09</a> 10
+<br><a href=/news/index.php?dt1=2010-08>2010-08</a> 18
+<br><a href=/news/index.php?dt1=2010-07>2010-07</a> 8
+<br><a href=/news/index.php?dt1=2010-06>2010-06</a> 10
+<br><a href=/news/index.php?dt1=2010-05>2010-05</a> 8
+<br><a href=/news/index.php?dt1=2010-04>2010-04</a> 12
+<br><a href=/news/index.php?dt1=2010-03>2010-03</a> 14
+<br><a href=/news/index.php?dt1=2010-02>2010-02</a> 11
+<br><a href=/news/index.php?dt1=2010-01>2010-01</a> 11
+<br><a href=/news/index.php?dt1=2009-12>2009-12</a> 10
+<br><a href=/news/index.php?dt1=2009-11>2009-11</a> 20
+<br><a href=/news/index.php?dt1=2009-10>2009-10</a> 14
+<br><a href=/news/index.php?dt1=2009-09>2009-09</a> 6
+<br><a href=/news/index.php?dt1=2009-08>2009-08</a> 12
+<br><a href=/news/index.php?dt1=2009-07>2009-07</a> 15
+<br><a href=/news/index.php?dt1=2009-06>2009-06</a> 12
+<br><a href=/news/index.php?dt1=2009-05>2009-05</a> 19
+<br><a href=/news/index.php?dt1=2009-04>2009-04</a> 15
+<br><a href=/news/index.php?dt1=2009-03>2009-03</a> 29
+<br><a href=/news/index.php?dt1=2009-02>2009-02</a> 15
+<br><a href=/news/index.php?dt1=2009-01>2009-01</a> 12
+<br><a href=/news/index.php?dt1=2008-12>2008-12</a> 9
+<br><a href=/news/index.php?dt1=2008-11>2008-11</a> 17
+<br><a href=/news/index.php?dt1=2008-10>2008-10</a> 10
+<br><a href=/news/index.php?dt1=2008-09>2008-09</a> 3
+<br><a href=/news/index.php?dt1=2008-08>2008-08</a> 5
+<br><a href=/news/index.php?dt1=2008-07>2008-07</a> 4
+<br><a href=/news/index.php?dt1=2008-06>2008-06</a> 8
+<br><a href=/news/index.php?dt1=2008-05>2008-05</a> 7
+<br><a href=/news/index.php?dt1=2008-04>2008-04</a> 10
+<br><a href=/news/index.php?dt1=2008-03>2008-03</a> 15
+<br><a href=/news/index.php?dt1=2008-02>2008-02</a> 20
+<br><a href=/news/index.php?dt1=2008-01>2008-01</a> 11
+<br><a href=/news/index.php?dt1=2007-12>2007-12</a> 4
+<br><a href=/news/index.php?dt1=2007-11>2007-11</a> 5
+<br><a href=/news/index.php?dt1=2007-10>2007-10</a> 13
+<br><a href=/news/index.php?dt1=2007-09>2007-09</a> 14
+<br><a href=/news/index.php?dt1=2007-08>2007-08</a> 12
+<br><a href=/news/index.php?dt1=2007-07>2007-07</a> 9
+<br><a href=/news/index.php?dt1=2007-06>2007-06</a> 6
+<br><a href=/news/index.php?dt1=2007-05>2007-05</a> 4
+<br><a href=/news/index.php?dt1=2007-04>2007-04</a> 12
+<br><a href=/news/index.php?dt1=2007-03>2007-03</a> 13
+<br><a href=/news/index.php?dt1=2007-02>2007-02</a> 11
+<br><a href=/news/index.php?dt1=2007-01>2007-01</a> 9
+<br><a href=/news/index.php?dt1=2006-12>2006-12</a> 13
+<br><a href=/news/index.php?dt1=2006-11>2006-11</a> 7
+<br><a href=/news/index.php?dt1=2006-10>2006-10</a> 22
+<br><a href=/news/index.php?dt1=2006-09>2006-09</a> 8
+<br><a href=/news/index.php?dt1=2006-08>2006-08</a> 14
+<br><a href=/news/index.php?dt1=2006-07>2006-07</a> 7
+<br><a href=/news/index.php?dt1=2006-06>2006-06</a> 8
+<br><a href=/news/index.php?dt1=2006-05>2006-05</a> 9
+<br><a href=/news/index.php?dt1=2006-04>2006-04</a> 6
+<br><a href=/news/index.php?dt1=2006-03>2006-03</a> 17
+<br><a href=/news/index.php?dt1=2006-02>2006-02</a> 25
+<br><a href=/news/index.php?dt1=2006-01>2006-01</a> 13
+<br><a href=/news/index.php?dt1=2005-12>2005-12</a> 10
+<br><a href=/news/index.php?dt1=2005-11>2005-11</a> 17
+<br><a href=/news/index.php?dt1=2005-10>2005-10</a> 16
+<br><a href=/news/index.php?dt1=2005-09>2005-09</a> 17
+<br><a href=/news/index.php?dt1=2005-08>2005-08</a> 13
+<br><a href=/news/index.php?dt1=2005-07>2005-07</a> 11
+<br><a href=/news/index.php?dt1=2005-06>2005-06</a> 14
+<br><a href=/news/index.php?dt1=2005-05>2005-05</a> 13
+<br><a href=/news/index.php?dt1=2005-04>2005-04</a> 19
+<br><a href=/news/index.php?dt1=2005-03>2005-03</a> 22
+<br><a href=/news/index.php?dt1=2005-02>2005-02</a> 30
+<br><a href=/news/index.php?dt1=2005-01>2005-01</a> 14
+<br><a href=/news/index.php?dt1=2004-12>2004-12</a> 15
+<br><a href=/news/index.php?dt1=2004-11>2004-11</a> 17
+<br><a href=/news/index.php?dt1=2004-10>2004-10</a> 13
+<br><a href=/news/index.php?dt1=2004-09>2004-09</a> 24
+<br><a href=/news/index.php?dt1=2004-08>2004-08</a> 12
+<br><a href=/news/index.php?dt1=2004-07>2004-07</a> 12
+<br><a href=/news/index.php?dt1=2004-06>2004-06</a> 9
+<br><a href=/news/index.php?dt1=2004-05>2004-05</a> 8
+<br><a href=/news/index.php?dt1=2004-04>2004-04</a> 5
 <br><a href=/news/index.php?dt1=all>All</a> </div>				</td>
 			</tr>
 			<tr>
@@ -345,7 +428,28 @@
 					<div class="wrap" style="width:450px;">
 						<table border='0' cellspacing='0' cellpadding='10'>
 							<!-- BEGIN CONTENT -->
-														<!-----END CONTENT ----->
+							<tr>  <td width=440 colspan=5><div class="NewsDate">Thursday  February  24, 2011</div>
+<div  class="NewsTitle">The Sims Youtube Nostalgia Giveaway!</div>
+<div class="NewsStory">Subscribe and comment on the Machinima Artist Spotlight Faalq - Kokoro (Heart) video for a chance to receive one of 2 nostalgia packages!
+<BR>
+<span class="Link">::</span> <a href="http://www.youtube.com/watch?v=XZOTdmhxwCc" class="Link" target="new">Watch and Comment</a> </div>
+
+</td></tr>
+<tr><td colspan=2 align=center class=dash_game>- - - -</td></tr><tr>  <td width=440 colspan=5><div class="NewsDate">Wednesday February  23, 2011</div>
+<div  class="NewsTitle">Community Spotlight Interview: jisgr8</div>
+<div class="NewsStory">Castles, contemporaries, Victorians, and more! Read our latest Community Spotlight Interview with jisgr8 and get inside the mind of this amazing builder!
+<BR>
+<span class="Link">::</span> <a href="http://www.thesims3.com/community_spotlight_jisgr8" class="Link" target="new">Read the interview</a></div>
+
+</td></tr>
+<tr><td colspan=2 align=center class=dash_game>- - - -</td></tr><tr>  <td width=440 colspan=5><div class="NewsDate">Thursday  February  17, 2011</div>
+<div  class="NewsTitle">Join the Beta - Play The Sims 3 Instantly!</div>
+<div class="NewsStory">Join The Sims 3 Beta today, click the link below to Play Now!
+<BR>
+<span class="Link">::</span> <a href="http://www.thesims3.com/trial" class="Link" target="new">Play now</a></div>
+
+</td></tr>
+<tr><td colspan=2 align=center class=dash_game>- - - -</td></tr>							<!-----END CONTENT ----->
 						</table>
 					</div>
 					</td>
@@ -498,7 +602,7 @@
 				<tr>
 					<td align="center" class="LegalFooter"><br>
 					<a href="http://www.macromedia.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash" target="_new">This site requires Flash 7</a><br>
-						<a href="http://www.ea.com/global/legal/legalnotice.jsp" class="Footer" target="_new">&copy;2012 Electronic Arts Inc. All rights reserved.</a><br>
+						<a href="http://www.ea.com/global/legal/legalnotice.jsp" class="Footer" target="_new">&copy;2011 Electronic Arts Inc. All rights reserved.</a><br>
 						<a href="http://www.ea.com/global/legal/legalnotice.jsp" class="Footer" target="_blank">Legal Notices</a> | <a href="http://www.ea.com/global/legal/tos.jsp" class="Footer" target="_blank" >Terms of Service</a> | <a href="http://www.ea.com/global/legal/privacy.jsp" class="Footer" target="_blank">Privacy Policy</a> | <a href="http://www.ea.com/global/popups/piracy.jsp" class="Footer" target="_new">Piracy</a> | <a href="/help/sitemap.php" class="Footer">Sitemap</a>
 					</td>
 				</tr>

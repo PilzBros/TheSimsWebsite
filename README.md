@@ -25,6 +25,15 @@ Maxis developed The Sims and The Sims 2. Electronic Arts published them. Electro
 - This site has phase 1: the news, the About The Sims pages, the comic strips, Get Cool Stuff, events, support and downloads. The Exchange (families, lots, Teleport) and the user albums are not in this site. [MISSING.md](sites/thesims/MISSING.md) tells what is not in the site, and why.
 - Three files are too large for Cloudflare Pages (25 MiB for each file): `us/will/GDC2001.zip` and two Bustin' Out CD files. They are in `media/`, and the links go to their Wayback copies.
 
+## The Sims 2 site (`thesims2`)
+
+- The site has the pages of `thesims2.ea.com` from November 2003 to January 2013. From February 2013, the address sent the visitor to other EA sites.
+- This site has phase 1: the about pages, the news, Get Cool Stuff, the updates, help and the screenshots. The BBS, The Exchange and MySimPage are not in this site. [MISSING.md](sites/thesims2/MISSING.md) tells what is not in the site, and why.
+- Each page shows only its latest real capture. This site has no PAGE HISTORY bar, because the older versions are too many files for Cloudflare Pages. The older versions are in `sites/thesims2/archive/thesims2-older-versions.7z.001`. This folder is not deployed. Its README tells how to unpack it.
+- From October 2011, the news list of `/news/` is empty in all captures. Thus, `/news/` shows the capture of March 2011 (`[versions] show` in `site.toml`).
+- The Internet Archive also has addresses with `//` (for example `thesims2.ea.com//`). The site uses them as the same page as the address with `/`.
+- 17 files are too large for Cloudflare Pages (25 MiB for each file), for example videos and game patches. They are in `media/`, and the links go to their Wayback copies.
+
 ## Repo layout
 
 ```

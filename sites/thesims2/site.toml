@@ -87,6 +87,7 @@ not_real_text = []                    # page text of captures that are not real 
 min_text_chars = 200
 redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
 exclude = []                          # path prefixes with no history (forums)
+show = { "/news/" = "20110309184245" }  # from October 2011 the news list of /news/ is empty; this is the last capture with the list
 alias_patterns = [['/{2,}', '/']]     # "//" in an address is "/": "thesims2.ea.com//" is the home page; else it writes over index.html
 index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
 
