@@ -51,12 +51,18 @@ class Indexer:
         self.history = {rel: page for rel, (page, _v) in full.items()}
         self.history_versions = {rel: v for rel, (_page, v) in full.items()}
         self.patterns = site["seo"]["noindex"]
+        self.dynamic = site["seo"].get("dynamic") or []
         # The latest version of each page (see original_url).
         self.latest = {p["page"]: versions.main_version(site, p)
                        for p in versions.load_pages(site) if p.get("versions")}
 
     def kind(self, rel, text):
-        """'shim', 'noindex', 'history' or 'index'."""
+        """'shim', 'noindex', 'history', 'dynamic' or 'index'.
+
+        A 'dynamic' page shows different content for each query string (for
+        example a viewer page that loads JSON data). It is indexed, but it
+        has no static canonical address and it is not in the sitemap; the
+        site lists its addresses in [seo] sitemap_extra."""
         work = BLOCK_RE.sub("", text)
         if is_redirect_shim(work) or is_archived_redirect(work):
             return "shim"
@@ -64,10 +70,18 @@ class Indexer:
             return "history"
         if NOINDEX_RE.search(work):
             return "noindex"
-        for pat in self.patterns:
-            if rel == pat or rel.endswith("/" + pat) or (pat.endswith("/") and rel.startswith(pat)):
-                return "noindex"
+        if matches(rel, self.patterns):
+            return "noindex"
+        if matches(rel, self.dynamic):
+            return "dynamic"
         return "index"
+
+
+def matches(rel, patterns):
+    for pat in patterns:
+        if rel == pat or rel.endswith("/" + pat) or (pat.endswith("/") and rel.startswith(pat)):
+            return True
+    return False
 
 
 def visible_text(text):
@@ -184,10 +198,11 @@ def build_block(site, rel, url, title, description, robots, canonical, version=N
         "@type": "WebPage",
         "name": title,
         "description": description,
-        "url": canonical,
         "inLanguage": lang,
         "isPartOf": {"@type": "WebSite", "name": seo["site_name"], "url": base + "/"},
     }
+    if canonical:
+        ld["url"] = canonical
     based = original_url(site, rel, version, latest)
     if based:
         ld["isBasedOn"] = based
@@ -211,13 +226,13 @@ def build_block(site, rel, url, title, description, robots, canonical, version=N
     lines = [
         START,
         '<meta name="description" content="%s">' % esc(description),
-        '<link rel="canonical" href="%s">' % esc(canonical),
+    ] + (['<link rel="canonical" href="%s">' % esc(canonical)] if canonical else []) + [
         '<meta name="robots" content="%s">' % robots,
         '<meta property="og:type" content="website">',
         '<meta property="og:site_name" content="%s">' % esc(seo["site_name"]),
         '<meta property="og:title" content="%s">' % esc(title),
         '<meta property="og:description" content="%s">' % esc(description),
-        '<meta property="og:url" content="%s">' % esc(canonical),
+    ] + (['<meta property="og:url" content="%s">' % esc(canonical)] if canonical else []) + [
     ]
     if image:
         lines.append('<meta property="og:image" content="%s">' % esc(image))
@@ -267,6 +282,8 @@ def process(site, indexer, path, rel, check):
         robots = "noindex, follow"
     elif kind == "noindex":
         robots = "noindex, follow"
+    elif kind == "dynamic":
+        canonical = None  # the page script sets it for each query string
     description = describe(site, rel, title if title != name else "", original)
     full_title = title + suffix if title != name else name
     block = build_block(site, rel, url, full_title, description, robots, canonical,

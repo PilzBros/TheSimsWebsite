@@ -23,6 +23,14 @@ the link goes to "/". For another host, the link goes to the same path on that
 host when linkmap.d/<host>.paths lists the path (or when there is no list), and
 to that host's home page when the list does not have the path.
 
+[crosslinks] files_on names sister sites that have files (images, styles)
+that this site's pages use, for example when one original site is on two of
+our sites. A link with no host ("/userdata/a.jpg" or "img/a.gif") to a file
+that this site does not have goes to the same path on such a site, when the
+link map sends that address (on one of this site's original hosts) to it and
+its .paths list has the path (or when there is no list). The requisites tool
+does not index these files.
+
 A line of a .paths file can also be "<address><TAB><page>": another address
 of a page (see [versions] alias_files). A link to that address goes to the
 page. Entry fields for another host:
@@ -37,6 +45,7 @@ Usage:
 import json
 import os
 import re
+import urllib.parse
 
 from wsk import config
 from wsk.versions import ALIAS_MAP
@@ -50,6 +59,12 @@ except ImportError:  # pragma: no cover
 ATTR_RE = re.compile(
     r"""(?P<lead>\b(?:href|src|action|background)\s*=\s*(?P<q>["']?))"""
     r"""(?P<url>(?:https?:)?//(?:www\.)?(?P<host>[a-z0-9.-]+)(?::80)?(?P<path>/[^"'\s>]*)?)""",
+    re.IGNORECASE)
+BASE_RE = re.compile(r"""<base\b[^>]*\bhref\s*=\s*["']([^"']+)["']""", re.IGNORECASE)
+# A link with no host: root-relative ("/a.gif") or relative ("img/a.gif").
+LOCAL_RE = re.compile(
+    r"""(?P<lead>\b(?:href|src|background)\s*=\s*(?P<q>["']?))"""
+    r"""(?P<url>(?![a-z][a-z0-9+.-]*:|//|#|\?)[^"'\s>]+)""",
     re.IGNORECASE)
 
 
@@ -124,6 +139,30 @@ def live_entries(site, entries):
     except (KeyError, TypeError):
         extra = set()
     return [e for e in entries if e["live"] or e["to"].lower() in extra]
+
+
+def files_on_entries(site, entries):
+    """The link map entries to the hosts in [crosslinks] files_on."""
+    try:
+        hosts = {h.lower() for h in site["crosslinks"].get("files_on", [])}
+    except (KeyError, TypeError):
+        hosts = set()
+    return [e for e in entries if e["to"].lower() in hosts]
+
+
+def sister_host(site, entries, host, path):
+    """The host of another of our sites in "entries" that has host + path (the
+    entry with the longest path_prefix), else None."""
+    own = site["site"]["host"].lower()
+    host = (host or "").lower().removeprefix("www.")
+    best = None
+    for e in entries:
+        if e["from"] == host and (path or "/").lower().startswith(e["path_prefix"].lower()):
+            if best is None or len(e["path_prefix"]) > len(best["path_prefix"]):
+                best = e
+    if best is None or best["to"].lower() == own:
+        return None
+    return best["to"].lower()
 
 
 REDIRECT_START = "# crosslinks:start"
@@ -220,6 +259,9 @@ class Mapper:
         self.own = site["site"]["host"].lower()
         self.entries = live_entries(site, entries)
         self.own_paths = served_paths(site.public)
+        self.public = site.public
+        self.file_entries = files_on_entries(site, entries)
+        self.orig_hosts = [h.lower().removeprefix("www.") for h in site["site"].get("original_hosts", [])]
         self.paths = {}
         # Wayback links for missing pages of another site: the capture
         # nearest to the end of this site's official dates.
@@ -238,6 +280,28 @@ class Mapper:
                 if best is None or len(e["path_prefix"]) > len(best["path_prefix"]):
                     best = e
         return best
+
+    def sister_file(self, path):
+        """For a path that this site does not serve: the address of that file
+        on a [crosslinks] files_on site, else None. The entry with the longest
+        path_prefix on any original host of this site wins."""
+        if not self.file_entries or has_path(self.own_paths, path):
+            return None
+        p = path.split("?", 1)[0].split("#", 1)[0]
+        best = None
+        for e in self.file_entries:
+            if e["from"] in self.orig_hosts and p.lower().startswith(e["path_prefix"].lower()):
+                if best is None or len(e["path_prefix"]) > len(best["path_prefix"]):
+                    best = e
+        if best is None or best["to"].lower() == self.own:
+            return None
+        to = best["to"].lower()
+        if to not in self.paths:
+            self.paths[to] = load_paths(to)
+        known = self.paths[to]
+        if known is not None and known_target(known, p) is None:
+            return None
+        return "https://%s%s" % (to, best.get("to_prefix", "") + path)
 
     def target(self, host, path):
         path = path or "/"
@@ -286,6 +350,25 @@ def process(mapper, path, check, stats):
         return m.group("lead") + new
 
     new = ATTR_RE.sub(swap, original)
+    if mapper.file_entries and not path.lower().endswith(".js"):
+        # Links with no host, to files on a [crosslinks] files_on site.
+        base = "/" + os.path.relpath(path, mapper.public).replace(os.sep, "/")
+        b = BASE_RE.search(new)
+        if b and b.group(1).startswith("/"):
+            base = b.group(1)
+
+        def swap_local(m):
+            ref = m.group("url")
+            full = urllib.parse.urljoin(base, ref)
+            if not full.startswith("/"):
+                return m.group(0)
+            target = mapper.sister_file(full)
+            if target is None:
+                return m.group(0)
+            stats["files"] = stats.get("files", 0) + 1
+            return m.group("lead") + target
+
+        new = LOCAL_RE.sub(swap_local, new)
     if new == original:
         return "unchanged"
     if not check:
@@ -331,6 +414,8 @@ def main():
     report("crosslinks", "checked" if args.check else "processed", counts)
     print("  scripts: %d (changed: %d)" % (sum(js.values()), js.get("updated", 0)))
     print("  links changed: %d (live hosts: %s)" % (stats["links"], live))
+    if mapper.file_entries:
+        print("  links to files on files_on sites: %d" % stats.get("files", 0))
     print("  _redirects rules for folders of other sites: %d" % len(rules))
     print("  404 script for folders that two sites share: %d entries" % len(folders))
 

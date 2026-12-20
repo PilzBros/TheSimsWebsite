@@ -69,7 +69,8 @@ live = false
 
 # The SimExchange of SimCity 3000 Unlimited (2000 to 2004) is on two sites,
 # because it has more files than one site can have. The 2001 search
-# (/us/simexchange/results/*.phtml) is on simexchange2001. The other
+# (/us/simexchange/results/*.phtml, but not cityalbum.phtml and
+# buildinginfo.phtml) is on simexchange2001. The other
 # SimExchange pages, the Online Building Exchange, Teleport, MySimPage and
 # the player files (/sc_exchange/, /userdata/) are on simexchange. The official
 # downloads (/us/simexchange/downloads/) are on the SimCity 3000 Unlimited
@@ -78,7 +79,7 @@ live = false
 from = "simcity3000unlimited.ea.com"
 path_prefix = "/us/simexchange/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.ea.com"
@@ -90,61 +91,73 @@ live = true
 from = "simcity3000unlimited.ea.com"
 path_prefix = "/us/simexchange/results/"
 to = "simexchange2001.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.ea.com"
 path_prefix = "/us/simexchange/results/results.php"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.ea.com"
 path_prefix = "/us/simexchange/results/manage_assets.php"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
+
+[[link]]
+from = "simcity3000unlimited.ea.com"
+path_prefix = "/us/simexchange/results/cityalbum.phtml"
+to = "simexchange.pilzbros.com"
+live = true
+
+[[link]]
+from = "simcity3000unlimited.ea.com"
+path_prefix = "/us/simexchange/results/buildinginfo.phtml"
+to = "simexchange.pilzbros.com"
+live = true
 
 [[link]]
 from = "simcity3000unlimited.ea.com"
 path_prefix = "/us/simexchange/results/detail/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.ea.com"
 path_prefix = "/us/buildframes.phtml"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.ea.com"
 path_prefix = "/mysimpage/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.ea.com"
 path_prefix = "/obe/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.ea.com"
 path_prefix = "/teleport/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.ea.com"
 path_prefix = "/sc_exchange/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.com"
 path_prefix = "/us/simexchange/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.com"
@@ -156,37 +169,49 @@ live = true
 from = "simcity3000unlimited.com"
 path_prefix = "/us/simexchange/results/"
 to = "simexchange2001.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.com"
 path_prefix = "/us/simexchange/results/results.php"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.com"
 path_prefix = "/us/simexchange/results/manage_assets.php"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
+
+[[link]]
+from = "simcity3000unlimited.com"
+path_prefix = "/us/simexchange/results/cityalbum.phtml"
+to = "simexchange.pilzbros.com"
+live = true
+
+[[link]]
+from = "simcity3000unlimited.com"
+path_prefix = "/us/simexchange/results/buildinginfo.phtml"
+to = "simexchange.pilzbros.com"
+live = true
 
 [[link]]
 from = "simcity3000unlimited.com"
 path_prefix = "/us/simexchange/results/detail/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000unlimited.com"
 path_prefix = "/us/buildframes.phtml"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity.ea.com"
 path_prefix = "/us/simexchange/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity.ea.com"
@@ -198,43 +223,55 @@ live = true
 from = "simcity.ea.com"
 path_prefix = "/us/simexchange/results/"
 to = "simexchange2001.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity.ea.com"
 path_prefix = "/us/simexchange/results/results.php"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity.ea.com"
 path_prefix = "/us/simexchange/results/manage_assets.php"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
+
+[[link]]
+from = "simcity.ea.com"
+path_prefix = "/us/simexchange/results/cityalbum.phtml"
+to = "simexchange.pilzbros.com"
+live = true
+
+[[link]]
+from = "simcity.ea.com"
+path_prefix = "/us/simexchange/results/buildinginfo.phtml"
+to = "simexchange.pilzbros.com"
+live = true
 
 [[link]]
 from = "simcity.ea.com"
 path_prefix = "/us/simexchange/results/detail/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity.ea.com"
 path_prefix = "/us/buildframes.phtml"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity.ea.com"
 path_prefix = "/userdata/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity.com"
 path_prefix = "/us/simexchange/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity.com"
@@ -246,31 +283,43 @@ live = true
 from = "simcity.com"
 path_prefix = "/us/simexchange/results/"
 to = "simexchange2001.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity.com"
 path_prefix = "/us/simexchange/results/results.php"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity.com"
 path_prefix = "/us/simexchange/results/manage_assets.php"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
+
+[[link]]
+from = "simcity.com"
+path_prefix = "/us/simexchange/results/cityalbum.phtml"
+to = "simexchange.pilzbros.com"
+live = true
+
+[[link]]
+from = "simcity.com"
+path_prefix = "/us/simexchange/results/buildinginfo.phtml"
+to = "simexchange.pilzbros.com"
+live = true
 
 [[link]]
 from = "simcity.com"
 path_prefix = "/us/simexchange/results/detail/"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcity.com"
 path_prefix = "/us/buildframes.phtml"
 to = "simexchange.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcitysocieties.ea.com"
@@ -313,6 +362,49 @@ live = false
 from = "zootycoon.com"
 to = "zootycoon2.pilzbros.com"
 live = false
+
+# The Official Zoo Tycoon Forum (2006 to 2013). The forum had many addresses
+# for one thread page; the .paths list gives the page of each address.
+# An address that the site does not have goes to its Wayback Machine copy.
+[[link]]
+from = "forums.zootycoon.com"
+to = "forums.zootycoon2.pilzbros.com"
+case_insensitive = true
+missing = "wayback"
+live = true
+
+# Four Zoo Tycoon fan forums (2001 to 2010) on one site. The "Fan Sites" page
+# of the official site linked to them. Magician's Spot also used /forums/, so
+# it is in /magicianspot/ on our host. An address that the site does not have
+# goes to its Wayback Machine copy.
+[[link]]
+from = "zoxaeus.com"
+path_prefix = "/ZTForums/"
+to = "fanforums.zootycoon.pilzbros.com"
+missing = "wayback"
+live = true
+
+[[link]]
+from = "zoo-tek.com"
+path_prefix = "/forums/"
+to = "fanforums.zootycoon.pilzbros.com"
+missing = "wayback"
+live = true
+
+[[link]]
+from = "x3.invisionfree.com"
+path_prefix = "/Zoo_People/"
+to = "fanforums.zootycoon.pilzbros.com"
+missing = "wayback"
+live = true
+
+[[link]]
+from = "zootycoon.magicianspot.com"
+path_prefix = "/forums/"
+to = "fanforums.zootycoon.pilzbros.com"
+to_prefix = "/magicianspot"
+missing = "wayback"
+live = true
 
 [[link]]
 from = "simthemepark.com"

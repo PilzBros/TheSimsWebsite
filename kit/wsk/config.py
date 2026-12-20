@@ -76,6 +76,8 @@ DEFAULTS = {
         "default_description": "",
         "history_description": "",
         "noindex": ["404.html"],
+        "dynamic": [],
+        "sitemap_extra": "",
         "game": {},
         "descriptions": [],
         "languages": [],
@@ -83,6 +85,7 @@ DEFAULTS = {
     "versions": {
         "max_versions": 50,
         "history": True,
+        "no_history": [],
         "volatile": [],
         "not_real_titles": [],
         "not_real_text": [],
@@ -106,7 +109,7 @@ DEFAULTS = {
     "frames": {"enabled": True, "height": 26, "fill": "#000000", "fixed": []},
     "charset": {"default": "cp1252", "prefixes": {}},
     "compat": [],
-    "crosslinks": {"enabled": True, "live": []},
+    "crosslinks": {"enabled": True, "live": [], "files_on": []},
     "contents": {"enabled": False, "path": "/contents/", "banner_link": True,
                  "sections": [], "labels": {}, "intro": ""},
     "checks": {

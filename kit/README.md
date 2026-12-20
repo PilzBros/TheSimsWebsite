@@ -166,7 +166,7 @@ The output goes into `sites/<site>/public`. The build does these steps. When a s
 | 3 | `versions` | Shows the latest capture on each page. Adds the PAGE HISTORY bar and the `/history/` pages. Makes redirect pages for the other addresses of a page (for example `default.asp`). |
 | 4 | `localize` | Changes links to the original host into links to our files. Sends links to pages outside the site and links to FTP files (`ftp://`) to the Wayback Machine. Adds `_headers` rules for `.php`, `.phtml`, `.asp`, `.aspx`, `.shtml`, `.jsp`, `.cfm`, `.pl` and `.cgi` pages. |
 | 4b | `contents` | When `[contents] enabled = true`: makes a page with a link to each recovered page. `[contents] intro` replaces the text below the heading. The top bar of the archive notice gets the buttons **HOME** and **ALL PAGES**. Use it when the menu of the old site is a lost Flash movie. |
-| 5 | `sitemap` | Makes `sitemap.xml` and `robots.txt`. Each address is the one that Cloudflare Pages serves with a 200: `/a/b` for `a/b.html`, `/a/` for `a/index.html`. |
+| 5 | `sitemap` | Makes `sitemap.xml` and `robots.txt`. Each address is the one that Cloudflare Pages serves with a 200: `/a/b` for `a/b.html`, `/a/` for `a/index.html`. It adds the paths of `[seo] sitemap_extra`. With more than 45,000 addresses, it writes `sitemap-1.xml`, `sitemap-2.xml`, ... and `sitemap.xml` is a sitemap index. |
 | 6 | `seo` | Adds the description, canonical address, Open Graph, Twitter, hreflang and JSON-LD tags. The addresses have no `.html`, as in the sitemap. |
 | 7 | `crosslinks` | Changes links to original hosts into links to our live sites. |
 | 7b | `placeholders` | Shows a box with the alt text for each image that was not archived. Only when `[placeholders] enabled = true`. |
@@ -209,6 +209,15 @@ The preview obeys the `/*.<ext>` Content-Type rules in `_headers`, the `_redirec
 
 The free plan allows 20,000 files for each site and 25 MiB for each file. Put files larger than 25 MiB in `media/` and link them to the Wayback copy.
 
+## Pages that read data
+
+Some sites have viewer pages that show different data for each query string, for example `/bbs/thread/?id=123`. The page loads the data with a script. For these pages:
+
+- Put the page files in `[seo] dynamic`, for example `dynamic = ["bbs/thread/index.html"]`. The `seo` step does not give them a canonical address or `og:url`, because all query strings would then point to one address. The page script must set the canonical address for each query string.
+- Put the addresses in a text file in the site folder and give its name in `[seo] sitemap_extra`. Write one path on each line, for example `/bbs/thread/?id=123`. Lines that start with `#` are comments. The `sitemap` step adds these addresses to the sitemap.
+- The bare page (with no query string) is not in the sitemap.
+- `seo_check` fails when a dynamic page has a static canonical address or `og:url`, and when a path in `sitemap_extra` is not an indexable or dynamic page.
+
 ## Page versions
 
 - Each page shows its latest *real* capture from the official dates of the site.
@@ -232,6 +241,7 @@ A large site can have too many versions for the 20,000-file limit of Cloudflare 
 
 - Each page shows only its latest real capture. There is no PAGE HISTORY bar and no `/history/` folder.
 - `make_versions` still writes all versions to `versions.json`, but it copies only the latest capture of each page into `captures/`. Add `--prune` to remove the other copies from `captures/`.
+- To show only the latest version in some folders, set `[versions] no_history` to their path prefixes, for example `["/exchange/", "/members/"]`. The pages in these folders show only their latest real capture. The other pages keep their PAGE HISTORY. Do not use `[versions] exclude` for this: a page in an `exclude` folder is not a page of the site.
 - To keep the older versions in the repo, pack them. The tool reads them from the raw store:
 
   ```bash
@@ -506,6 +516,7 @@ Old download pages often link to files on a different host, for example `downloa
 - A site can link to one of our hosts before it is live. Put the host in `[crosslinks] live` in `site.toml`, for example `live = ["zootycoon2.pilzbros.com"]`. Use this only for a sister site that is on its way.
 - When a live entry is a folder of this site's own original host (for example `microsoft.com/games/zootycoon/zoo2/` in the Zoo Tycoon site), the build also writes `_redirects` rules for that folder. Then a link that the build cannot change, for example a link in a Flash movie, also goes to the other site.
 - One original site can be on two of our sites, when it has more files than one site can have. Then one folder can have pages of both sites, for example `/ex/results/` on one site and `/ex/results/r.php` on the other. Give each part its own entry with a `path_prefix`, also the parts of this site. Put the other site in `[crosslinks] live` of each site. A `_redirects` rule is not possible for a folder that this site also serves. Thus `404.html` gets a small script: an address of the other site's part opens on the other site. The entries to this site's own host stop the script, also when they are not live, so that the two sites do not send an address to each other.
+- When the pages of one site use files (for example player images) that are on the other site, put the other site in `[crosslinks] files_on`. The `requisites` tool then does not index these files. The build changes a link with no host (`/userdata/a.jpg`) to a file that this site does not have into a link to the other site, when the link map sends that address to it. With `linkmap.d/<host>.paths` (`bash kit/wsk crosslinks <site> --export-paths` on the other site), only the files that the other site has get the new link. The other images show as placeholders.
 - A link goes to the same path on our host. When we do not have that page, the link goes to the home page of our host.
 - When two entries have the same host, the entry with the longer `path_prefix` is used. For example, `simcity.ea.com` with `path_prefix = "/us/"` goes to the SimCity 3000 Unlimited site, and all other paths of `simcity.ea.com` go to the SimCity 4 site. The `localize` step uses the same rule.
 - `to_prefix` puts the path in a folder of our host, for an original site that is in a folder (see [More than one original site on one host](#more-than-one-original-site-on-one-host)).
@@ -526,7 +537,7 @@ Each site has its settings in `sites/<site>/site.toml`. The template from `new_s
 | `[rights]` | Rights holder, companies, Wayback link for the banner. |
 | `[theme]` | Colours, font and width of the banner and the PAGE HISTORY bar. |
 | `[banner]` | Label and era of the archive notice. |
-| `[seo]` | Site name, title suffix, share image, descriptions, game data, languages. |
+| `[seo]` | Site name, title suffix, share image, descriptions, game data, languages, `noindex` pages, `dynamic` pages and `sitemap_extra` (see below). |
 | `[versions]` | Version limit, history on or off, session-code patterns, markers of captures that are not real, aliases and content keys (forums). |
 | `[placeholders]` | On or off, and the colours of the boxes for images that were not archived. `[placeholders.menus]`: menus of links for lost Flash menus. |
 | `[flash]` | Address of the Ruffle script, and the Ruffle `autoplay` and `unmute_overlay` settings. Set `autoplay = "on"` and `unmute_overlay = "hidden"` when the menus of a site are Flash movies with sound. Without these settings, such a menu shows only a play button. |
