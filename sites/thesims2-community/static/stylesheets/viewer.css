@@ -25,3 +25,31 @@ body { background-color: #003062; margin: 0; }
 .profile-field { margin: 3px 0; }
 .profile-field b { color: #003062; }
 .note { color: #003062; font-size: 11px; }
+/* Lists, search, pager and grid of the full viewer. */
+.err { color: #B02000; font-weight: bold; }
+.search { margin: 4px 0 10px; }
+.search input[type=search] { width: 260px; font: 12px Verdana, Arial, sans-serif; }
+.search select, .search input[type=submit] { font: 12px Verdana, Arial, sans-serif; }
+.pager { margin: 8px 0; font-size: 11px; color: #003062; }
+.pager a { color: #021573; }
+table.list { width: 100%; border-collapse: collapse; margin: 4px 0 12px; }
+table.list th { background: #393C7F; color: #FFFFFF; text-align: left; padding: 3px 6px; font: bold 11px Arial, Helvetica, sans-serif; }
+table.list td { background: #B4BBFF; border-bottom: 1px solid #9299CD; padding: 3px 6px; vertical-align: top; overflow-wrap: anywhere; }
+table.list td.n { text-align: right; white-space: nowrap; }
+.ea-pod-body h2 { color: #003062; font: bold 14px Arial, Helvetica, sans-serif; margin: 14px 0 6px; }
+.ea-pod-body h2 a { color: #003062; }
+.tabs { margin: 0 0 8px; padding: 4px 6px; background: #B4BBFF; border: 1px solid #393C7F; }
+.grid { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0; }
+.grid .cell { width: 140px; background: #B4BBFF; border: 1px solid #393C7F; padding: 5px; text-align: center; overflow-wrap: anywhere; }
+.thumb { width: 130px; height: 98px; object-fit: contain; background: #003062; display: inline-block; }
+.nothumb { color: #9299CD; font-size: 10px; line-height: 98px; }
+.item-shot { width: 300px; max-height: 300px; object-fit: contain; background: #003062; }
+span.item-shot.nothumb { display: block; height: 120px; line-height: 120px; text-align: center; width: 300px; }
+.frame { background: #B4BBFF; border: 1px solid #393C7F; margin: 0 0 10px; padding: 6px; text-align: center; }
+.frame img { max-width: 100%; }
+.post-subject { font-weight: bold; color: #003062; margin-top: 2px; }
+.post-body blockquote { border-left: 3px solid #7380C4; margin: 4px 0 4px 6px; padding-left: 8px; }
+.ximg { font-size: 10px; }
+.source { color: #003062; font-size: 10px; margin-top: 10px; }
+ul.users { columns: 3; padding-left: 18px; }
+ul.types li { margin: 2px 0; }

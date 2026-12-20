@@ -1,6 +1,5 @@
 ---
 title: "MySimPage"
-type: "mysimpage"
-layout: "profile"
-viewer: "profile"
+description: "Player profiles and MySimPages of TheSims2.com, recovered from Internet Archive captures."
+viewer: "users"
 ---

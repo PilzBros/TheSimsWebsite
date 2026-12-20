@@ -1,6 +1,5 @@
 ---
 title: "Exchange item"
-type: "exchange"
-layout: "item"
+description: "An item of The Exchange of TheSims2.com, recovered from Internet Archive captures."
 viewer: "item"
 ---

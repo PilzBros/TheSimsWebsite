@@ -1,6 +1,5 @@
 ---
 title: "The Exchange"
-type: "exchange"
-layout: "list"
+description: "Sims, lots, stories, objects and pets from The Exchange of TheSims2.com, recovered from Internet Archive captures."
 viewer: "exchange"
 ---

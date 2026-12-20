@@ -1,6 +1,5 @@
 ---
 title: "BBS thread"
-type: "bbs"
-layout: "thread"
+description: "A thread of TheSims2.com BBS, recovered from Internet Archive captures."
 viewer: "thread"
 ---

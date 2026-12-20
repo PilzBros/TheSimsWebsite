@@ -36,10 +36,17 @@ Maxis developed The Sims and The Sims 2. Electronic Arts published them. Electro
 
 ## The Sims 2 community viewer (`thesims2-community`)
 
-- This site is the first part of phase 2. It has the EA look (logo, menu and colours of the old site) and reads JSON files for its text. JSON keeps the site under the Cloudflare file limit.
-- `scripts/make_sample.py` makes sample data from the raw store: a forum list, a thread list, three BBS threads, four Exchange items and one MySimPage profile. The full data layer is the next step.
-- The pages load the files in `static/data/`. The BBS thread page loads one JSON file for each thread.
-- The 7z of the older versions and the raw data are the same files as for the other sites.
+- This site shows the community parts of the old site: the message boards (BBS), The Exchange and MySimPage. It has the EA look (logo, menu and colours of the old site). It is for the host `thesims2-community.pilzbros.com`.
+- The text is in JSON files in `static/data/`. The pages load only the files that they need. Thus the site stays under the Cloudflare file limit.
+- `scripts/build_data.py` makes the JSON files and copies the Exchange images from the raw store:
+  `python3 sites/thesims2-community/scripts/build_data.py <raw store>/thesims2-community sites/thesims2-community`
+- The script joins all captures of a thread (all pages and all capture dates) into one thread. It removes scripts and unsafe HTML from the recovered posts. It does not change the words.
+- Data files:
+  - `data/bbs/forums.json`: the forums. `data/bbs/forum/<id>.json`: the thread list of a forum.
+  - `data/bbs/t/<abc>.json`: the threads whose ID starts with `abc`, with all posts.
+  - `data/exchange/<type>.json`: the item list of a type. `data/exchange/i/<type>-<n>.json`: the item details (asset ID modulo 64).
+  - `data/users/index.json`: the player names. `data/users/<n>.json`: profile, MySimPage, blog, guestbook, uploads and threads (player ID modulo 256).
+- The Exchange download files (`.sims2pack`) are not in the Internet Archive. The videos of MySimPage are only in the raw data release.
 
 ## Repo layout
 

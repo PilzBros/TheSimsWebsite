@@ -1,4 +1,4 @@
-baseURL = "https://thesims2.pilzbros.com/"
+baseURL = "https://thesims2-community.pilzbros.com/"
 languageCode = "en-us"
 title = "The Sims 2 Community Archive"
 disableKinds = ["taxonomy", "term", "RSS", "sitemap"]

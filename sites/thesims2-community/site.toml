@@ -6,7 +6,7 @@
 id = "thesims2-community"
 name = "The Sims 2 Community Archive"
 game = "The Sims 2"
-host = "thesims2.pilzbros.com"
+host = "thesims2-community.pilzbros.com"
 original_hosts = ["thesims2.ea.com", "bbs.thesims2.ea.com"]
 language = "en"
 hugo = true

@@ -1,6 +1,5 @@
 ---
 title: "The Sims 2 Forum (BBS)"
-type: "bbs"
-layout: "list"
-viewer: "threads"
+description: "The forums of TheSims2.com, recovered from Internet Archive captures."
+viewer: "forums"
 ---
