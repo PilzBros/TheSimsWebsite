@@ -1,0 +1,75 @@
+{
+ "capture": "20120910000917",
+ "forums": [
+  {
+   "name": "Welcome (TS2.com FAQ's)",
+   "threads": 1377,
+   "link": "start.php?openItemID=item.131,item.43,item.61,item.104,item.41,item.127"
+  },
+  {
+   "name": "Help",
+   "threads": null,
+   "link": "start.php?openItemID=root.1,item.61,item.104,item.41,item.127"
+  },
+  {
+   "name": "Technical & Gameplay Help",
+   "threads": 11875,
+   "link": "start.php?openItemID=item.21,root.1,item.61,item.104,item.41,item.127"
+  },
+  {
+   "name": "General Discussion",
+   "threads": 88035,
+   "link": "start.php?openItemID=item.2,item.43,item.61,item.104,item.41,item.127"
+  },
+  {
+   "name": "Expansion Pack Discussions",
+   "threads": null,
+   "link": "start.php?openItemID=root.1,item.43,item.104,item.41,item.127"
+  },
+  {
+   "name": "Expansion Pack Discussions",
+   "threads": 5891,
+   "link": "start.php?openItemID=item.226,root.1,item.43,item.104,item.41,item.127"
+  },
+  {
+   "name": "Stuff Pack Discussion",
+   "threads": null,
+   "link": "start.php?openItemID=root.1,item.43,item.61,item.41,item.127"
+  },
+  {
+   "name": "Stuff Pack Discussions",
+   "threads": 765,
+   "link": "start.php?openItemID=item.231,root.1,item.43,item.61,item.41,item.127"
+  },
+  {
+   "name": "Community Showcase",
+   "threads": null,
+   "link": "start.php?openItemID=root.1,item.43,item.61,item.104,item.127"
+  },
+  {
+   "name": "Community Creations",
+   "threads": 1653,
+   "link": "start.php?openItemID=item.170,root.1,item.43,item.61,item.104,item.127"
+  },
+  {
+   "name": "Archived Exchange Lots, Sims, Fansites & Stories",
+   "threads": 568,
+   "link": "start.php?openItemID=item.22,root.1,item.43,item.61,item.104,item.127"
+  },
+  {
+   "name": "Challenges and Contests",
+   "threads": null,
+   "link": "start.php?openItemID=root.1,item.43,item.61,item.104,item.41"
+  },
+  {
+   "name": "Game Challenges and Legacies",
+   "threads": 2246,
+   "link": "start.php?openItemID=item.128,root.1,item.43,item.61,item.104,item.41"
+  },
+  {
+   "name": "Archived Challenges and Contests",
+   "threads": 29,
+   "link": "start.php?openItemID=item.82,root.1,item.43,item.61,item.104,item.41"
+  }
+ ]
+}

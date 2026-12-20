@@ -1,0 +1,27 @@
+/* Community viewer styles. The EA colours and pods come from main.css and home.css. */
+body { background-color: #003062; margin: 0; }
+#ea { width: 983px; margin: 0 auto; }
+.ea-head td { vertical-align: bottom; }
+.ea-body { margin-top: 4px; }
+.ea-side { padding-right: 12px; }
+.ea-sidebox { background: #6874BB; border: 1px solid #393C7F; padding: 10px 8px; }
+.ea-sidebox a { display: block; margin-bottom: 8px; }
+.ea-main { vertical-align: top; }
+.ea-pod { width: 685px; margin: 0 0 14px 0; }
+.ea-pod-top { background: #9299CD; border-top: 2px solid #7380C4; padding: 4px 10px; font: bold 16px Arial, Helvetica, sans-serif; color: #003062; }
+.ea-pod-body { background: #9299CD; border-bottom: 2px solid #7380C4; padding: 8px 12px 12px; color: #000066; }
+.ea-pod-body a { color: #021573; font-weight: bold; }
+.ea-crumb { padding: 4px 0 8px; font-size: 11px; }
+.ea-crumb a { color: #F0EC9F; }
+.ea-title { margin: 0 0 6px; color: #003062; font: bold 16px Arial, Helvetica, sans-serif; }
+.ea-meta { color: #003062; font-size: 11px; margin-bottom: 6px; }
+.post { background: #B4BBFF; border: 1px solid #393C7F; margin: 0 0 10px; padding: 6px 8px; }
+.post-head { border-bottom: 1px solid #7380C4; padding-bottom: 3px; margin-bottom: 6px; }
+.post-author { font-weight: bold; color: #021573; }
+.post-date { color: #003062; font-size: 11px; }
+.post-body { color: #000066; line-height: 1.4; overflow-wrap: break-word; }
+.post-body img { max-width: 100%; }
+.item-shot { float: left; margin: 0 12px 6px 0; border: 1px solid #003062; }
+.profile-field { margin: 3px 0; }
+.profile-field b { color: #003062; }
+.note { color: #003062; font-size: 11px; }

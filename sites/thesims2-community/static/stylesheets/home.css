@@ -1,0 +1,354 @@
+body {
+	background-color: #003061;
+	background-image: url(/images/home/bg_top.gif);
+	background-repeat: no-repeat;
+	background-position: 34px 0px;
+	margin: 0 0;
+	padding: 0 0;
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	xfont-size: 12px;
+	color: #003062;
+}
+p {
+	margin: 0 0;
+	padding: 0 0;
+}
+h2 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: 18px;
+	color: #003062;
+	margin-top: 0px;
+	padding-top: 6px;
+	height: 30px;
+}
+#puck {
+	position: absolute;
+	left: 20px;
+	margin-top: 41px;
+	z-index: 3;
+}
+#nav {
+	position: absolute; 
+	left: 134; 
+	top: 26; 
+	z-index: 1;
+}
+#splash {
+	position: absolute;
+	left: 153px;
+	margin-top: 108px;
+}
+#topad {
+	position: absolute;
+	left: 668px;
+	margin-top: 126px;
+}
+#account {
+	position: absolute;
+	left: 37px;
+	margin-top: 200px;
+	width: 110px;
+	height: 417px;
+	font-weight: bold;
+	font-size: 13px;
+	color: white;
+	padding-top: 40px;
+}
+#account p {
+	margin: 0 0 0 12px;
+	padding: 0 0;
+}
+#account .screenname {
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: 12px;
+}
+#country {
+	background-image: url(/images/home/icon_globe_blue.gif);
+	background-position: top left;
+	background-repeat: no-repeat;
+	position: absolute;
+	margin-left: 45px;
+	margin-top: 580px;
+	width: 150px;
+	font-size: 12px;
+	padding-left: 37px;
+	padding-top: 3px;
+	height: 37px;
+}
+#countries {
+	background-image: url(/images/home/bg_countries.gif);
+	background-position: top left;
+	background-repeat: no-repeat;
+	position: absolute;
+	margin-left: 156px;
+	margin-top: 406px;
+	width: 164px;
+	height: 222px;
+	visibility: hidden;
+	z-index: 3;
+}
+#countries .closebox {
+	position: absolute;
+	left: 126px;
+	margin-top: 18px;
+}
+#flags {
+	padding-top: 46px;
+	margin-left: 25px;
+	width: 140px;
+}
+#flags img {
+	border: 0;
+}
+#community {
+	position: absolute;
+	left: 185px;
+	margin-top: 405px;
+	width: 392px;
+	height: 211px;
+	padding-top: 7px;
+	background-repeat: no-repeat;
+	background-position: 198px 10px;
+}
+#community.loggedout p {
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: 12px;
+}
+.pollTitle {
+	color: #003062;
+	font-weight: bold;
+	font-size: 10px;
+	width: 191px;
+	margin-bottom: 3px;
+}
+
+.pollQuestion, .pollAnswer, .pollVotes, .pollDv, .pollDiv {
+	color: #003062;
+	font-size: 10px;	
+}
+.pollVotes {
+	margin-bottom: 6px;
+}
+.pollSubmit input {
+	font-size: 10px;
+	margin-top: 3px;
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+}
+.pollQuestion input {
+	margin-top: -1px;
+	height: 19px;
+ 	vertical-align: middle;
+}
+#community table {
+	width: 191px;
+}
+#community table tr td {
+	vertical-align: middle;
+	
+}
+#community #exchange {
+	position: absolute;
+	top: 30px;
+	left: 220px;
+	font-weight: bold;
+	font-size: 10px;
+}
+#news {
+	position: absolute;
+	left: 580px;
+	margin-top: 405px;
+	width: 386px;
+	height: 211px;
+	padding-top: 7px;
+	font-weight: bold;
+	font-size: 10px;
+}
+#news .NewsDateHome {
+	font-weight: bold;
+	font-size: 10px;
+}
+.NewsTitleHome {
+	color: white;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: 12px;
+}
+.large {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+}
+#news .NewsStoryHome {
+	color: #003062;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+}
+#news #mainnews {
+	padding-top: 5px;
+	width: 200px;
+	height: 155px;
+	overflow: hidden;
+
+}
+#news #morenews {
+	position: absolute;
+	left: 230px;
+	top: 12px;
+	width: 148px;
+	height: 164px;
+	overflow: hidden;
+}
+#morenews .newsitem {
+	padding-left: 10px;
+	text-indent: -10px;
+	margin-bottom: 7px;
+	margin-top: 4px;
+}
+#news #subscribe {
+	position: absolute;
+	left: 230px;
+	top: 176px;
+}
+#thirdrow {
+	position: relative;
+	margin-left: 35px;
+	font-size: 10px;
+	margin-bottom: 10px;
+	width: 800px;
+	xborder: 1px dashed red;
+}
+#thirdrow td {
+	border-right: 3px solid #003061;
+}
+#purplepod {
+	background-image: url(/images/home/smallpod_purp_bg.gif);
+	background-position: 0px bottom;
+	background-repeat: no-repeat;
+	width: 275px;
+}
+#purplepod .content {
+	padding-left: 20px;
+	padding-right: 15px;
+	padding-bottom: 20px;
+}
+#bluepod {
+	background-image: url(/images/home/smallpod_blue_bg.gif);
+	background-position: 0px bottom;
+	background-repeat: no-repeat;
+	width: 365px;
+}
+#bluepod .content {
+	padding-left: 20px;
+	padding-right: 15px;
+	padding-bottom: 20px;
+}
+#tealpod {
+	background-image: url(/images/home/smallpod_teal_bg.gif);
+	background-position: 0px bottom;
+	background-repeat: no-repeat;
+	width: 294px;
+}
+#tealpod .content {
+	padding-left: 20px;
+	padding-right: 15px;
+	padding-bottom: 20px;
+}
+.tealinside {
+	width: 263px;
+	padding: 0 0;
+	margin: 0 0;
+	margin-left: -4px;
+	margin-top: 8px;
+}
+.tealinside .smalltop {
+	width: 263px;
+	height: 5px;
+	background-image: url(/images/home/tealpod_top.gif);
+	background-repeat: no-repeat;
+	line-height: 1px;
+	font-size: 1px;
+	padding: 0 0;
+}
+.tealinside .smallbot {
+	width: 263px;
+	height: 5px;
+	background-image: url(/images/home/tealpod_bot.gif);
+	background-repeat: no-repeat;
+	line-height: 1px;
+	font-size: 1px;
+	padding: 0 0;
+}
+.tealinside .smallcontent {
+	background-image: url(/images/home/tealpod_mid.gif);
+	background-repeat: repeat-y;
+	padding: 0 10px 0 10px;
+}
+.smallcontent div {
+	padding: 0 10px 0 10px;
+}
+.MedBlue {
+	font-weight: bold;
+	font-size: 13px;
+	color: white;
+}
+a, a.link {
+	color: #F0EC9F;
+	text-decoration: none;
+	font-weight: bold;
+}
+a.hover {
+	text-decoration: underline;
+}
+.Link {
+	color: #003062;
+	font-weight: bold;
+	font-size: 10px;
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+}
+.clear {
+	xfloat: right;
+	clear: both;
+	line-height: 1px;
+	font-size: 1px;
+	height: 1px;
+	border: 1px dashed red;
+}
+.LegalFooter a {
+	color: #336699;
+	font-size: 10px;
+	font-weight: normal;
+}
+.LegalFooter {
+	color: #336699;
+	font-size: 10px;
+	padding-bottom: 15px;
+}
+/*--------------- dropdown menu styles -----------------------*/
+#dropmenudiv {
+	margin-top: 3px;
+	position: absolute;
+	border: 1px solid #003062;
+	border-bottom-width: 0;
+	font:normal 12px Verdana;
+	line-height: 18px;
+	z-index: 3;
+	background-color: #FE5D2F;
+}
+					
+#dropmenudiv a {
+	color: white;
+	width: 100%;
+	display: block;
+	text-indent: 3px;
+	border-bottom: 1px solid #003062;
+	padding: 1px 0;
+	z-index: 4;
+	text-decoration: none;
+	font-weight: bold;
+}
+					
+#dropmenudiv a:hover {background-color: #5D96DD;z-index: 5;}
+/*--------------------------------------------------------------*/

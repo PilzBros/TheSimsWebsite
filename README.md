@@ -34,6 +34,13 @@ Maxis developed The Sims and The Sims 2. Electronic Arts published them. Electro
 - The Internet Archive also has addresses with `//` (for example `thesims2.ea.com//`). The site uses them as the same page as the address with `/`.
 - 17 files are too large for Cloudflare Pages (25 MiB for each file), for example videos and game patches. They are in `media/`, and the links go to their Wayback copies.
 
+## The Sims 2 community viewer (`thesims2-community`)
+
+- This site is the first part of phase 2. It has the EA look (logo, menu and colours of the old site) and reads JSON files for its text. JSON keeps the site under the Cloudflare file limit.
+- `scripts/make_sample.py` makes sample data from the raw store: a forum list, a thread list, three BBS threads, four Exchange items and one MySimPage profile. The full data layer is the next step.
+- The pages load the files in `static/data/`. The BBS thread page loads one JSON file for each thread.
+- The 7z of the older versions and the raw data are the same files as for the other sites.
+
 ## Repo layout
 
 ```

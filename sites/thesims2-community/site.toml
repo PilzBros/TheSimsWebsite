@@ -1,0 +1,77 @@
+# Settings of the site "thesims2-community" (The Sims 2 community viewer).
+# The viewer has the EA look and reads JSON files. Text that we write in
+# layouts must obey ASD-STE100 (see kit STE-CHECKLIST.md).
+
+[site]
+id = "thesims2-community"
+name = "The Sims 2 Community Archive"
+game = "The Sims 2"
+host = "thesims2.pilzbros.com"
+original_hosts = ["thesims2.ea.com", "bbs.thesims2.ea.com"]
+language = "en"
+hugo = true
+case_insensitive = false
+ignore_query = ["sssdmh", "sourceid"]
+origin = "http://www.thesims2.ea.com"
+
+[official]
+start = "2003-11-01"
+end = "2013-01-31"
+
+[paths]
+versions = "versions.json"
+captures = "captures"
+known_missing = "known_missing.txt"
+public = "public"
+
+[rights]
+holder = "Electronic Arts Inc."
+companies = ["Electronic Arts", "Maxis"]
+
+[theme]
+header_bg = "#393C7F"
+header_fg = "#FFFFFF"
+body_bg = "#9299CD"
+body_fg = "#000066"
+link = "#021573"
+accent = "#B02000"
+old_bg = "#F0EC9F"
+font = "Verdana,Arial,Helvetica,sans-serif"
+font_size = "8pt"
+width = "983px"
+
+[banner]
+label = ""
+era = "2003 to 2013"
+text = ""
+
+[seo]
+site_name = "The Sims 2 Community Archive"
+title_suffix = " | The Sims 2 Community Archive"
+image = "/images/logo_puck.gif"
+home_description = "The Sims 2 community archive: the BBS, The Exchange and MySimPage, rebuilt from Internet Archive captures."
+default_description = "The Sims 2 community archive, rebuilt from Internet Archive captures."
+noindex = ["404.html"]
+
+[seo.game]
+name = "The Sims 2"
+platform = "PC, Mac"
+date_published = "2004-09-14"
+developer = "Maxis"
+publisher = "Electronic Arts"
+
+[versions]
+max_versions = 50
+history = false
+show = {}
+index_to_dir = "if-page"
+
+[flash]
+ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
+
+[crosslinks]
+enabled = true
+
+[checks]
+max_files = 19000
+issue_ref_patterns = []
