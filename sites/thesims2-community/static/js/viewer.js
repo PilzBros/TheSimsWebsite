@@ -24,8 +24,38 @@
   function num(n) { return n == null ? "" : Number(n).toLocaleString("en-US"); }
   function el(id) { return document.getElementById(id); }
   function app(html) { el("app").innerHTML = html; }
-  function fail(e) { app("<p class=\"err\">" + esc(e.message || e) + "</p>"); }
-  function title(t) { document.title = t + " | " + SITE; var h = el("pod-title"); if (h) h.textContent = t; }
+  function fail(e) { noindex(); app("<p class=\"err\">" + esc(e.message || e) + "</p>"); }
+  function title(t) {
+    document.title = t + " | " + SITE;
+    var h = el("pod-title"); if (h) h.textContent = t;
+    setMeta("property", "og:title", document.title);
+    setMeta("name", "twitter:title", document.title);
+  }
+  // SEO tags of the pages that show different data for each "?id=". The build
+  // gives these pages no canonical address (see [seo] dynamic in site.toml).
+  function setMeta(attr, key, value) {
+    var m = document.head.querySelector("meta[" + attr + "=\"" + key + "\"]");
+    if (!m) { m = document.createElement("meta"); m.setAttribute(attr, key); document.head.appendChild(m); }
+    m.setAttribute("content", value);
+  }
+  function plain(html, max) {
+    var t = new DOMParser().parseFromString("<body>" + (html || "") + "</body>", "text/html").body.textContent || "";
+    t = t.replace(/\s+/g, " ").trim();
+    return t.length > max ? t.slice(0, max - 3).replace(/\s+\S*$/, "") + "..." : t;
+  }
+  function seo(query, description) {
+    var url = location.origin + location.pathname + (query ? "?" + query : "");
+    var c = document.head.querySelector("link[rel=canonical]");
+    if (!c) { c = document.createElement("link"); c.setAttribute("rel", "canonical"); document.head.appendChild(c); }
+    c.setAttribute("href", url);
+    setMeta("property", "og:url", url);
+    if (description) {
+      setMeta("name", "description", description);
+      setMeta("property", "og:description", description);
+      setMeta("name", "twitter:description", description);
+    }
+  }
+  function noindex() { setMeta("name", "robots", "noindex, follow"); }
   function crumb(parts) {
     var c = el("crumb");
     if (c) c.innerHTML = parts.map(function (p) { return p[1] ? "<a href=\"" + esc(p[1]) + "\">" + esc(p[0]) + "</a>" : esc(p[0]); }).join(" &gt; ");
@@ -165,6 +195,8 @@
     var id = param("id", "");
     get("/data/bbs/forum/" + encodeURIComponent(id) + ".json").then(function (d) {
       title(d.name);
+      seo("id=" + encodeURIComponent(id) + (pageNo() > 1 ? "&p=" + pageNo() : ""),
+        d.name + ": " + num(d.threads.length) + " threads of The Sims 2 forum (BBS) of TheSims2.com, recovered from the Internet Archive.");
       crumb([["Community Archive", "/"], ["BBS", "/bbs/"], [d.name, null]]);
       var list = rows(d.fields, d.threads), q = param("q", "");
       if (q) { var m = match(q); list = list.filter(function (t) { return m(t.title, t.author); }); }
@@ -182,6 +214,9 @@
       if (!t) throw new Error("The archive does not have this thread.");
       var f = d[1].forums.filter(function (x) { return x.id === t.dir; })[0];
       title(t.title);
+      var pg = pageNo(), first = t.posts[(pg - 1) * 50] || t.posts[0];
+      seo("id=" + id + (pg > 1 ? "&p=" + pg : ""),
+        plain((first[0] ? first[0] + ": " : "") + first[4], 155) || (t.title + ": a thread of The Sims 2 forum (BBS)."));
       crumb([["Community Archive", "/"], ["BBS", "/bbs/"], [f ? f.name : "Forum", f ? "/bbs/forum/?id=" + f.id : null], [t.title, null]]);
       var per = 50, page = pageNo(), posts = t.posts;
       var h = "<p class=\"ea-meta\">" + num(posts.length) + " posts" + (t.views != null ? " &middot; Read " + num(t.views) + " times" : "") + "</p>";
@@ -241,6 +276,8 @@
       if (!x) throw new Error("The archive does not have this item.");
       var tname = TYPES.filter(function (t) { return t[0] === x.type; })[0][1];
       title(x.title);
+      seo("id=" + id, plain(x.desc, 155) || (TYPE_NAME[x.type] + (x.creator ? " by " + x.creator[1] : "") +
+        " from The Exchange of TheSims2.com, recovered from the Internet Archive."));
       crumb([["Community Archive", "/"], ["The Exchange", "/exchange/"], [tname, "/exchange/?type=" + x.type], [x.title, null]]);
       var imgs = x.images || [];
       var h = "<div class=\"item\">" + (imgs.length ? "<a href=\"" + esc(imgs[0]) + "\">" + thumb(imgs[0], "item-shot") + "</a>" : thumb(null, "item-shot"));
@@ -296,6 +333,7 @@
       if (!u) throw new Error("The archive does not have data for this player.");
       var name = u.name || "Player " + id;
       title(name + "'s MySimPage");
+      seo("id=" + id, name + ": forum profile, MySimPage, Exchange uploads and forum threads from TheSims2.com, recovered from the Internet Archive.");
       crumb([["Community Archive", "/"], ["MySimPage", "/mysimpage/"], [name, null]]);
       var h = "";
       if (u.bbs) {

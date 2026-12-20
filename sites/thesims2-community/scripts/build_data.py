@@ -17,6 +17,7 @@ Output (in <site-folder>/static/):
     data/users/index.json           all known user names
     data/users/<n>.json             user details; n = user id modulo 256
     data/stats.json                 counts
+    ../sitemap-extra.txt            the viewer addresses for the sitemap
     sims2_exchange/...              the stored Exchange images, at their original paths
 """
 import argparse
@@ -570,13 +571,57 @@ def fcat(f):
     return f.get("category") or (" > ".join(crumb[:-1]) if len(crumb) > 1 else None)
 
 
+POSTS_PER_PAGE = 50  # the same number as in static/js/viewer.js
+
+
+def write_sitemap_extra(site_dir):
+    """Write sitemap-extra.txt: the address of each forum, thread (and each
+    later page of a long thread), Exchange item and player. The kit adds
+    these addresses to the sitemap ([seo] sitemap_extra in site.toml)."""
+    data = os.path.join(site_dir, "static", "data")
+    lines = ["# Addresses of the viewer pages for the sitemap. Made by scripts/build_data.py."]
+    with open(os.path.join(data, "bbs", "forums.json"), encoding="utf-8") as fh:
+        forums = json.load(fh)["forums"]
+    for f in sorted(forums, key=lambda x: int(x["id"])):
+        lines.append("/bbs/forum/?id=%s" % f["id"])
+    threads = {}
+    tdir = os.path.join(data, "bbs", "t")
+    for name in sorted(os.listdir(tdir)):
+        with open(os.path.join(tdir, name), encoding="utf-8") as fh:
+            for tid, t in json.load(fh).items():
+                threads[tid] = len(t["posts"])
+    for tid in sorted(threads):
+        lines.append("/bbs/thread/?id=%s" % tid)
+        pages = (threads[tid] + POSTS_PER_PAGE - 1) // POSTS_PER_PAGE
+        for p in range(2, pages + 1):
+            lines.append("/bbs/thread/?id=%s&p=%d" % (tid, p))
+    for typ in TYPES:
+        with open(os.path.join(data, "exchange", typ + ".json"), encoding="utf-8") as fh:
+            items = json.load(fh)["items"]
+        for row in sorted(items, key=lambda r: int(r[0].split("-")[1])):
+            lines.append("/exchange/item/?id=%s" % row[0])
+    with open(os.path.join(data, "users", "index.json"), encoding="utf-8") as fh:
+        users = json.load(fh)["users"]
+    for row in sorted(users, key=lambda r: int(r[0])):
+        if row[1]:
+            lines.append("/mysimpage/page/?id=%s" % row[0])
+    with open(os.path.join(site_dir, "sitemap-extra.txt"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
+    print("sitemap-extra.txt:", len(lines) - 1, "addresses", flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("store")
     ap.add_argument("site")
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--limit", type=int, default=0, help="test: parse only N of each kind")
+    ap.add_argument("--sitemap-only", action="store_true",
+                    help="only write sitemap-extra.txt from the JSON files in static/data")
     args = ap.parse_args()
+    if args.sitemap_only:
+        write_sitemap_extra(os.path.abspath(args.site))
+        return 0
     store = os.path.abspath(args.store)
     static = os.path.join(os.path.abspath(args.site), "static")
     cap_dir = os.path.join(store, "captures")
@@ -842,6 +887,7 @@ def main():
           "items": {t: len(v) for t, v in by_type.items()}, "users": len(all_ids),
           "userPages": len(out_users), "images": len(used) - big},
          os.path.join(data, "stats.json"))
+    write_sitemap_extra(os.path.abspath(args.site))
     if errors:
         print("errors:", len(errors))
         for e in errors[:20]:

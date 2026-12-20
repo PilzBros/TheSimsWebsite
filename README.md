@@ -46,6 +46,7 @@ Maxis developed The Sims and The Sims 2. Electronic Arts published them. Electro
   - `data/bbs/t/<abc>.json`: the threads whose ID starts with `abc`, with all posts.
   - `data/exchange/<type>.json`: the item list of a type. `data/exchange/i/<type>-<n>.json`: the item details (asset ID modulo 64).
   - `data/users/index.json`: the player names. `data/users/<n>.json`: profile, MySimPage, blog, guestbook, uploads and threads (player ID modulo 256).
+- Search engines: the viewer pages are `[seo] dynamic` in `site.toml`, so the build gives them no fixed canonical address. The page script sets the canonical address, title and description for each `?id=`. The script also writes `sitemap-extra.txt` with the address of each forum, thread, item and player. The kit puts these addresses in the sitemap (`sitemap.xml` is an index of `sitemap-1.xml` and `sitemap-2.xml`). To make only this file again: `python3 sites/thesims2-community/scripts/build_data.py - sites/thesims2-community --sitemap-only`.
 - The Exchange download files (`.sims2pack`) are not in the Internet Archive. The videos of MySimPage are only in the raw data release.
 
 ## Repo layout

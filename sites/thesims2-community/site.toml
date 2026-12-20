@@ -52,6 +52,10 @@ image = "/images/logo_puck.gif"
 home_description = "The Sims 2 community archive: the BBS, The Exchange and MySimPage, rebuilt from Internet Archive captures."
 default_description = "The Sims 2 community archive, rebuilt from Internet Archive captures."
 noindex = ["404.html"]
+# The viewer pages show different data for each "?id=". The page script sets
+# the canonical address. scripts/build_data.py writes sitemap-extra.txt.
+dynamic = ["bbs/forum/index.html", "bbs/thread/index.html", "exchange/item/index.html", "mysimpage/page/index.html"]
+sitemap_extra = "sitemap-extra.txt"
 
 [seo.game]
 name = "The Sims 2"
@@ -75,3 +79,40 @@ enabled = true
 [checks]
 max_files = 19000
 issue_ref_patterns = []
+
+# Descriptions of the viewer pages. The page script sets a better one for each "?id=".
+[[seo.descriptions]]
+exact = "bbs/index.html"
+text = "The forums of TheSims2.com (The Sims 2 BBS): 43 forums with 12,964 threads, recovered from Internet Archive captures."
+append_title = false
+
+[[seo.descriptions]]
+exact = "bbs/forum/index.html"
+text = "A forum of The Sims 2 BBS of TheSims2.com, recovered from Internet Archive captures."
+append_title = false
+
+[[seo.descriptions]]
+exact = "bbs/thread/index.html"
+text = "A thread of The Sims 2 BBS of TheSims2.com, recovered from Internet Archive captures."
+append_title = false
+
+[[seo.descriptions]]
+exact = "exchange/index.html"
+text = "Sims, lots, stories, objects and pets from The Exchange of TheSims2.com, recovered from Internet Archive captures."
+append_title = false
+
+[[seo.descriptions]]
+exact = "exchange/item/index.html"
+text = "An item of The Exchange of TheSims2.com, recovered from Internet Archive captures."
+append_title = false
+
+[[seo.descriptions]]
+exact = "mysimpage/index.html"
+text = "Players of TheSims2.com: forum profiles, MySimPages, Exchange uploads and forum threads, recovered from Internet Archive captures."
+append_title = false
+
+[[seo.descriptions]]
+exact = "mysimpage/page/index.html"
+text = "A player of TheSims2.com: forum profile, MySimPage, Exchange uploads and forum threads, recovered from Internet Archive captures."
+append_title = false
+
