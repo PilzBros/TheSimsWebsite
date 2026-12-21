@@ -31,13 +31,117 @@ live = true
 from = "maxis.com"
 path_prefix = "/games/simcity2000/"
 to = "simcity.pilzbros.com"
-live = false
+live = true
+
+# The SimCity hub also has the SimCity Classic, SCURK and SimClassics pages of
+# maxis.com.
+[[link]]
+from = "maxis.com"
+path_prefix = "/games/simcity/"
+to = "simcity.pilzbros.com"
+live = true
+
+[[link]]
+from = "maxis.com"
+path_prefix = "/games/scurk/"
+to = "simcity.pilzbros.com"
+live = true
+
+[[link]]
+from = "maxis.com"
+path_prefix = "/games/simclassics_3in1/"
+to = "simcity.pilzbros.com"
+live = true
+
+# The Maxis message boards of 1996 to 2000 are on the SimCity hub, in
+# /forums/<board>/. The hub has new addresses for the messages, so a link to a
+# board goes to the index page of that board.
+[[link]]
+from = "maxis.com"
+path_prefix = "/cgi-bin/copterbbs/"
+to = "simcity.pilzbros.com"
+to_prefix = "/forums/copterbbs"
+mode = "home"
+live = true
+
+[[link]]
+from = "maxis.com"
+path_prefix = "/cgi-bin/farmbbs/"
+to = "simcity.pilzbros.com"
+to_prefix = "/forums/farmbbs"
+mode = "home"
+live = true
+
+[[link]]
+from = "maxis.com"
+path_prefix = "/cgi-bin/golfbbs/"
+to = "simcity.pilzbros.com"
+to_prefix = "/forums/golfbbs"
+mode = "home"
+live = true
+
+[[link]]
+from = "maxis.com"
+path_prefix = "/cgi-bin/sc2000bbs/"
+to = "simcity.pilzbros.com"
+to_prefix = "/forums/sc2000bbs"
+mode = "home"
+live = true
+
+[[link]]
+from = "maxis.com"
+path_prefix = "/cgi-bin/scclassicbbs/"
+to = "simcity.pilzbros.com"
+to_prefix = "/forums/scclassicbbs"
+mode = "home"
+live = true
+
+[[link]]
+from = "maxis.com"
+path_prefix = "/cgi-bin/simantbbs/"
+to = "simcity.pilzbros.com"
+to_prefix = "/forums/simantbbs"
+mode = "home"
+live = true
+
+[[link]]
+from = "maxis.com"
+path_prefix = "/cgi-bin/streetsbbs/"
+to = "simcity.pilzbros.com"
+to_prefix = "/forums/streetsbbs"
+mode = "home"
+live = true
+
+[[link]]
+from = "maxis.com"
+path_prefix = "/cgi-bin/towerbbs/"
+to = "simcity.pilzbros.com"
+to_prefix = "/forums/towerbbs"
+mode = "home"
+live = true
+
+[[link]]
+from = "maxis.com"
+path_prefix = "/cgi-bin/WebX"
+to = "simcity.pilzbros.com"
+to_prefix = "/forums/maxis-forum"
+mode = "home"
+live = true
+
+# The SimCity 3000 Bulletin Board (1998 to 2000) is on the SimCity 3000 site,
+# in /forums/ with its original paths.
+[[link]]
+from = "maxis.com"
+path_prefix = "/cgi-bin/sc3000bbs/"
+to = "simcity3000.pilzbros.com"
+to_prefix = "/forums"
+live = true
 
 [[link]]
 from = "simcity.com"
 to = "simcity.pilzbros.com"
 mode = "home"
-live = false
+live = true
 
 [[link]]
 from = "simcity3000.com"
@@ -54,6 +158,11 @@ from = "simcity3000unlimited.ea.com"
 to = "simcity3000unlimited.pilzbros.com"
 live = true
 
+[[link]]
+from = "simcity3000.ea.com"
+to = "simcity3000unlimited.pilzbros.com"
+live = true
+
 # simcity.ea.com/us/ was the SimCity 3000 Unlimited site (2000 to 2001).
 # The other paths of the host are the SimCity 4 site (from 2002).
 [[link]]
@@ -65,7 +174,7 @@ live = true
 [[link]]
 from = "simcity.ea.com"
 to = "simcity4.pilzbros.com"
-live = false
+live = true
 
 # The SimExchange of SimCity 3000 Unlimited (2000 to 2004) is on two sites,
 # because it has more files than one site can have. The 2001 search
@@ -334,17 +443,30 @@ live = true
 [[link]]
 from = "thesims.com"
 to = "thesims.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "thesims.ea.com"
 to = "thesims.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "thesims2.ea.com"
 to = "thesims2.pilzbros.com"
-live = false
+live = true
+
+[[link]]
+from = "thesims2.com"
+to = "thesims2.pilzbros.com"
+live = true
+
+# The BBS of The Sims 2 is in the community viewer. The viewer has new
+# addresses, so a link to the BBS goes to the home page of the viewer.
+[[link]]
+from = "bbs.thesims2.ea.com"
+to = "thesims2-community.pilzbros.com"
+mode = "home"
+live = true
 
 [[link]]
 from = "microsoft.com"
@@ -356,12 +478,12 @@ live = true
 from = "microsoft.com"
 path_prefix = "/games/zootycoon/zoo2/"
 to = "zootycoon2.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "zootycoon.com"
 to = "zootycoon2.pilzbros.com"
-live = false
+live = true
 
 # The Official Zoo Tycoon Forum (2006 to 2013). The forum had many addresses
 # for one thread page; the .paths list gives the page of each address.
@@ -409,7 +531,7 @@ live = true
 [[link]]
 from = "simthemepark.com"
 to = "simthemepark.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "simcoaster.ea.com"
@@ -417,29 +539,34 @@ to = "simcoaster.pilzbros.com"
 live = false
 
 [[link]]
+from = "simcoaster.com"
+to = "simcoaster.pilzbros.com"
+live = false
+
+[[link]]
 from = "jakanddaxterlegend.com"
 to = "jak.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "naughtydog.com"
 path_prefix = "/jak_n_dax/"
 to = "jak.pilzbros.com"
 to_prefix = "/naughtydog"
-live = false
+live = true
 
 [[link]]
 from = "naughtydog.com"
 path_prefix = "/jak1/"
 to = "jak.pilzbros.com"
 to_prefix = "/naughtydog"
-live = false
+live = true
 
 [[link]]
 from = "jnd.scek.co.kr"
 to = "jak.pilzbros.com"
 to_prefix = "/korea"
-live = false
+live = true
 
 [[link]]
 from = "crashbandicoot.com"
@@ -449,7 +576,7 @@ live = false
 [[link]]
 from = "hauntedmansiongame.com"
 to = "hauntedmansion.pilzbros.com"
-live = false
+live = true
 
 [[link]]
 from = "maxis.com"

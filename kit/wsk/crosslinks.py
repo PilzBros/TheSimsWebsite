@@ -58,7 +58,9 @@ except ImportError:  # pragma: no cover
 
 ATTR_RE = re.compile(
     r"""(?P<lead>\b(?:href|src|action|background)\s*=\s*(?P<q>["']?))"""
-    r"""(?P<url>(?:https?:)?//(?:www\.)?(?P<host>[a-z0-9.-]+)(?::80)?(?P<path>/[^"'\s>]*)?)""",
+    # A host with another port (for example a chat server on :4080) is a
+    # different service, so the address must end after the host or :80.
+    r"""(?P<url>(?:https?:)?//(?:www\.)?(?P<host>[a-z0-9.-]+)(?::80)?(?=[/"'\s>?#]|$)(?P<path>/[^"'\s>]*)?)""",
     re.IGNORECASE)
 BASE_RE = re.compile(r"""<base\b[^>]*\bhref\s*=\s*["']([^"']+)["']""", re.IGNORECASE)
 # A link with no host: root-relative ("/a.gif") or relative ("img/a.gif").
