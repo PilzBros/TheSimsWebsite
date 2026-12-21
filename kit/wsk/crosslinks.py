@@ -62,6 +62,16 @@ ATTR_RE = re.compile(
     # different service, so the address must end after the host or :80.
     r"""(?P<url>(?:https?:)?//(?:www\.)?(?P<host>[a-z0-9.-]+)(?::80)?(?=[/"'\s>?#]|$)(?P<path>/[^"'\s>]*)?)""",
     re.IGNORECASE)
+# A quoted value: the address is all of the value, up to the closing quote,
+# also when it has a space ("Live Oaks.bld"). Text after the host that does
+# not start with "/", "?" or "#" (for example "http://a.com target=" in a
+# page with a missing quote) is not part of a path, and the link goes to the
+# home page. ATTR_RE then changes the values that have no quotes.
+QUOTED_RE = re.compile(
+    r"""(?P<lead>\b(?:href|src|action|background)\s*=\s*(?P<q>["']))"""
+    r"""(?P<url>(?:https?:)?//(?:www\.)?(?P<host>[a-z0-9.-]+)(?::80)?(?=[/"'\s>?#])"""
+    r"""(?P<rest>(?:(?!(?P=q))[^\n])*))(?=(?P=q))""",
+    re.IGNORECASE)
 BASE_RE = re.compile(r"""<base\b[^>]*\bhref\s*=\s*["']([^"']+)["']""", re.IGNORECASE)
 # A link with no host: root-relative ("/a.gif") or relative ("img/a.gif").
 LOCAL_RE = re.compile(
@@ -351,7 +361,22 @@ def process(mapper, path, check, stats):
         stats["links"] += 1
         return m.group("lead") + new
 
-    new = ATTR_RE.sub(swap, original)
+    def swap_quoted(m):
+        rest = m.group("rest")
+        if rest.startswith("/"):
+            link = rest
+        elif rest[:1] in ("?", "#"):
+            link = "/" + rest
+        else:
+            link = None     # nothing, or text that is not a path
+        new = mapper.target(m.group("host"), link)
+        if new is None:
+            return m.group(0)
+        stats["links"] += 1
+        return m.group("lead") + new
+
+    new = QUOTED_RE.sub(swap_quoted, original)
+    new = ATTR_RE.sub(swap, new)
     if mapper.file_entries and not path.lower().endswith(".js"):
         # Links with no host, to files on a [crosslinks] files_on site.
         base = "/" + os.path.relpath(path, mapper.public).replace(os.sep, "/")
